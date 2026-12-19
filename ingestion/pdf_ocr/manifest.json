@@ -1,0 +1,56 @@
+{
+  "package_name": "ISNAD Hadith PDF Ingestion Package",
+  "package_version": "1.0.0",
+  "created_for": "ISNAD",
+  "books_metadata": "metadata/books.json",
+  "page_ocr_schema": "schemas/page_ocr.schema.json",
+  "hadith_record_schema": "schemas/hadith_record.schema.json",
+  "database_schema": "sql/schema.sql",
+  "full_pdf_ocr_tool": "tools/ocr_pdf_to_jsonl.py",
+  "jsonl_validator": "tools/validate_jsonl.py",
+  "sources": [
+    {
+      "book_id": "sahih_al_bukhari",
+      "filename": "Shahih Bbukhari.pdf",
+      "physical_pages": 1753,
+      "sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c",
+      "sample_ocr": "samples/sahih_al_bukhari_sample_pages.jsonl"
+    },
+    {
+      "book_id": "sunan_ibn_majah",
+      "filename": "Sunan Ibn Majjah.pdf",
+      "physical_pages": 1568,
+      "sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781",
+      "sample_ocr": "samples/sunan_ibn_majah_sample_pages.jsonl"
+    }
+  ],
+  "total_physical_pages": 3321,
+  "current_text_status": "Only the sample pages listed above have OCR text in this package. The complete source PDFs are indexed by hash and page count. Run the OCR tool on each complete source PDF to create the full page-level OCR JSONL.",
+  "important_limitations": [
+    "Both supplied PDFs are image-only scans; there is no extractable text layer.",
+    "OCR is a search aid and remains unverified until compared with the original scan.",
+    "No automatic sanad/matan segmentation is performed because page-level OCR is not enough to reliably establish hadith boundaries.",
+    "The Sunan Ibn Majah title page identifies the supplied item as الجزء الأول (Part/Volume One).",
+    "The Bukhari title page describes its numbering as based on Muhammad Fuad Abd al-Baqi; OCR-detected numbering still requires checking against the scan."
+  ],
+  "page_manifest": "metadata/page_manifest.jsonl",
+  "source_notes": "metadata/source_notes.md",
+  "source_checksums": "metadata/source_checksums.txt",
+  "sample_ocr_pages": {
+    "sahih_al_bukhari": {
+      "physical_pdf_page": 22,
+      "status": "unverified",
+      "mean_ocr_confidence": 41.12,
+      "warning": "low confidence; manual review required"
+    },
+    "sunan_ibn_majah": {
+      "physical_pdf_page": 4,
+      "status": "unverified",
+      "mean_ocr_confidence": 48.33,
+      "warning": "low confidence; manual review required"
+    }
+  },
+  "full_ocr_completed": false,
+  "page_manifest_records": 3321,
+  "note_for_emergent": "Upload both original source PDFs separately and run the resumable OCR worker across all pages. This ZIP does not contain the full OCR text for every page."
+}

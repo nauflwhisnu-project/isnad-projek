@@ -1,0 +1,81 @@
+{
+  "package_name": "ISNAD Hadith PDF Ingestion Package",
+  "package_version": "1.0.0",
+  "language": "ar",
+  "text_policy": "OCR output is a searchable transcription candidate, not an authoritative canonical transcription until human verification against the linked source PDF page.",
+  "books": [
+    {
+      "book_id": "sahih_al_bukhari",
+      "canonical_title_ar": "صحيح البخاري",
+      "title_latin": "Sahih al-Bukhari",
+      "author_as_shown_ar": "الإمام أبي عبد الله محمد بن إسماعيل البخاري",
+      "author_latin": "Muhammad ibn Isma'il al-Bukhari",
+      "author_death_hijri_as_shown": "256 H",
+      "source_filename": "Shahih Bbukhari.pdf",
+      "source_pdf_pages": 1753,
+      "source_pdf_sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c",
+      "pdf_metadata": {
+        "title": "صحيح البخاري",
+        "author": "البخاري",
+        "subject": "213.4 ب خ ص",
+        "keywords": "54454",
+        "creator": "Adobe Acrobat 7.0",
+        "producer": "Adobe Acrobat 7.0 Image Conversion Plug-in",
+        "creation_date_pdf": "Sun Feb 15 11:02:54 2009 UTC",
+        "modification_date_pdf": "Sun Jun 15 11:18:58 2025 UTC",
+        "pdf_page_size_points_first_page": [453.72, 641.68]
+      },
+      "edition_information_visible_in_pdf": {
+        "title_page_physical_pdf_page": 2,
+        "copyright_page_physical_pdf_page": 3,
+        "edition_note_ar_excerpt": "طبعة مقابلة على النسخة السلطانية عن اليونينية، مزيدة ببعض الألفاظ من فتح الباري، والتعليق والتنقيح ... مرقمة بترقيم محمد فؤاد عبد الباقي",
+        "edition_note_id": "Cetakan ini menyatakan diperbandingkan dengan النسخة السلطانية عن اليونينية; keterangan judul juga menyebut tambahan beberapa lafaz dari Fath al-Bari dan penomoran Muhammad Fu'ad 'Abd al-Baqi. Ini adalah transkripsi ringkas dari keterangan halaman judul, bukan verifikasi manuskrip atau edisi cetak eksternal.",
+        "care_of_as_shown_ar": "اعتنى به أبو مصعب الكريم",
+        "care_of_latin_transliteration": "Abu Mus'ab al-Karimi (transliterasi sementara; nama mengikuti tulisan pada halaman judul)",
+        "publisher_ar": "بيت الأفكار الدولية للنشر والتوزيع",
+        "publisher_latin_as_shown": "International Ideas Home For Publishing & Distribution",
+        "publication_date_as_shown": "1419 H / 1998 M",
+        "publisher_address_as_shown": "P.O. Box 69786 Riyadh 11557 Saudi Arabia",
+        "edition_verification_status": "metadata_transcribed_from_source_title_and_copyright_pages; external_print_copy_match_not_yet_verified"
+      },
+      "content_scope_note": "PDF contains 1,753 physical scan pages. The file metadata and inspected title page identify Sahih al-Bukhari. This package does not independently certify that every scanned page is complete or that the scan matches a separately inspected physical copy.",
+      "hadith_numbering_note": "The title-page description mentions numbering by Muhammad Fu'ad 'Abd al-Baqi. Do not treat OCR-detected numbers as verified until checked against the page image.",
+      "verification_policy": "Original scan page remains the source of truth. OCR text must stay marked unverified until reviewed. Do not automatically split sanad and matn from page OCR."
+    },
+    {
+      "book_id": "sunan_ibn_majah",
+      "canonical_title_ar": "سنن ابن ماجة",
+      "title_latin": "Sunan Ibn Majah",
+      "author_as_shown_ar": "الحافظ أبي عبد الله محمد بن يزيد القزويني ابن ماجه",
+      "author_latin": "Muhammad ibn Yazid al-Qazwini Ibn Majah",
+      "author_dates_as_shown": "207–275 H",
+      "source_filename": "Sunan Ibn Majjah.pdf",
+      "source_pdf_pages": 1568,
+      "source_pdf_sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781",
+      "pdf_metadata": {
+        "title": "سنن ابن ماجة",
+        "author": "محمد بن يزيد القزويني ابن ماجة أبو عبد الله",
+        "creator": "Adobe Acrobat 7.0",
+        "producer": "Adobe Acrobat 7.0 Image Conversion Plug-in",
+        "creation_date_pdf": "Thu Sep 7 14:54:23 2006 UTC",
+        "modification_date_pdf": "Tue Dec 27 06:37:43 2011 UTC",
+        "pdf_page_size_points_first_page": [519.152, 739.232]
+      },
+      "edition_information_visible_in_pdf": {
+        "title_page_physical_pdf_page": 1,
+        "rights_page_physical_pdf_page": 2,
+        "title_page_volume_label_ar": "الجزء الأول",
+        "editor_as_shown_ar": "محمد فؤاد عبد الباقي",
+        "editor_latin": "Muhammad Fu'ad 'Abd al-Baqi",
+        "editor_role_as_shown_ar": "حقق نصوصه، ورقم كتبه، وأبوابه، وأحاديثه، وعلق عليه",
+        "publisher_imprint_read_from_title_page_logo_ar": "دار إحياء الكتب العربية",
+        "publisher_imprint_status": "transcribed_from_title_page_logo; exact imprint/printing details should be checked against physical copy",
+        "publication_year": null,
+        "edition_number": null,
+        "edition_verification_status": "title_page_metadata_transcribed; publication_year_and_external_print_copy_match_not_verified"
+      },
+      "content_scope_note": "The title page explicitly labels the scanned item as الجزء الأول (Part/Volume One). Do not describe this file as the complete multi-part Sunan Ibn Majah work unless the remaining part(s) are separately supplied and verified. The PDF contains 1,568 physical scan pages.",
+      "verification_policy": "Original scan page remains the source of truth. OCR text must stay marked unverified until reviewed. Do not automatically split sanad and matn from page OCR."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "book_id": 999999,
+  "shamela_id": 999999,
+  "title_ar": "مثال كتاب للاختبار",
+  "book_type": 1,
+  "book_type_label": "كتاب",
+  "category_id": 6,
+  "category_name_ar": "كتب السنة",
+  "main_author_id": 999,
+  "main_author_name_ar": "مثال المؤلف",
+  "main_author_death_hijri": 999,
+  "authors": [{"author_id": 999, "role": "author", "name_ar": "مثال المؤلف", "death_hijri": 999}],
+  "printed": true,
+  "is_hidden": false,
+  "betaka_text": "بيانات طبعة افتراضية للاختبار فقط",
+  "version_major": 5,
+  "version_minor": 0,
+  "volume_count_observed": 1,
+  "has_multi_part": false
+}

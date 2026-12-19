@@ -1,0 +1,245 @@
+{
+  "generated_at": "2026-12-19T07:56:35.135293+00:00",
+  "total_pdf_manifest_pages": 3321,
+  "full_ocr_completed": false,
+  "books": [
+    {
+      "book_id": "sahih_al_bukhari",
+      "canonical_title_ar": "صحيح البخاري",
+      "title_latin": "Sahih al-Bukhari",
+      "author_as_shown_ar": "الإمام أبي عبد الله محمد بن إسماعيل البخاري",
+      "author_latin": "Muhammad ibn Isma'il al-Bukhari",
+      "author_death_hijri_as_shown": "256 H",
+      "source_filename": "Shahih Bbukhari.pdf",
+      "source_pdf_pages": 1753,
+      "source_pdf_sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c",
+      "pdf_metadata": {
+        "title": "صحيح البخاري",
+        "author": "البخاري",
+        "subject": "213.4 ب خ ص",
+        "keywords": "54454",
+        "creator": "Adobe Acrobat 7.0",
+        "producer": "Adobe Acrobat 7.0 Image Conversion Plug-in",
+        "creation_date_pdf": "Sun Feb 15 11:02:54 2009 UTC",
+        "modification_date_pdf": "Sun Jun 15 11:18:58 2025 UTC",
+        "pdf_page_size_points_first_page": [
+          453.72,
+          641.68
+        ]
+      },
+      "edition_information_visible_in_pdf": {
+        "title_page_physical_pdf_page": 2,
+        "copyright_page_physical_pdf_page": 3,
+        "edition_note_ar_excerpt": "طبعة مقابلة على النسخة السلطانية عن اليونينية، مزيدة ببعض الألفاظ من فتح الباري، والتعليق والتنقيح ... مرقمة بترقيم محمد فؤاد عبد الباقي",
+        "edition_note_id": "Cetakan ini menyatakan diperbandingkan dengan النسخة السلطانية عن اليونينية; keterangan judul juga menyebut tambahan beberapa lafaz dari Fath al-Bari dan penomoran Muhammad Fu'ad 'Abd al-Baqi. Ini adalah transkripsi ringkas dari keterangan halaman judul, bukan verifikasi manuskrip atau edisi cetak eksternal.",
+        "care_of_as_shown_ar": "اعتنى به أبو مصعب الكريم",
+        "care_of_latin_transliteration": "Abu Mus'ab al-Karimi (transliterasi sementara; nama mengikuti tulisan pada halaman judul)",
+        "publisher_ar": "بيت الأفكار الدولية للنشر والتوزيع",
+        "publisher_latin_as_shown": "International Ideas Home For Publishing & Distribution",
+        "publication_date_as_shown": "1419 H / 1998 M",
+        "publisher_address_as_shown": "P.O. Box 69786 Riyadh 11557 Saudi Arabia",
+        "edition_verification_status": "metadata_transcribed_from_source_title_and_copyright_pages; external_print_copy_match_not_yet_verified"
+      },
+      "content_scope_note": "PDF contains 1,753 physical scan pages. The file metadata and inspected title page identify Sahih al-Bukhari. This package does not independently certify that every scanned page is complete or that the scan matches a separately inspected physical copy.",
+      "hadith_numbering_note": "The title-page description mentions numbering by Muhammad Fu'ad 'Abd al-Baqi. Do not treat OCR-detected numbers as verified until checked against the page image.",
+      "verification_policy": "Original scan page remains the source of truth. OCR text must stay marked unverified until reviewed. Do not automatically split sanad and matn from page OCR."
+    },
+    {
+      "book_id": "sunan_ibn_majah",
+      "canonical_title_ar": "سنن ابن ماجة",
+      "title_latin": "Sunan Ibn Majah",
+      "author_as_shown_ar": "الحافظ أبي عبد الله محمد بن يزيد القزويني ابن ماجه",
+      "author_latin": "Muhammad ibn Yazid al-Qazwini Ibn Majah",
+      "author_dates_as_shown": "207–275 H",
+      "source_filename": "Sunan Ibn Majjah.pdf",
+      "source_pdf_pages": 1568,
+      "source_pdf_sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781",
+      "pdf_metadata": {
+        "title": "سنن ابن ماجة",
+        "author": "محمد بن يزيد القزويني ابن ماجة أبو عبد الله",
+        "creator": "Adobe Acrobat 7.0",
+        "producer": "Adobe Acrobat 7.0 Image Conversion Plug-in",
+        "creation_date_pdf": "Thu Sep 7 14:54:23 2006 UTC",
+        "modification_date_pdf": "Tue Dec 27 06:37:43 2011 UTC",
+        "pdf_page_size_points_first_page": [
+          519.152,
+          739.232
+        ]
+      },
+      "edition_information_visible_in_pdf": {
+        "title_page_physical_pdf_page": 1,
+        "rights_page_physical_pdf_page": 2,
+        "title_page_volume_label_ar": "الجزء الأول",
+        "editor_as_shown_ar": "محمد فؤاد عبد الباقي",
+        "editor_latin": "Muhammad Fu'ad 'Abd al-Baqi",
+        "editor_role_as_shown_ar": "حقق نصوصه، ورقم كتبه، وأبوابه، وأحاديثه، وعلق عليه",
+        "publisher_imprint_read_from_title_page_logo_ar": "دار إحياء الكتب العربية",
+        "publisher_imprint_status": "transcribed_from_title_page_logo; exact imprint/printing details should be checked against physical copy",
+        "publication_year": null,
+        "edition_number": null,
+        "edition_verification_status": "title_page_metadata_transcribed; publication_year_and_external_print_copy_match_not_verified"
+      },
+      "content_scope_note": "The title page explicitly labels the scanned item as الجزء الأول (Part/Volume One). Do not describe this file as the complete multi-part Sunan Ibn Majah work unless the remaining part(s) are separately supplied and verified. The PDF contains 1,568 physical scan pages.",
+      "verification_policy": "Original scan page remains the source of truth. OCR text must stay marked unverified until reviewed. Do not automatically split sanad and matn from page OCR."
+    }
+  ],
+  "records": [
+    {
+      "id": "ocr:sahih_al_bukhari:p22",
+      "source_type": "pdf_ocr_sample",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari",
+      "volume_warning": null,
+      "locator": "Halaman PDF fisik 22 dari 1753",
+      "source_file": "Shahih Bbukhari.pdf",
+      "sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c",
+      "text_ar": "ممه ع ه سي هي\nأسّد بن حَبدامرّى عدي 05 تمر في\nالْجَاهليّة .وكا يكب الكتاب العبراني'» يشمن\nلايل بالمرية مامه نايكب 2 وكانشيها كيرا\nد 0 5\nأخيكَ تقال كةو\nالذي َل الله حَلَى مُوسّى » يَاليتني فيهًا جَذَ جَلَّء\" جَذع» ليتني\nدهعقاء بواسدء\nأُمُون حيا إِذْ يخْرِجكَ قَوْمَلكَء قَقَالَ رسُوا الله 8 :\nعي\nرجي هم . قال: نَحَم» ميات رَجُ ل قطه بمثل مّا\nعدمدم ه\nجذت به إلاعودي ‏ وإن يد ركني يَوْسكَ أْصرله صر\nوهم سه و و2\nمؤزرا . ثم لم يشب وَرَقَةُ أن تُوقيَ 2 وَمَتَرَالْوَحَي 1\nانظر لوغ #مووك, وموئغ كموئغ لامويغ اوروون.\nتر سام 0\n00\nجين لاسر “قال 3 رسك\nالوحي »قال في حديئه يي أن نشي إدْ سمت صَوئًا\nمن السمّاء » قَرَقَمْتْبَصّري » ؛ َك المَكاك الي جَاءني\nبحرا الس على كرسي بين سما والأرض » ؛ عبت\n2 52 ده 588 د\nتَحَالَى : ؤِيَاأيّهَا لكام توكائدن» - إلى وله\n«وَالرُجْرَ َاهْجِر» . فحمي الوحي وتَتابعَ).\nتَابعه عبداللّه ب 3 يُوسف وأو صّالحٍ\nوَتَِعَه هلال بن ردَاد عن الزهري' .\nلي الع بي بلمه\nوقَال يونس ومعمر: بوادرة زانظر و«وطاث, وروون\n«لأووة وووون وجوون وجووتت وموولاث ووو ,\nأخرجه مسلم: ]951١‏\nه- - حَدئنًامُوسَى ب إسمَاعيل قال : حَدئُنًا أبُو عَوَانّة قال:\nوه امه\nحَدئنا موسى بن أبي عَائسَةٌ قال : حَدننَا سَعيد بن جبَيْر »\n0\nا ١‏ كتاب ب الوخي: : 4- باب\nيان أحي تلاترى قا\nرَسُول اله حَبرَمًارَأى ٠‏ فَقَالَ له ورقةٌ : دلُو\nعَن ابن عَبّاسِ »في قوله تَعَالَى :ؤلا محل به لسَائَكَ\nلتَعْجَلَ بده . قال : كان رول لله يمَالج من لتيل\nشد » وَكَانَ مما يسرك في قال بِنْعَبَّاسِ: : فَأنَا\nرهما لَكُمْ كما كان سوا الله قي يريما » وكَالَ\nسعيدً: ”: آنا أحَركهُمَا كمَا رات بَنَعَبّاسٍ يَُرَكهُمَاء\nكحركة فيه - قَأئْرَلَ الله تَعَالَى :للا تحَرك به لسَائَكَ\n5 أ مقو\nلتَعجَل به إذعَلَيْنَا جَمْمَُ وا أنّه4 . قال : جمعْه كفي\nعله الي مره\nصَدْرك وتقَُْ : < فَإِذَا تناه قَائَبعَ فُرآنه» . قال:\nعات كه له عق 5 يه دهم\nكاستم ع لهُوانصت : ثم إن عَلينَا بَيَانَه4 . ثم إن ن عَلَينًا\nأذتفرأه» كان رَسُول الله © بَمْدَ بَعْدَ ذلك إِذا أنَاهُ جبريل\n0000\nاستمع » ذا للق جبري ل كرَآه اليك كَمَا قَرَأه [انظر:\n6 14 ولوك 44 .وك ع الاوك ,أخرجه مسلم:\n6\n6 باب\n1- حَدنا بان قال: أخبرًا عبْدالهِ قال: أخيرتا ُونُس\nعَن الزهْري 22\nمره برور اه\nوحَدثنابشرَبْن مُحَسّد قال : أخبرنا عبْدَالنَه قال:\nع ماعب ف في دهده\nأخبرنا يونس وَمَعْمَرْعَن الزهري؟ نَحْوَهُ »قال : أخبرني\nَبيْدالله بْن عَبّدالله» عَن اْن عباس قال : كَانَ رَسُول اللّه\nأجوة لئاس 2« وكا أجْوَدمَايُونُ في رَمَضَانَ حينَ\n00 له\nيَلْقَاهُ جبريل» ديفي كله من رمَضَاا يدارم\nارت » كلرَسُولٌ الله فك أجوَد لير من الح اْمرْمسَلة\n[انظر: لووك بص وووعت بووعك . أخرجه مسسلم:\nلنتكيفة ا\n1- ياب\n/- حَدًا أب ليان الْحَكَم بن نام قال : أَخْبَرنًا شُعَيْب\"\nعن الَهْرِيُ قال: أخبرتي يلل بالل بن حتبة بن\nمُسعود: الله يعاس خْبرَة : أنأبَاسفْيَانَبْنَ\nحَرْب أخَيره: أذ هرقل أرْسَل إل في ركب من قري .",
+      "ocr_confidence": 41.12,
+      "word_count": 503,
+      "verification_status": "unverified",
+      "segmentation_status": "not_segmented",
+      "notes": "OCR candidate only. Compare against the original scanned PDF page before using as canonical Hadith text.",
+      "raw_record": {
+        "record_type": "source_page_ocr",
+        "book_id": "sahih_al_bukhari",
+        "source_file": "Shahih Bbukhari.pdf",
+        "source_pdf_sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c",
+        "pdf_physical_page": 22,
+        "pdf_page_total": 1753,
+        "printed_page_number": null,
+        "printed_page_number_status": "not_detected",
+        "text_ocr": "ممه ع ه سي هي\nأسّد بن حَبدامرّى عدي 05 تمر في\nالْجَاهليّة .وكا يكب الكتاب العبراني'» يشمن\nلايل بالمرية مامه نايكب 2 وكانشيها كيرا\nد 0 5\nأخيكَ تقال كةو\nالذي َل الله حَلَى مُوسّى » يَاليتني فيهًا جَذَ جَلَّء\" جَذع» ليتني\nدهعقاء بواسدء\nأُمُون حيا إِذْ يخْرِجكَ قَوْمَلكَء قَقَالَ رسُوا الله 8 :\nعي\nرجي هم . قال: نَحَم» ميات رَجُ ل قطه بمثل مّا\nعدمدم ه\nجذت به إلاعودي ‏ وإن يد ركني يَوْسكَ أْصرله صر\nوهم سه و و2\nمؤزرا . ثم لم يشب وَرَقَةُ أن تُوقيَ 2 وَمَتَرَالْوَحَي 1\nانظر لوغ #مووك, وموئغ كموئغ لامويغ اوروون.\nتر سام 0\n00\nجين لاسر “قال 3 رسك\nالوحي »قال في حديئه يي أن نشي إدْ سمت صَوئًا\nمن السمّاء » قَرَقَمْتْبَصّري » ؛ َك المَكاك الي جَاءني\nبحرا الس على كرسي بين سما والأرض » ؛ عبت\n2 52 ده 588 د\nتَحَالَى : ؤِيَاأيّهَا لكام توكائدن» - إلى وله\n«وَالرُجْرَ َاهْجِر» . فحمي الوحي وتَتابعَ).\nتَابعه عبداللّه ب 3 يُوسف وأو صّالحٍ\nوَتَِعَه هلال بن ردَاد عن الزهري' .\nلي الع بي بلمه\nوقَال يونس ومعمر: بوادرة زانظر و«وطاث, وروون\n«لأووة وووون وجوون وجووتت وموولاث ووو ,\nأخرجه مسلم: ]951١‏\nه- - حَدئنًامُوسَى ب إسمَاعيل قال : حَدئُنًا أبُو عَوَانّة قال:\nوه امه\nحَدئنا موسى بن أبي عَائسَةٌ قال : حَدننَا سَعيد بن جبَيْر »\n0\nا ١‏ كتاب ب الوخي: : 4- باب\nيان أحي تلاترى قا\nرَسُول اله حَبرَمًارَأى ٠‏ فَقَالَ له ورقةٌ : دلُو\nعَن ابن عَبّاسِ »في قوله تَعَالَى :ؤلا محل به لسَائَكَ\nلتَعْجَلَ بده . قال : كان رول لله يمَالج من لتيل\nشد » وَكَانَ مما يسرك في قال بِنْعَبَّاسِ: : فَأنَا\nرهما لَكُمْ كما كان سوا الله قي يريما » وكَالَ\nسعيدً: ”: آنا أحَركهُمَا كمَا رات بَنَعَبّاسٍ يَُرَكهُمَاء\nكحركة فيه - قَأئْرَلَ الله تَعَالَى :للا تحَرك به لسَائَكَ\n5 أ مقو\nلتَعجَل به إذعَلَيْنَا جَمْمَُ وا أنّه4 . قال : جمعْه كفي\nعله الي مره\nصَدْرك وتقَُْ : < فَإِذَا تناه قَائَبعَ فُرآنه» . قال:\nعات كه له عق 5 يه دهم\nكاستم ع لهُوانصت : ثم إن عَلينَا بَيَانَه4 . ثم إن ن عَلَينًا\nأذتفرأه» كان رَسُول الله © بَمْدَ بَعْدَ ذلك إِذا أنَاهُ جبريل\n0000\nاستمع » ذا للق جبري ل كرَآه اليك كَمَا قَرَأه [انظر:\n6 14 ولوك 44 .وك ع الاوك ,أخرجه مسلم:\n6\n6 باب\n1- حَدنا بان قال: أخبرًا عبْدالهِ قال: أخيرتا ُونُس\nعَن الزهْري 22\nمره برور اه\nوحَدثنابشرَبْن مُحَسّد قال : أخبرنا عبْدَالنَه قال:\nع ماعب ف في دهده\nأخبرنا يونس وَمَعْمَرْعَن الزهري؟ نَحْوَهُ »قال : أخبرني\nَبيْدالله بْن عَبّدالله» عَن اْن عباس قال : كَانَ رَسُول اللّه\nأجوة لئاس 2« وكا أجْوَدمَايُونُ في رَمَضَانَ حينَ\n00 له\nيَلْقَاهُ جبريل» ديفي كله من رمَضَاا يدارم\nارت » كلرَسُولٌ الله فك أجوَد لير من الح اْمرْمسَلة\n[انظر: لووك بص وووعت بووعك . أخرجه مسسلم:\nلنتكيفة ا\n1- ياب\n/- حَدًا أب ليان الْحَكَم بن نام قال : أَخْبَرنًا شُعَيْب\"\nعن الَهْرِيُ قال: أخبرتي يلل بالل بن حتبة بن\nمُسعود: الله يعاس خْبرَة : أنأبَاسفْيَانَبْنَ\nحَرْب أخَيره: أذ هرقل أرْسَل إل في ركب من قري .",
+        "ocr": {
+          "engine": "Tesseract OCR",
+          "engine_version": "5.5.0",
+          "language": "ara",
+          "psm": 4,
+          "dpi": 180,
+          "max_image_width": 1600,
+          "mean_confidence": 41.12,
+          "recognized_word_count": 503,
+          "status": "ocr_completed_unverified",
+          "quality_flag": "low_confidence_requires_manual_review",
+          "note": "Confidence is an OCR engine metric, not a guarantee of Arabic textual correctness. Verify every word against the original PDF image."
+        },
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "verified_at": null,
+          "notes": "OCR candidate only. Compare against the original scanned PDF page before using as canonical Hadith text."
+        },
+        "segmentation": {
+          "status": "not_segmented",
+          "hadith_record_ids": []
+        },
+        "source_reference": {
+          "pdf_file": "Shahih Bbukhari.pdf",
+          "physical_page": 22,
+          "page_image_in_source_pdf": true
+        }
+      }
+    },
+    {
+      "id": "ocr:sunan_ibn_majah:p4",
+      "source_type": "pdf_ocr_sample",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجة",
+      "book_title_latin": "Sunan Ibn Majah",
+      "volume_warning": "الجزء الأول",
+      "locator": "Halaman PDF fisik 4 dari 1568",
+      "source_file": "Sunan Ibn Majjah.pdf",
+      "sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781",
+      "text_ar": "القدمة 1 (١)إب‏ (-1) حديث\n؟ - طفن أ بكر بئات ةتون . نالمعي عن أبوالي,\nعَنْ أبى هُرَيْرَةَ » قال : قل سول الله له ييه « «مَن أَطَاعن قد ماع الله » وَمَنْ عَصَانى َتَدُ\nعَصَى الله 6.\nهذا الحديث مما اتفرد به المنف . ْ\nعا ا\nثروعوور.ء.\nوريد نوم 2\nوَلم نقصر دونه .\nد\n7 0 و4 ري 09 27 قفر تَحَافُونَ؟\nالى ني ده مين علد الذنيا صبًا حى لا , يبع لف عدي ِرَاعَدَ لامي .\nَم الله لق و كشك\" ل مدل البيَضَامء لَيْلها وَنَيْهَا سَوَاد» .\nَل كارتا 0 صَدَقء وَالَه رول الله اند كال . كنا وَالَه عَلّ مثل البيضّاء 2\nنا وبا سو ش 1\nهذا الحديث مما انقرد به الصنف .\nناك\nاس - تنغ اردان نامز عطية اي »عن أيوء\n:)ىراوي ٠‏ والهاء فى آخرء لتكت لايل قلب” ا إلا الدنيا (٠ ٠‏ مل ١‏\nالبيضاء) الممنى : على قلوب بدضاء نقية عن الل إلى الباطل » لا يعيلها عن الإقبال على الله تعالى السراءوالضراء.\nاع",
+      "ocr_confidence": 48.33,
+      "word_count": 169,
+      "verification_status": "unverified",
+      "segmentation_status": "not_segmented",
+      "notes": "OCR candidate only. Compare against the original scanned PDF page before using as canonical Hadith text.",
+      "raw_record": {
+        "record_type": "source_page_ocr",
+        "book_id": "sunan_ibn_majah",
+        "source_file": "Sunan Ibn Majjah.pdf",
+        "source_pdf_sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781",
+        "pdf_physical_page": 4,
+        "pdf_page_total": 1568,
+        "printed_page_number": null,
+        "printed_page_number_status": "not_detected",
+        "text_ocr": "القدمة 1 (١)إب‏ (-1) حديث\n؟ - طفن أ بكر بئات ةتون . نالمعي عن أبوالي,\nعَنْ أبى هُرَيْرَةَ » قال : قل سول الله له ييه « «مَن أَطَاعن قد ماع الله » وَمَنْ عَصَانى َتَدُ\nعَصَى الله 6.\nهذا الحديث مما اتفرد به المنف . ْ\nعا ا\nثروعوور.ء.\nوريد نوم 2\nوَلم نقصر دونه .\nد\n7 0 و4 ري 09 27 قفر تَحَافُونَ؟\nالى ني ده مين علد الذنيا صبًا حى لا , يبع لف عدي ِرَاعَدَ لامي .\nَم الله لق و كشك\" ل مدل البيَضَامء لَيْلها وَنَيْهَا سَوَاد» .\nَل كارتا 0 صَدَقء وَالَه رول الله اند كال . كنا وَالَه عَلّ مثل البيضّاء 2\nنا وبا سو ش 1\nهذا الحديث مما انقرد به الصنف .\nناك\nاس - تنغ اردان نامز عطية اي »عن أيوء\n:)ىراوي ٠‏ والهاء فى آخرء لتكت لايل قلب” ا إلا الدنيا (٠ ٠‏ مل ١‏\nالبيضاء) الممنى : على قلوب بدضاء نقية عن الل إلى الباطل » لا يعيلها عن الإقبال على الله تعالى السراءوالضراء.\nاع",
+        "ocr": {
+          "engine": "Tesseract OCR",
+          "engine_version": "5.5.0",
+          "language": "ara",
+          "psm": 4,
+          "dpi": 180,
+          "max_image_width": 1600,
+          "mean_confidence": 48.33,
+          "recognized_word_count": 169,
+          "status": "ocr_completed_unverified",
+          "quality_flag": "low_confidence_requires_manual_review",
+          "note": "Confidence is an OCR engine metric, not a guarantee of Arabic textual correctness. Verify every word against the original PDF image."
+        },
+        "verification": {
+          "status": "unverified",
+          "reviewer": null,
+          "verified_at": null,
+          "notes": "OCR candidate only. Compare against the original scanned PDF page before using as canonical Hadith text."
+        },
+        "segmentation": {
+          "status": "not_segmented",
+          "hadith_record_ids": []
+        },
+        "source_reference": {
+          "pdf_file": "Sunan Ibn Majjah.pdf",
+          "physical_page": 4,
+          "page_image_in_source_pdf": true
+        }
+      }
+    },
+    {
+      "id": "shamela:1",
+      "source_type": "shamela_v4_sample",
+      "book_id": "999999",
+      "book_title_ar": "مثال كتاب للاختبار",
+      "book_title_latin": "Shamela v4 Sample (struktur uji)",
+      "volume_warning": null,
+      "locator": "Jilid/Part 1, Hlm. 1 (TOC: باب تجريبي للاختبار)",
+      "source_file": "ingestion/shamela/sample_v4/pages.jsonl",
+      "sha256": "b6d1417911d251c06e6c7566579002061ef00902d737cebfc60e94bea285bbc8",
+      "text_ar": "نص عربي افتراضي للاختبار فقط",
+      "ocr_confidence": null,
+      "word_count": 5,
+      "verification_status": "sample_fixture",
+      "segmentation_status": "not_segmented",
+      "notes": "Data uji struktur dari sample_v4, bukan teks hadis untuk dijadikan dalil.",
+      "raw_record": {
+        "id": "feea1ea1-2e81-565e-8dd4-bb05b6110025",
+        "book_id": "39437d26-587f-568c-8d94-9d393b56c931",
+        "edition_id": "4b95939f-f59b-5cf6-924e-a67a3342bc27",
+        "source_page_id": "1",
+        "shamela_page_id": 1,
+        "sequence_num": 1,
+        "volume_part_original": 1,
+        "printed_page_num_original": 1,
+        "body_original_ar": "نص عربي افتراضي للاختبار فقط",
+        "footnotes_original_ar": null,
+        "hints_original": null,
+        "services_raw": null,
+        "content_sha256": "b6d1417911d251c06e6c7566579002061ef00902d737cebfc60e94bea285bbc8",
+        "verification_status": "machine_imported",
+        "source_payload": {
+          "page_id": 1,
+          "book_id": 999999,
+          "shamela_page_id": 1,
+          "part": 1,
+          "page_num": 1,
+          "sequence_num": 1,
+          "body": "نص عربي افتراضي للاختبار فقط",
+          "footnotes": null,
+          "hints": null,
+          "services_raw": null
+        }
+      }
+    }
+  ]
+}

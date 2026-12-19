@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://isnad.local/schemas/page-ocr.schema.json",
+  "title": "ISNAD Scanned Hadith Source Page OCR Record",
+  "type": "object",
+  "required": ["record_type", "book_id", "source_file", "source_pdf_sha256", "pdf_physical_page", "pdf_page_total", "text_ocr", "ocr", "verification", "segmentation"],
+  "properties": {
+    "record_type": {"const": "source_page_ocr"},
+    "book_id": {"type": "string"},
+    "source_file": {"type": "string"},
+    "source_pdf_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "pdf_physical_page": {"type": "integer", "minimum": 1},
+    "pdf_page_total": {"type": "integer", "minimum": 1},
+    "printed_page_number": {"type": ["integer", "string", "null"]},
+    "printed_page_number_status": {"enum": ["not_detected", "ocr_candidate_unverified", "human_verified"]},
+    "text_ocr": {"type": "string"},
+    "ocr": {
+      "type": "object",
+      "required": ["engine", "language", "psm", "dpi", "mean_confidence", "recognized_word_count", "status"],
+      "properties": {
+        "engine": {"type": "string"},
+        "engine_version": {"type": ["string", "null"]},
+        "language": {"type": "string"},
+        "psm": {"type": "integer"},
+        "dpi": {"type": "integer"},
+        "mean_confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+        "recognized_word_count": {"type": "integer", "minimum": 0},
+        "status": {"enum": ["ocr_completed_unverified", "ocr_empty", "ocr_error"]}
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["status", "reviewer", "verified_at"],
+      "properties": {
+        "status": {"enum": ["unverified", "needs_manual_review", "verified_against_scan", "rejected"]},
+        "reviewer": {"type": ["string", "null"]},
+        "verified_at": {"type": ["string", "null"], "format": "date-time"},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "segmentation": {
+      "type": "object",
+      "required": ["status", "hadith_record_ids"],
+      "properties": {
+        "status": {"enum": ["not_segmented", "machine_candidate_unverified", "human_verified"]},
+        "hadith_record_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "source_reference": {
+      "type": "object",
+      "properties": {
+        "pdf_file": {"type": "string"},
+        "physical_page": {"type": "integer"},
+        "page_image_in_source_pdf": {"type": "boolean"}
+      }
+    }
+  },
+  "additionalProperties": true
+}

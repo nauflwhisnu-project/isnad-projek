@@ -1,0 +1,4 @@
+# Core importer uses Python standard library only.
+# For .bok files, install the operating-system package mdbtools:
+# macOS: brew install mdbtools
+# Ubuntu/Debian: sudo apt-get install mdbtools

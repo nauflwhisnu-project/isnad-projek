@@ -1,0 +1,19 @@
+# Kredensial dan rahasia — JANGAN di-commit ke Git
+secrets/
+*.key
+*api_key*
+.env
+.env.local
+.env.*.local
+
+# File sumber privat dan arsip besar
+data/private/
+data/output/
+archive/
+
+# Cache Python & sistem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

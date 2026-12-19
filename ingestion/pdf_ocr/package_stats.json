@@ -1,0 +1,22 @@
+{
+  "book_count": 2,
+  "total_pdf_pages": 3321,
+  "ocr_sample_pages": 2,
+  "full_ocr_completed": false,
+  "page_manifest_records": 3321,
+  "pdfs_are_scanned_images": true,
+  "source_files": [
+    {
+      "book_id": "sahih_al_bukhari",
+      "filename": "Shahih Bbukhari.pdf",
+      "pages": 1753,
+      "sha256": "201c3fe08971ed454fabd56dce667bd94f4b85a6197f9659d375e45a0c95ec6c"
+    },
+    {
+      "book_id": "sunan_ibn_majah",
+      "filename": "Sunan Ibn Majjah.pdf",
+      "pages": 1568,
+      "sha256": "c47b413bee04f680bee626c73198d3b51f0fcff30a29882f85c18e10e11f8781"
+    }
+  ]
+}
