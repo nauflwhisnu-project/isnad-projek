@@ -187,4 +187,36 @@ psql "$DATABASE_URL" -f docs/schema_unified_postgresql.sql
 
 ---
 
+## 8. Daftar Tugas & Luaran Mata Kuliah
+
+Mengacu pada `docs/Panduan Tugas Proyek Aplikasi Hadis — Mata Kuliah Hadis dan Teknologi(1).docx` (Dosen Pengampu: **M. Alvin Nur Choironi, M.A**):
+
+- **Tenggat pengumpulan:** **23 Desember 2026** (kelas A & B) dan **24 Desember 2026** (kelas C) pukul **23.59 WIB**.
+- **Folder pengumpulan (Google Drive):** `HDT_[Kelas]_Kelompok[nomor]_[NamaPrototipe]` dengan akses lihat untuk dosen, berisi:
+  - `01_Prototipe/` — berkas aplikasi web/HTML, tautan publik (GitHub Pages / Vercel / Netlify Drop), dan salinan ZIP kode sumber.
+  - `02_Video/` — video demo **2–3 menit** (unggah ke YouTube mode *unlisted*, cantumkan tautan di slide penutup).
+  - `03_Slide/` — **10 slide** presentasi konsep aplikasi (nama & deskripsi, masalah, segmen pengguna, fitur utama, konsep ilmu hadis, sumber data & aturan konten, gaya tampilan, rencana pengembangan, tim, penutup).
+  - `04_file md/` — dokumen final `docs/RANCANGAN-APLIKASI.md`.
+  - `05_Bukti_Kerja/` — dokumentasi rapat mingguan, notulen, tangkapan layar proses kerja (Papan Kerja, percakapan AI, pencarian Maktabah Syamilah), dan bukti uji coba pengguna. Beri nama `[tanggal]_[kegiatan]`.
+
+### Checklist Tugas Tim & Perorangan
+- [ ] **Verifikasi hadis:** minimal **5 hadis terverifikasi per anggota** (kelompok 6 orang = min. 30 hadis) lengkap dengan kitab, nomor, status, penilai, catatan takhrij, dan kolom *Diverifikasi oleh* (nama & NIM) di Tabel Kerja Hadis.
+- [ ] **Cek ulang data GitHub:** 19 sampel dari `fawazahmed0/hadith-api` saat ini masih berstatus `needs_shamela_verification` — wajib dicocokkan ke Maktabah Syamilah sebelum diklaim terverifikasi.
+- [ ] **Finalisasi `RANCANGAN-APLIKASI.md`:** lengkapi seluruh bagian bertanda `[PERLU DIPUTUSKAN]`.
+- [ ] **Uji coba pengguna:** minimal **10 pengguna** dan simpan dokumentasinya di `05_Bukti_Kerja/`.
+- [ ] **Logbook & transparansi AI:** setiap anggota mencatat alat AI yang dipakai, tugasnya, dan prompt utamanya (jangan masukkan NIM/nomor HP/alamat ke prompt AI).
+- [ ] **Aktifkan tautan publik:** pastikan tautan Vercel / GitHub Pages bisa dibuka siapa saja tanpa login.
+
+### Ringkasan Bobot Penilaian
+| Aspek | Bobot |
+|---|---|
+| Fungsi prototipe | 40% |
+| Ketepatan konten hadis | 15% |
+| Penerapan konsep ilmu hadis | 15% |
+| Relevansi & uji pengguna (min. 10) | 15% |
+| Slide konsep & video demo | 15% |
+| Tugas peran perorangan | 10% |
+
+---
+
 © 2026 Muhammad Naufal Whisnu & PT. Partha Digital Solutions. All rights reserved. Hak cipta berlaku untuk perangkat lunak dan desain ISNAD, bukan untuk teks hadis klasik.
