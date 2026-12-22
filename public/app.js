@@ -414,6 +414,9 @@ function statusBadge(r) {
     const conf = r.ocr_confidence != null ? ` · conf ${r.ocr_confidence}` : '';
     return `<span class="badge badge-warn">UNVERIFIED OCR${esc(conf)}</span>`;
   }
+  if (r.verification_status === 'needs_shamela_verification') {
+    return `<span class="badge badge-accent">Perlu Cek Syamilah</span>`;
+  }
   return `<span class="badge badge-neutral">${esc(r.verification_status)}</span>`;
 }
 
@@ -433,6 +436,7 @@ function filteredRecords() {
       r.source_file,
       r.sha256,
       r.text_ar,
+      r.text_id,
       r.verification_status,
     ].join(' ').toLowerCase();
     return hay.includes(q);
@@ -487,6 +491,8 @@ function openDetail(id) {
     </div>
     <p class="callout">${esc(r.notes)}</p>
     <div class="arabic-full">${esc(r.text_ar)}</div>
+    ${r.text_id ? `<div style="background:var(--surface-soft);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 16px"><div class="eyebrow" style="margin-bottom:6px">TERJEMAHAN INDONESIA (SUMBER DATASET)</div><p style="margin:0;color:var(--ink-secondary);line-height:1.7">${esc(r.text_id)}</p></div>` : ''}
+    ${Array.isArray(r.grades) && r.grades.length ? `<div style="margin:0 0 16px"><div class="eyebrow" style="margin-bottom:8px">PENILAIAN ULAMA (DARI DATASET)</div><div class="badge-row">${r.grades.map((g) => `<span class="badge badge-accent">${esc(g.name)}: ${esc(g.grade)}</span>`).join('')}</div></div>` : ''}
     <table class="kv-table">
       <tr><th>Locator</th><td>${esc(r.locator)}</td></tr>
       <tr><th>File Sumber</th><td class="mono">${esc(r.source_file)}</td></tr>
