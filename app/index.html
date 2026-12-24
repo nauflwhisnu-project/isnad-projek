@@ -4,10 +4,36 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>ISNAD — Telusuri Riwayat. Pahami Keilmuan.</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      corePlugins: { preflight: false },
+      theme: {
+        extend: {
+          colors: {
+            cream: '#faf7f2',
+            soft: '#f5f1ea',
+            bronze: '#9f8155',
+            ink: '#111827',
+            line: '#e7e2d9',
+          },
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            arabic: ['Amiri', 'Traditional Arabic', 'Geeza Pro', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=12" />
 </head>
 <body>
-  <header class="topbar">
+  <!-- ================= PUBLIC HEADER (Landing / Auth) ================= -->
+  <header class="topbar" id="public-header">
     <div class="topbar-inner">
       <a href="#home" class="brand" data-nav="landing">
         <span class="brand-logo" aria-hidden="true">
@@ -44,16 +70,16 @@
           <button class="btn-primary" data-nav="register">Mulai Gratis</button>
         </span>
         <span id="nav-user" class="nav-group" hidden>
-          <span class="credit-pill" id="nav-credits">0 kredit</span>
-          <button class="btn-outline" data-nav="workspace" id="nav-workspace-btn">Workspace</button>
-          <button class="btn-ghost" id="logout-btn">Keluar</button>
+          <span class="credit-pill" id="nav-credits">5 kredit</span>
+          <button class="btn-primary" data-dash="dashboard" id="nav-workspace-btn">Buka Dasbor</button>
         </span>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- ================= LANDING VIEW ================= -->
+  <!-- ================= PUBLIC VIEWS ================= -->
+  <main id="public-shell">
+    <!-- LANDING -->
     <div id="view-landing" class="view active">
       <section class="hero-section">
         <div class="page-wrap hero-grid">
@@ -68,11 +94,10 @@
               ISNAD membuat riset hadis lebih mudah diakses tanpa mengorbankan integritas teks asli,
               atribusi ilmiah, akurasi bibliografi, dan batas tegas antara materi sumber dan penjelasan AI.
             </p>
-
             <div class="hero-cta">
-              <button class="btn-primary btn-lg" data-nav="browse">Mulai Riset Gratis <span aria-hidden="true">→</span></button>
+              <button class="btn-primary btn-lg" data-dash="dashboard">Buka Dasbor Riset <span aria-hidden="true">→</span></button>
               <button class="btn-outline btn-lg" data-nav="how">Cara Kerja</button>
-              <button class="btn-link" id="open-local-info">
+              <button class="btn-link" data-dash="install">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                   <polyline points="7 10 12 15 17 10" />
@@ -81,19 +106,7 @@
                 Unduh Aplikasi
               </button>
             </div>
-
-            <div class="collection-cards" id="hero-collections">
-              <div class="collection-card" data-nav="browse">
-                <div class="collection-ar">صحيح البخاري</div>
-                <div class="collection-en">Sahih al-Bukhari</div>
-                <div class="collection-meta">Memuat status...</div>
-              </div>
-              <div class="collection-card" data-nav="browse">
-                <div class="collection-ar">سنن ابن ماجه</div>
-                <div class="collection-en">Sunan Ibn Majah</div>
-                <div class="collection-meta">Memuat status...</div>
-              </div>
-            </div>
+            <div class="collection-cards" id="hero-collections"></div>
           </div>
 
           <div class="hero-right">
@@ -101,25 +114,13 @@
               <p class="sanad-eyebrow">ILUSTRASI STRUKTUR SANAD</p>
               <div class="sanad-canvas">
                 <div class="sanad-chain">
-                  <div class="sanad-node">
-                    <span class="node-dot node-dot-accent"></span>
-                    <span class="node-text">حدثنا الحميدي</span>
-                  </div>
+                  <div class="sanad-node"><span class="node-dot node-dot-accent"></span><span class="node-text">حدثنا الحميدي</span></div>
                   <div class="sanad-line"></div>
-                  <div class="sanad-node">
-                    <span class="node-dot"></span>
-                    <span class="node-text">حدثنا سفيان</span>
-                  </div>
+                  <div class="sanad-node"><span class="node-dot"></span><span class="node-text">حدثنا سفيان</span></div>
                   <div class="sanad-line"></div>
-                  <div class="sanad-node">
-                    <span class="node-dot"></span>
-                    <span class="node-text">حدثنا يحيى بن سعيد</span>
-                  </div>
+                  <div class="sanad-node"><span class="node-dot"></span><span class="node-text">حدثنا يحيى بن سعيد</span></div>
                   <div class="sanad-line sanad-line-dashed"></div>
-                  <div class="sanad-node sanad-node-ellipsis">
-                    <span class="node-dot"></span>
-                    <span class="node-text">...</span>
-                  </div>
+                  <div class="sanad-node sanad-node-ellipsis"><span class="node-dot"></span><span class="node-text">...</span></div>
                 </div>
               </div>
               <p class="sanad-caption">
@@ -135,47 +136,34 @@
         <div class="page-wrap">
           <p class="eyebrow">DIRANCANG UNTUK PENELITI</p>
           <h2 class="section-title">Ketelitian akademik, kenyamanan perangkat lunak modern.</h2>
-
           <div class="features-grid">
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
               <h3>Pencarian presisi</h3>
               <p>Teks Arab dengan normalisasi harakat, terjemahan, nomor, kitab, bab, dan perawi.</p>
             </article>
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="5" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="19" r="2.2"/><path d="M6 7.2v9.6M18 8.2v2.3a4 4 0 0 1-4 4H6"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="5" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="19" r="2.2"/><path d="M6 7.2v9.6M18 8.2v2.3a4 4 0 0 1-4 4H6"/></svg></span>
               <h3>Sanad terstruktur</h3>
               <p>Rantai periwayatan sesuai urutan tercatat, dengan graf interaktif dan profil rijal.</p>
             </article>
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
               <h3>Integritas sumber</h3>
               <p>Edisi, halaman, provenance, dan status verifikasi — tanpa klaim yang tidak diperiksa.</p>
             </article>
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></span>
               <h3>AI berbasis sumber</h3>
               <p>Penjelasan terstruktur 9 bagian, dibedakan tegas dari kutipan dan teks asli.</p>
             </article>
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
               <h3>Workspace riset</h3>
               <p>Draf makalah, sitasi Chicago/Turabian/APA, dan ekspor DOCX/PDF.</p>
             </article>
             <article class="feature-cell">
-              <span class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2Z"/><path d="M22 4h-7a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h8Z"/></svg>
-              </span>
+              <span class="feature-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 4h7a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2Z"/><path d="M22 4h-7a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h8Z"/></svg></span>
               <h3>Dua koleksi inti</h3>
               <p>Sahih al-Bukhari dan Sunan Ibn Majah — cakupan dikunci, diperluas hanya dengan persetujuan admin.</p>
             </article>
@@ -199,119 +187,32 @@
       </section>
     </div>
 
-    <!-- ================= CARA KERJA VIEW ================= -->
+    <!-- CARA KERJA -->
     <div id="view-how" class="view">
       <section class="subpage-section">
         <div class="narrow-wrap">
           <p class="eyebrow">CARA KERJA</p>
           <h1 class="subpage-title">Dari pencarian hingga makalah, dalam satu alur.</h1>
-
           <ol class="flow-list">
-            <li class="flow-item">
-              <span class="flow-num">01</span>
-              <div class="flow-body">
-                <h3>Cari</h3>
-                <p>Ketik teks Arab, potongan matan, terjemahan, nomor, atau nama perawi. Pencarian tidak dibatasi kredit.</p>
-              </div>
-            </li>
-            <li class="flow-item">
-              <span class="flow-num">02</span>
-              <div class="flow-body">
-                <h3>Baca dan periksa</h3>
-                <p>Buka detail hadis: teks Arab utuh, sanad berurutan, panel Sumber &amp; Edisi, dan status verifikasi.</p>
-              </div>
-            </li>
-            <li class="flow-item">
-              <span class="flow-num">03</span>
-              <div class="flow-body">
-                <h3>Telusuri</h3>
-                <p>Jelajahi takhrij, syarah, dan graf sanad; buka profil perawi dari setiap node.</p>
-              </div>
-            </li>
-            <li class="flow-item">
-              <span class="flow-num">04</span>
-              <div class="flow-body">
-                <h3>Jelaskan</h3>
-                <p>Minta penjelasan AI berbasis sumber dalam gaya pilihan Anda. Kredit dipotong satu kali per permintaan (idempoten).</p>
-              </div>
-            </li>
-            <li class="flow-item">
-              <span class="flow-num">05</span>
-              <div class="flow-body">
-                <h3>Tulis dan ekspor</h3>
-                <p>Simpan temuan ke Research Workspace, susun draf dengan sitasi yang terhubung ke record sumber, lalu ekspor DOCX/PDF.</p>
-              </div>
-            </li>
+            <li class="flow-item"><span class="flow-num">01</span><div class="flow-body"><h3>Cari</h3><p>Ketik teks Arab, potongan matan, terjemahan, nomor, atau nama perawi. Pencarian tidak dibatasi kredit.</p></div></li>
+            <li class="flow-item"><span class="flow-num">02</span><div class="flow-body"><h3>Baca dan periksa</h3><p>Buka detail hadis: teks Arab utuh, sanad berurutan, panel Sumber &amp; Edisi, dan status verifikasi.</p></div></li>
+            <li class="flow-item"><span class="flow-num">03</span><div class="flow-body"><h3>Telusuri</h3><p>Jelajahi takhrij, syarah, dan graf sanad; buka profil perawi dari setiap node.</p></div></li>
+            <li class="flow-item"><span class="flow-num">04</span><div class="flow-body"><h3>Jelaskan</h3><p>Minta penjelasan AI berbasis sumber dalam gaya pilihan Anda. Kredit dipotong satu kali per permintaan (idempoten).</p></div></li>
+            <li class="flow-item"><span class="flow-num">05</span><div class="flow-body"><h3>Tulis dan ekspor</h3><p>Simpan temuan ke Research Workspace, susun draf dengan sitasi yang terhubung ke record sumber, lalu ekspor DOCX/PDF.</p></div></li>
           </ol>
-
-          <div class="subpage-cta">
-            <button class="btn-primary btn-lg" data-nav="browse">Buka Korpus Lokal <span aria-hidden="true">→</span></button>
-          </div>
+          <div class="subpage-cta"><button class="btn-primary btn-lg" data-dash="dashboard">Buka Dasbor Riset →</button></div>
         </div>
       </section>
     </div>
 
-    <!-- ================= HARGA VIEW ================= -->
+    <!-- HARGA -->
     <div id="view-pricing" class="view">
       <section class="subpage-section">
         <div class="page-wrap">
           <p class="eyebrow">PAKET &amp; HARGA</p>
           <h1 class="subpage-title">Harga transparan dalam Rupiah.</h1>
-          <p class="subpage-lead">
-            Kredit hanya digunakan untuk fitur AI. Pencarian dan pembacaan hadis tidak dibatasi seperti AI.
-            <a href="#daftar" class="inline-link" data-nav="register">Daftar gratis</a>
-          </p>
-
-          <div class="pricing-grid" id="pricing-grid">
-            <article class="price-card" data-plan-card="free">
-              <span class="price-duration">SELAMANYA</span>
-              <h3>Free</h3>
-              <div class="price-amount">Rp0</div>
-              <ul class="price-features">
-                <li>5 kredit AI per hari</li>
-                <li>Pencarian &amp; baca hadis tanpa batas kredit</li>
-                <li>Workspace riset &amp; ekspor</li>
-              </ul>
-              <button class="btn-outline btn-block" data-plan="free">Pilih paket</button>
-            </article>
-
-            <article class="price-card" data-plan-card="weekly">
-              <span class="price-duration">7 HARI</span>
-              <h3>Isnad Weekly</h3>
-              <div class="price-amount">Rp10.000</div>
-              <ul class="price-features">
-                <li>100 kredit AI selama 7 hari</li>
-                <li>Pencarian &amp; baca hadis tanpa batas kredit</li>
-                <li>Workspace riset &amp; ekspor</li>
-              </ul>
-              <button class="btn-outline btn-block" data-plan="weekly">Pilih paket</button>
-            </article>
-
-            <article class="price-card price-card-featured" data-plan-card="monthly">
-              <span class="price-duration">30 HARI</span>
-              <h3>Isnad Monthly</h3>
-              <div class="price-amount">Rp75.000</div>
-              <ul class="price-features">
-                <li>800 kredit AI selama 30 hari</li>
-                <li>Pencarian &amp; baca hadis tanpa batas kredit</li>
-                <li>Workspace riset &amp; ekspor</li>
-              </ul>
-              <button class="btn-primary btn-block" data-plan="monthly">Pilih paket</button>
-            </article>
-
-            <article class="price-card" data-plan-card="annual">
-              <span class="price-duration">365 HARI</span>
-              <h3>Isnad Annual</h3>
-              <div class="price-amount">Rp715.000</div>
-              <ul class="price-features">
-                <li>10.000 kredit AI selama 365 hari</li>
-                <li>Pencarian &amp; baca hadis tanpa batas kredit</li>
-                <li>Workspace riset &amp; ekspor</li>
-              </ul>
-              <button class="btn-outline btn-block" data-plan="annual">Pilih paket</button>
-            </article>
-          </div>
-
+          <p class="subpage-lead">Kredit hanya digunakan untuk fitur AI. Pencarian dan pembacaan hadis tidak dibatasi seperti AI. <a href="#daftar" class="inline-link" data-nav="register">Daftar gratis</a></p>
+          <div class="pricing-grid" id="public-pricing-grid"></div>
           <div class="credit-table-card">
             <p class="eyebrow" style="margin-bottom:14px">BIAYA KREDIT PER TINDAKAN</p>
             <div class="credit-grid">
@@ -326,74 +227,41 @@
       </section>
     </div>
 
-    <!-- ================= TENTANG VIEW ================= -->
+    <!-- TENTANG -->
     <div id="view-about" class="view">
       <section class="subpage-section">
         <div class="narrow-wrap">
           <p class="eyebrow">TENTANG</p>
           <h1 class="subpage-title">Tentang ISNAD</h1>
-          <p class="about-lead">
-            ISNAD adalah platform riset hadis untuk mahasiswa Ilmu Hadis, mahasiswa studi Islam, peneliti,
-            dosen, dan santri tingkat lanjut. Misi kami: membuat riset hadis lebih mudah diakses tanpa
-            mengorbankan integritas teks asli, atribusi ilmiah, akurasi bibliografi, atau batas antara
-            materi sumber yang mapan dan penjelasan yang dihasilkan AI.
-          </p>
-
+          <p class="about-lead">ISNAD adalah platform riset hadis untuk mahasiswa Ilmu Hadis, mahasiswa studi Islam, peneliti, dosen, dan santri tingkat lanjut. Misi kami: membuat riset hadis lebih mudah diakses tanpa mengorbankan integritas teks asli, atribusi ilmiah, akurasi bibliografi, atau batas antara materi sumber yang mapan dan penjelasan yang dihasilkan AI.</p>
           <h2 class="about-h2">Prinsip</h2>
-          <p class="about-body">
-            <strong>Teks asli tidak pernah diubah.</strong> Teks ternormalisasi hanya dipakai untuk indeks pencarian.
-            <strong>Tidak ada data palsu.</strong> Koleksi tanpa data terverifikasi dibiarkan menunggu, bukan diisi dengan rekaan.
-            <strong>AI bukan sumber.</strong> Setiap keluaran AI diberi label dan dibatasi pada sumber yang ada di database.
-          </p>
-
+          <p class="about-body"><strong>Teks asli tidak pernah diubah.</strong> Teks ternormalisasi hanya dipakai untuk indeks pencarian. <strong>Tidak ada data palsu.</strong> Koleksi tanpa data terverifikasi dibiarkan menunggu, bukan diisi dengan rekaan. <strong>AI bukan sumber.</strong> Setiap keluaran AI diberi label dan dibatasi pada sumber yang ada di database.</p>
           <h2 class="about-h2">Cakupan koleksi</h2>
-          <p class="about-body">
-            <span class="ar-inline">صحيح البخاري</span> (Sahih al-Bukhari) dan
-            <span class="ar-inline">سنن ابن ماجه</span> (Sunan Ibn Majah).
-            Perluasan cakupan memerlukan persetujuan administrator.
-          </p>
-
+          <p class="about-body"><span class="ar-inline">صحيح البخاري</span> (Sahih al-Bukhari) dan <span class="ar-inline">سنن ابن ماجه</span> (Sunan Ibn Majah). Perluasan cakupan memerlukan persetujuan administrator.</p>
           <hr class="about-divider" />
-          <p class="about-copy">
-            © 2026 Muhammad Naufal Whisnu &amp; PT. Partha Digital Solutions. All rights reserved. Pernyataan ini tidak mengklaim kepemilikan atas teks hadis klasik.
-          </p>
+          <p class="about-copy">© 2026 Muhammad Naufal Whisnu &amp; PT. Partha Digital Solutions. All rights reserved. Pernyataan ini tidak mengklaim kepemilikan atas teks hadis klasik.</p>
         </div>
       </section>
     </div>
 
-    <!-- ================= MASUK (LOGIN) VIEW ================= -->
+    <!-- LOGIN -->
     <div id="view-login" class="view">
       <section class="auth-section">
         <div class="auth-wrap">
           <p class="eyebrow" style="margin-bottom:8px">ISNAD</p>
           <h1 class="auth-title">Masuk</h1>
           <p class="auth-sub">Lanjutkan riset Anda.</p>
-
           <form class="auth-card" id="login-form">
-            <label class="field">
-              <span>Email</span>
-              <input type="email" name="email" required placeholder="nama@contoh.com" />
-            </label>
-            <label class="field">
-              <span>Kata sandi</span>
-              <input type="password" name="password" required />
-            </label>
+            <label class="field"><span>Email</span><input type="email" name="email" required placeholder="nama@contoh.com" /></label>
+            <label class="field"><span>Kata sandi</span><input type="password" name="password" required /></label>
             <button type="submit" class="btn-primary btn-block btn-lg">Masuk</button>
-
             <div class="auth-links">
               <button type="button" class="text-link" id="forgot-link">Lupa kata sandi?</button>
               <button type="button" class="text-link" data-nav="register">Buat akun</button>
             </div>
-
             <div class="auth-divider"><span>atau</span></div>
-
             <button type="button" class="btn-google btn-block" id="google-login-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83Z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24Z"/>
-                <path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.27a12 12 0 0 0 0 10.8l4.01-3.1Z"/>
-                <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75Z"/>
-              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.27a12 12 0 0 0 0 10.8l4.01-3.1Z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75Z"/></svg>
               Lanjutkan dengan Google
             </button>
             <p class="auth-notice" id="login-notice" hidden></p>
@@ -402,43 +270,22 @@
       </section>
     </div>
 
-    <!-- ================= BUAT AKUN (REGISTER) VIEW ================= -->
+    <!-- REGISTER -->
     <div id="view-register" class="view">
       <section class="auth-section">
         <div class="auth-wrap">
           <p class="eyebrow" style="margin-bottom:8px">ISNAD</p>
           <h1 class="auth-title">Buat akun</h1>
           <p class="auth-sub">Paket Free: 5 kredit AI per hari. Pencarian tanpa batas kredit.</p>
-
           <form class="auth-card" id="register-form">
-            <label class="field">
-              <span>Nama</span>
-              <input type="text" name="name" required placeholder="Nama lengkap" />
-            </label>
-            <label class="field">
-              <span>Email</span>
-              <input type="email" name="email" required placeholder="nama@contoh.com" />
-            </label>
-            <label class="field">
-              <span>Kata sandi (min. 8 karakter)</span>
-              <input type="password" name="password" minlength="8" required />
-            </label>
+            <label class="field"><span>Nama</span><input type="text" name="name" required placeholder="Nama lengkap" /></label>
+            <label class="field"><span>Email</span><input type="email" name="email" required placeholder="nama@contoh.com" /></label>
+            <label class="field"><span>Kata sandi (min. 8 karakter)</span><input type="password" name="password" minlength="8" required /></label>
             <button type="submit" class="btn-primary btn-block btn-lg">Daftar</button>
-
-            <p class="terms-note">
-              Dengan mendaftar Anda menyetujui <a href="#tentang" class="inline-link" data-nav="about">Syarat Layanan</a> dan
-              <a href="#tentang" class="inline-link" data-nav="about">Kebijakan Privasi</a>.
-            </p>
-
+            <p class="terms-note">Dengan mendaftar Anda menyetujui <a href="#tentang" class="inline-link" data-nav="about">Syarat Layanan</a> dan <a href="#tentang" class="inline-link" data-nav="about">Kebijakan Privasi</a>.</p>
             <div class="auth-divider"><span>atau</span></div>
-
             <button type="button" class="btn-google btn-block" id="google-register-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83Z"/>
-                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24Z"/>
-                <path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.27a12 12 0 0 0 0 10.8l4.01-3.1Z"/>
-                <path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75Z"/>
-              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.68-.22-2.48H12v4.69h6.46a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.56-5.17 3.56-8.83Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.94-2.9l-3.88-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.27v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.27a12 12 0 0 0 0 10.8l4.01-3.1Z"/><path fill="#EA4335" d="M12 4.75c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.27 6.6l4.01 3.1C6.23 6.86 8.88 4.75 12 4.75Z"/></svg>
               Lanjutkan dengan Google
             </button>
             <p class="auth-notice" id="register-notice" hidden></p>
@@ -446,121 +293,13 @@
         </div>
       </section>
     </div>
-
-    <!-- ================= BROWSE / WORKSPACE VIEW ================= -->
-    <div id="view-browse" class="view">
-      <section class="workspace-section">
-        <div class="page-wrap">
-          <div class="workspace-header">
-            <div>
-              <p class="eyebrow">WORKSPACE KORPUS LOKAL</p>
-              <h2 class="section-title" style="margin-bottom:6px">Daftar &amp; Pencarian Sumber</h2>
-              <p class="workspace-sub">Hanya menampilkan data nyata dari <code>data/output/web_data.json</code>. Tidak ada teks hadis yang dikarang.</p>
-            </div>
-            <button class="btn-outline" data-nav="landing">← Beranda</button>
-          </div>
-
-          <div class="stats-strip">
-            <div class="stat-pill"><span class="stat-label">Manifest PDF</span><strong id="stat-manifest">—</strong></div>
-            <div class="stat-pill"><span class="stat-label">Rekaman Dimuat</span><strong id="stat-records">—</strong></div>
-            <div class="stat-pill"><span class="stat-label">Kitab Inti</span><strong id="stat-books">—</strong></div>
-            <div class="stat-pill"><span class="stat-label">Status OCR Penuh</span><strong id="stat-ocr">—</strong></div>
-          </div>
-
-          <div class="toolbar">
-            <input type="search" id="search-input" placeholder="Cari judul kitab, teks Arab, locator, atau SHA-256..." />
-            <select id="filter-source" aria-label="Filter sumber">
-              <option value="all">Semua sumber</option>
-              <option value="verified_corpus">Korpus Hadis Terverifikasi (Data Isnad.docx)</option>
-              <option value="pdf_ocr_sample">Sampel PDF OCR (unverified)</option>
-              <option value="shamela_v4_sample">Shamela v4 Sample (struktur uji)</option>
-            </select>
-          </div>
-
-          <p class="result-meta" id="result-meta">Memuat data...</p>
-          <div id="records-list" class="records-list"></div>
-        </div>
-      </section>
-    </div>
-
-    <!-- ================= DETAIL VIEW ================= -->
-    <div id="view-detail" class="view">
-      <section class="workspace-section">
-        <div class="page-wrap">
-          <button class="btn-outline" data-nav="browse" style="margin-bottom:16px">← Kembali ke Korpus</button>
-          <article id="detail-content" class="detail-card"></article>
-        </div>
-      </section>
-    </div>
-
-    <!-- ================= WORKSPACE RISET VIEW ================= -->
-    <div id="view-workspace" class="view">
-      <section class="workspace-section">
-        <div class="page-wrap">
-          <div class="workspace-header">
-            <div>
-              <p class="eyebrow">RESEARCH WORKSPACE</p>
-              <h2 class="section-title" style="margin-bottom:6px" id="ws-greeting">Workspace Anda</h2>
-              <p class="workspace-sub" id="ws-meta">—</p>
-            </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap">
-              <button class="btn-outline" data-nav="browse">Buka Korpus</button>
-              <button class="btn-outline" id="export-md-btn">Ekspor .md</button>
-              <button class="btn-outline" id="print-pdf-btn">Cetak / PDF</button>
-            </div>
-          </div>
-
-          <div class="ws-grid">
-            <div class="detail-card">
-              <h3 style="margin:0 0 12px" id="note-form-title">Tulis Catatan / Draf Riset</h3>
-              <form id="note-form">
-                <input type="hidden" id="note-id" />
-                <input type="hidden" id="note-record-id" />
-                <label class="field">
-                  <span>Judul</span>
-                  <input type="text" id="note-title" required placeholder="Mis. Catatan Verifikasi Bukhari hlm. 22" />
-                </label>
-                <label class="field">
-                  <span>Isi catatan &amp; sitasi</span>
-                  <textarea id="note-content" rows="6" required placeholder="Tulis analisis, sumber, jilid/halaman, atau hasil cek Maktabah Syamilah..."></textarea>
-                </label>
-                <div style="display:flex;gap:8px;flex-wrap:wrap">
-                  <button type="submit" class="btn-primary">Simpan Catatan</button>
-                  <button type="button" class="btn-outline" id="note-cancel-btn" hidden>Batal Edit</button>
-                </div>
-              </form>
-
-              <hr class="about-divider" style="margin:24px 0 16px" />
-              <h3 style="margin:0 0 12px">Catatan Tersimpan</h3>
-              <div id="notes-list" class="records-list"></div>
-            </div>
-
-            <div style="display:grid;gap:16px;align-content:start">
-              <div class="detail-card">
-                <h3 style="margin:0 0 10px">Bookmark Korpus</h3>
-                <div id="bookmarks-list" class="mini-list"></div>
-              </div>
-
-              <div class="detail-card">
-                <h3 style="margin:0 0 8px">Riwayat &amp; Uji Kredit</h3>
-                <p class="meta-line" style="margin:0 0 12px">Pemotongan kredit memakai <em>idempotency key</em> (tidak dobel potong).</p>
-                <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
-                  <button class="btn-outline" id="test-credit-1">Uji -1 kredit</button>
-                  <button class="btn-outline" data-nav="pricing">Ganti Paket</button>
-                </div>
-                <div id="credit-logs" class="mini-list"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
   </main>
 
-  <footer class="footer" id="site-footer">
-    <div class="page-wrap footer-grid">
-      <div class="footer-brand">
-        <div class="brand">
+  <!-- ================= DASHBOARD APP SHELL ================= -->
+  <div id="dash-shell" class="dash-shell font-sans antialiased bg-cream text-ink dark:bg-[#0f141b] dark:text-[#f3f0ea]" hidden>
+    <aside class="dash-sidebar bg-white border-r border-line dark:bg-[#161d26] dark:border-[#2a3340] shadow-sm" id="dash-sidebar">
+      <div class="sidebar-top">
+        <a href="#home" class="brand" data-nav="landing">
           <span class="brand-logo" aria-hidden="true">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
               <circle cx="6" cy="6" r="2.2" fill="currentColor" />
@@ -575,19 +314,412 @@
             <span class="brand-name">ISNAD</span>
             <span class="brand-sub">Telusuri Riwayat</span>
           </span>
+        </a>
+        <button class="icon-btn mobile-only" id="sidebar-close" aria-label="Tutup menu">✕</button>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Menu dasbor">
+        <button class="sb-item active" data-dash="dashboard"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dasbor Riset</span></button>
+        <button class="sb-item" data-dash="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Cari Hadis</span></button>
+        <button class="sb-item" data-dash="sanad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="5" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="19" r="2.2"/><path d="M6 7.2v9.6M18 8.2v2.3a4 4 0 0 1-4 4H6"/></svg><span>Sanad Explorer</span></button>
+        <button class="sb-item" data-dash="rijal"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Rijal Explorer</span></button>
+        <button class="sb-item" data-dash="workspace"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg><span>Research Workspace</span></button>
+        <button class="sb-item" data-dash="saved"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m19 21-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z"/></svg><span>Tersimpan</span></button>
+        <button class="sb-item" data-dash="collections"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg><span>Koleksi Studi</span></button>
+        <button class="sb-item" data-dash="documents"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>Dokumen</span></button>
+        <button class="sb-item" data-dash="subscription"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>Penggunaan &amp; Paket</span></button>
+        <button class="sb-item" data-dash="settings"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg><span>Pengaturan Akun</span></button>
+        <button class="sb-item" data-dash="install"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span>Unduh Aplikasi</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sb-user">
+          <strong id="sb-user-name">Tamu Riset</strong>
+          <span id="sb-user-email">Belum masuk</span>
+        </div>
+        <button class="sb-logout" id="sb-auth-action">→ Masuk / Daftar</button>
+        <p class="sb-copy">© 2026 Muhammad Naufal Whisnu &amp; PT. Partha Digital Solutions. All rights reserved.</p>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <header class="dash-topbar">
+        <div class="dash-topbar-left">
+          <button class="icon-btn mobile-only" id="sidebar-open" aria-label="Buka menu">☰</button>
+          <form class="dash-quick-search" id="dash-quick-search-form">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="dash-top-search" placeholder="Cari teks Arab, terjemahan, nomor, perawi..." />
+          </form>
+        </div>
+        <button class="icon-btn" id="dash-theme-toggle" title="Ganti tema terang/gelap" aria-label="Ganti tema">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" /></svg>
+        </button>
+      </header>
+
+      <div class="dash-content mx-auto">
+        <!-- 1. DASBOR RISET -->
+        <section id="dash-dashboard" class="dash-view active space-y-6">
+          <div class="space-y-1">
+            <p class="text-[11px] font-semibold tracking-[0.18em] text-neutral-500 uppercase m-0">DASBOR RISET</p>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink dark:text-[#f3f0ea] m-0" id="dash-greeting">Selamat datang, Peneliti</h1>
+            <p class="text-sm text-neutral-500 dark:text-neutral-400 m-0">Mulai dari pencarian, lanjutkan proyek, atau periksa status koleksi.</p>
+          </div>
+
+          <button class="dash-hero-search w-full rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5 flex items-center justify-between gap-4 shadow-sm hover:border-bronze hover:shadow-md transition-all" data-dash="search">
+            <div class="flex items-center gap-4 text-left">
+              <span class="w-10 h-10 rounded-xl bg-soft dark:bg-[#1d2632] flex items-center justify-center text-bronze shrink-0">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </span>
+              <div>
+                <strong class="block text-sm font-semibold text-ink dark:text-[#f3f0ea]">Cari hadis</strong>
+                <div class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Teks Arab, potongan matan, terjemahan, nomor, kitab, bab, perawi.</div>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 text-xs font-semibold text-ink dark:text-bronze bg-soft dark:bg-[#1d2632] px-3 py-1.5 rounded-lg whitespace-nowrap">Buka →</span>
+          </button>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="dash-card dash-col-card rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5 flex flex-col justify-between gap-4 cursor-pointer" data-filter-kitab="sahih_al_bukhari">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-9 h-9 rounded-lg bg-amber-50 dark:bg-[#241f18] flex items-center justify-center text-bronze text-base">📖</span>
+                <span class="font-arabic text-2xl text-ink dark:text-[#f3f0ea] leading-none">صحيح البخاري</span>
+              </div>
+              <div>
+                <h3 class="text-base font-semibold text-ink dark:text-[#f3f0ea] m-0">Sahih al-Bukhari</h3>
+                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-1 mb-0">Muhammad ibn Ismail al-Bukhari</p>
+                <p class="inline-flex items-center mt-3 mb-0 text-xs font-semibold text-emerald-800 bg-emerald-50 dark:bg-[#132a1d] dark:text-emerald-300 border border-emerald-200 dark:border-[#1f5134] px-2.5 py-1 rounded-full" id="kpi-bukhari">Memuat...</p>
+              </div>
+            </div>
+
+            <div class="dash-card dash-col-card rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5 flex flex-col justify-between gap-4 cursor-pointer" data-filter-kitab="sunan_ibn_majah">
+              <div class="flex items-center justify-between gap-2">
+                <span class="w-9 h-9 rounded-lg bg-amber-50 dark:bg-[#241f18] flex items-center justify-center text-bronze text-base">📖</span>
+                <span class="font-arabic text-2xl text-ink dark:text-[#f3f0ea] leading-none">سنن ابن ماجه</span>
+              </div>
+              <div>
+                <h3 class="text-base font-semibold text-ink dark:text-[#f3f0ea] m-0">Sunan Ibn Majah</h3>
+                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-1 mb-0">Muhammad ibn Yazid Ibn Majah al-Qazwini</p>
+                <p class="inline-flex items-center mt-3 mb-0 text-xs font-semibold text-emerald-800 bg-emerald-50 dark:bg-[#132a1d] dark:text-emerald-300 border border-emerald-200 dark:border-[#1f5134] px-2.5 py-1 rounded-full" id="kpi-ibnmajah">Memuat...</p>
+              </div>
+            </div>
+
+            <div class="dash-card rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5 flex flex-col justify-between">
+              <div>
+                <p class="text-[11px] font-semibold tracking-[0.16em] text-neutral-500 uppercase m-0 mb-2">KREDIT AI</p>
+                <div class="text-3xl font-bold tracking-tight text-ink dark:text-[#f3f0ea]"><strong id="kpi-credits-num">5</strong> <span class="text-base font-medium text-neutral-400">/ <span id="kpi-credits-total">5</span></span></div>
+                <div class="h-2 bg-soft dark:bg-[#1d2632] rounded-full overflow-hidden my-3"><div class="h-full bg-ink dark:bg-bronze rounded-full transition-all" id="kpi-credits-bar" style="width:100%"></div></div>
+                <p class="text-xs text-neutral-500 dark:text-neutral-400 m-0" id="kpi-plan-desc">Free · Mode Lokal</p>
+              </div>
+              <button class="self-start mt-3 text-xs font-semibold text-ink dark:text-bronze underline underline-offset-4 cursor-pointer bg-transparent border-0 p-0" data-dash="subscription">Kelola paket →</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="dash-card rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[11px] font-semibold tracking-[0.16em] text-neutral-500 uppercase">PROYEK RISET</span>
+                <button class="text-xs font-semibold text-bronze hover:underline bg-transparent border-0 p-0 cursor-pointer" data-dash="workspace">Workspace →</button>
+              </div>
+              <div id="dash-recent-projects" class="space-y-2"></div>
+            </div>
+            <div class="dash-card rounded-2xl border border-line bg-white dark:bg-[#161d26] dark:border-[#2a3340] p-5">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[11px] font-semibold tracking-[0.16em] text-neutral-500 uppercase">RIWAYAT PENCARIAN</span>
+                <button class="text-xs font-semibold text-bronze hover:underline bg-transparent border-0 p-0 cursor-pointer" data-dash="saved">Tersimpan →</button>
+              </div>
+              <div id="dash-search-history" class="space-y-2"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. CARI HADIS -->
+        <section id="dash-search" class="dash-view">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:8px">
+            <p class="eyebrow" style="margin:0">PENCARIAN HADIS</p>
+            <button type="button" class="btn-outline" id="toggle-manual-hadith">+ Tambah Hadis Manual</button>
+          </div>
+          <form class="dash-card" id="manual-hadith-form" hidden style="margin-bottom:16px">
+            <p class="eyebrow" style="margin-bottom:12px">TAMBAH HADIS MANUAL (TERSIMPAN DI BROWSER)</p>
+            <div class="two-field-row">
+              <label class="field"><span>Kitab</span>
+                <select id="mh-book">
+                  <option value="sahih_al_bukhari">Sahih al-Bukhari (صحيح البخاري)</option>
+                  <option value="sunan_ibn_majah">Sunan Ibn Majah (سنن ابن ماجه)</option>
+                </select>
+              </label>
+              <label class="field"><span>Nomor Hadis</span><input type="text" id="mh-num" required placeholder="Mis. 21" /></label>
+            </div>
+            <div class="two-field-row">
+              <label class="field"><span>Bab / Section</span><input type="text" id="mh-section" placeholder="Mis. Kitab Iman" /></label>
+              <label class="field"><span>Status &amp; Penilai</span><input type="text" id="mh-grade" placeholder="Mis. Sahih menurut Al-Albani" /></label>
+            </div>
+            <label class="field"><span>Teks Arab (sanad + matan)</span><textarea id="mh-ar" rows="3" required dir="rtl" style="font-family:Traditional Arabic,Geeza Pro,Amiri,serif;font-size:1.15rem" placeholder="حَدَّثَنَا ... قَالَ : ..."></textarea></label>
+            <label class="field"><span>Terjemahan Indonesia</span><textarea id="mh-id" rows="2" placeholder="Terjemahan bahasa Indonesia..."></textarea></label>
+            <label class="field"><span>Diverifikasi oleh (Nama &amp; NIM)</span><input type="text" id="mh-verifier" placeholder="Mis. Budi Santoso (22123456)" /></label>
+            <div style="display:flex;gap:8px">
+              <button type="submit" class="btn-primary">Simpan Hadis</button>
+              <button type="button" class="btn-outline" id="cancel-manual-hadith">Batal</button>
+            </div>
+          </form>
+          <form class="search-bar-row" id="search-form">
+            <div class="search-input-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="search-input" placeholder="إنما الأعمال · niat · 1 · nama perawi..." />
+            </div>
+            <button type="submit" class="btn-primary btn-lg">Cari</button>
+          </form>
+
+          <div class="filter-bar">
+            <select id="filter-book" aria-label="Koleksi">
+              <option value="all">Semua koleksi</option>
+              <option value="sahih_al_bukhari">Sahih al-Bukhari</option>
+              <option value="sunan_ibn_majah">Sunan Ibn Majah</option>
+            </select>
+            <select id="filter-source" aria-label="Status sumber">
+              <option value="all">Semua status</option>
+              <option value="verified_corpus">✓ Verified (Data Isnad)</option>
+              <option value="pdf_ocr_sample">UNVERIFIED OCR</option>
+              <option value="shamela_v4_sample">Fixture Shamela v4</option>
+            </select>
+            <select id="filter-sort" aria-label="Urutkan">
+              <option value="num_asc">Nomor ↑</option>
+              <option value="num_desc">Nomor ↓</option>
+            </select>
+            <input type="text" id="filter-narrator" placeholder="Perawi" />
+            <input type="text" id="filter-number" placeholder="No. hadis" style="max-width:120px" />
+          </div>
+
+          <p class="result-meta" id="result-meta">Memuat data...</p>
+          <div id="records-list" class="records-list"></div>
+        </section>
+
+        <!-- DETAIL HADIS -->
+        <section id="dash-detail" class="dash-view">
+          <button class="btn-outline" data-dash="search" style="margin-bottom:16px">← Kembali ke Pencarian</button>
+          <article id="detail-content" class="dash-card"></article>
+        </section>
+
+        <!-- 3. SANAD EXPLORER -->
+        <section id="dash-sanad" class="dash-view">
+          <p class="eyebrow">SANAD EXPLORER</p>
+          <h1 class="dash-title">Jaringan periwayatan</h1>
+          <p class="dash-sub">Daftar nama perawi diekstrak dari teks sanad yang tersimpan (<code>حدثنا / أخبرنا / عن</code>). Pilih perawi untuk melihat jalur riwayat yang memuatnya.</p>
+          <div class="explorer-grid">
+            <div class="explorer-left">
+              <input type="search" id="sanad-filter" class="full-input" placeholder="Cari perawi (Arab/Latin)" />
+              <div id="sanad-narrator-list" class="narrator-list"></div>
+            </div>
+            <div class="dash-card explorer-right" id="sanad-graph-panel">
+              <div class="empty-state">
+                <div class="empty-icon">📦</div>
+                <strong>Pilih perawi</strong>
+                <p>Pilih perawi di kiri untuk menampilkan graf sanad.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. RIJAL EXPLORER -->
+        <section id="dash-rijal" class="dash-view">
+          <p class="eyebrow">RIJAL EXPLORER</p>
+          <h1 class="dash-title">Profil perawi</h1>
+          <p class="dash-sub">Profil dibuat dari teks hadis yang diimpor. Biografi dan penilaian hanya ditampilkan bila bersumber.</p>
+          <input type="search" id="rijal-filter" class="full-input" style="max-width:340px;margin-bottom:18px" placeholder="Cari nama, kunyah, nisbah..." />
+          <div id="rijal-grid" class="rijal-grid"></div>
+        </section>
+
+        <!-- 5. RESEARCH WORKSPACE -->
+        <section id="dash-workspace" class="dash-view">
+          <p class="eyebrow">RESEARCH WORKSPACE</p>
+          <h1 class="dash-title">Proyek riset</h1>
+          <p class="dash-sub">Alur: topik → jenis dokumen → bahasa &amp; gaya → gaya sitasi → lampirkan sumber → draf → sunting → ekspor.</p>
+          <div class="ws-grid">
+            <form class="dash-card" id="project-form">
+              <p class="eyebrow" style="margin-bottom:14px" id="project-form-label">PROYEK BARU</p>
+              <input type="hidden" id="project-id" />
+              <label class="field"><span>Judul</span><input type="text" id="project-title" required placeholder="Mis. Analisis Niat dalam Sahih al-Bukhari" /></label>
+              <label class="field"><span>Topik</span><input type="text" id="project-topic" placeholder="Mis. Niat dan keikhlasan beramal" /></label>
+              <div class="two-field-row">
+                <label class="field"><span>Jenis dokumen</span>
+                  <select id="project-type"><option value="Makalah">Makalah</option><option value="Artikel Jurnal">Artikel Jurnal</option><option value="Resume Hadis">Resume Hadis</option><option value="Skripsi / Tugas Akhir">Skripsi / Tugas Akhir</option></select>
+                </label>
+                <label class="field"><span>Gaya sitasi</span>
+                  <select id="project-citation"><option value="Chicago Notes-Bibliography">Chicago Notes-Bibliography</option><option value="APA 7th">APA 7th</option><option value="Turabian">Turabian</option></select>
+                </label>
+              </div>
+              <div class="two-field-row">
+                <label class="field"><span>Gaya penulisan</span>
+                  <select id="project-style"><option value="Akademik dan formal">Akademik dan formal</option><option value="Ringkas dan populer">Ringkas dan populer</option><option value="Deskriptif analitis">Deskriptif analitis</option></select>
+                </label>
+                <label class="field"><span>Bahasa</span>
+                  <select id="project-lang"><option value="Indonesia">Indonesia</option><option value="Arab">Arab</option><option value="Inggris">Inggris</option></select>
+                </label>
+              </div>
+              <label class="field"><span>Isi Draf / Catatan Riset</span><textarea id="project-content" rows="5" placeholder="Tulis analisis, sumber, jilid/halaman, atau hasil cek Maktabah Syamilah..."></textarea></label>
+              <label class="field"><span>Pedoman kampus (opsional)</span><input type="text" id="project-guideline" placeholder="Isi hanya jika pedoman resmi tersedia dan telah diverifikasi" /></label>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button type="submit" class="btn-primary" id="project-submit-btn">Buat proyek</button>
+                <button type="button" class="btn-outline" id="project-cancel-btn" hidden>Batal edit</button>
+              </div>
+            </form>
+            <div class="dash-list" id="workspace-projects-list"></div>
+          </div>
+        </section>
+
+        <!-- 6. TERSIMPAN -->
+        <section id="dash-saved" class="dash-view">
+          <div class="dash-card-head" style="align-items:flex-end;flex-wrap:wrap;gap:14px;margin-bottom:18px">
+            <div>
+              <p class="eyebrow">TERSIMPAN</p>
+              <h1 class="dash-title" style="margin-bottom:4px">Hadis tersimpan</h1>
+              <p class="dash-sub" style="margin:0">Unduh daftar pustaka dari semua sumber tersimpan dalam satu ketukan.</p>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <select id="bib-style" class="compact-select">
+                <option value="Chicago">Chicago</option>
+                <option value="APA">APA</option>
+                <option value="Turabian">Turabian</option>
+              </select>
+              <button class="btn-outline" id="export-bib-doc">↓ Unduh bibliografi (Word)</button>
+            </div>
+          </div>
+          <div id="saved-list" class="records-list"></div>
+        </section>
+
+        <!-- 7. KOLEKSI STUDI -->
+        <section id="dash-collections" class="dash-view">
+          <p class="eyebrow">KOLEKSI STUDI</p>
+          <h1 class="dash-title">Koleksi bertema</h1>
+          <p class="dash-sub">Kelompokkan hadis tersimpan ke dalam folder bertema dan beri catatan belajar.</p>
+          <div class="ws-grid">
+            <form class="dash-card" id="collection-form">
+              <p class="eyebrow" style="margin-bottom:12px">📁 KOLEKSI BARU</p>
+              <label class="field"><input type="text" id="col-title" required placeholder="Judul koleksi, mis. Hadis-hadis tentang niat" /></label>
+              <label class="field"><input type="text" id="col-theme" placeholder="Tema (opsional), mis. Akhlak, Thaharah" /></label>
+              <label class="field"><textarea id="col-desc" rows="3" placeholder="Deskripsi / petunjuk belajar untuk mahasiswa (opsional)"></textarea></label>
+              <button type="submit" class="btn-primary">Buat koleksi</button>
+            </form>
+            <div id="collections-list" class="dash-list"></div>
+          </div>
+        </section>
+
+        <!-- 8. DOKUMEN -->
+        <section id="dash-documents" class="dash-view">
+          <div class="dash-card-head" style="align-items:flex-end;flex-wrap:wrap;gap:14px;margin-bottom:18px">
+            <div>
+              <p class="eyebrow">DOKUMEN</p>
+              <h1 class="dash-title" style="margin-bottom:4px">Dokumen &amp; proyek riset</h1>
+              <p class="dash-sub" style="margin:0">Buka kembali, ekspor DOCX/Word, atau cetak ke PDF dari editor.</p>
+            </div>
+            <button class="btn-primary" data-dash="workspace">Proyek baru</button>
+          </div>
+          <div id="documents-list" class="dash-list"></div>
+        </section>
+
+        <!-- 9. PENGGUNAAN & PAKET -->
+        <section id="dash-subscription" class="dash-view">
+          <p class="eyebrow">PENGGUNAAN &amp; PAKET</p>
+          <h1 class="dash-title">Langganan dan kredit</h1>
+          <div class="sub-kpi-grid">
+            <div class="dash-card"><p class="eyebrow">PAKET</p><strong id="sub-plan-name">Free</strong></div>
+            <div class="dash-card"><p class="eyebrow">SISA KREDIT</p><div class="kpi-credit"><strong id="sub-credits-rem">5</strong> <span>/ <span id="sub-credits-tot">5</span></span></div><div class="progress-bar"><div class="progress-fill" id="sub-credits-bar" style="width:100%"></div></div></div>
+            <div class="dash-card"><p class="eyebrow">RESET HARIAN</p><strong id="sub-reset">Harian (simulasi)</strong></div>
+            <div class="dash-card"><p class="eyebrow">STATUS</p><strong id="sub-status">active</strong></div>
+          </div>
+          <div class="pricing-grid" id="dash-pricing-grid" style="margin-top:18px"></div>
+          <div class="credit-table-card">
+            <p class="eyebrow" style="margin-bottom:14px">BIAYA KREDIT PER TINDAKAN</p>
+            <div class="credit-grid">
+              <div><span>Penjelasan singkat</span><strong>1 kredit</strong></div>
+              <div><span>Terjemahan AI</span><strong>1 kredit</strong></div>
+              <div><span>Analisis mendalam</span><strong>3 kredit</strong></div>
+              <div><span>Ringkasan riset</span><strong>3 kredit</strong></div>
+              <div><span>Dokumen panjang</span><strong>10 kredit</strong></div>
+            </div>
+          </div>
+          <div class="dash-two-col" style="margin-top:18px">
+            <div class="dash-card">
+              <div class="dash-card-head"><span class="eyebrow" style="margin:0">RIWAYAT PENGGUNAAN (LEDGER)</span><button class="btn-outline" style="padding:5px 10px;font-size:0.76rem" id="test-credit-1">Uji -1 kredit</button></div>
+              <div id="credit-logs" class="dash-list"></div>
+            </div>
+            <div class="dash-card">
+              <p class="eyebrow" style="margin-bottom:12px">STATUS PEMBAYARAN</p>
+              <div id="payment-status-list" class="dash-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10. PENGATURAN AKUN -->
+        <section id="dash-settings" class="dash-view">
+          <p class="eyebrow">PENGATURAN AKUN</p>
+          <h1 class="dash-title">Akun Anda</h1>
+          <div class="settings-stack">
+            <form class="dash-card" id="profile-form">
+              <p class="eyebrow" style="margin-bottom:14px">PROFIL</p>
+              <label class="field"><span>Email</span><input type="email" id="set-email" disabled /></label>
+              <label class="field"><span>Nama</span><input type="text" id="set-name" placeholder="Nama lengkap" /></label>
+              <label class="field"><span>Institusi</span><input type="text" id="set-institution" placeholder="Mis. UIN / Universitas / Pesantren" /></label>
+              <button type="submit" class="btn-primary">Simpan profil</button>
+            </form>
+            <div class="dash-card">
+              <p class="eyebrow" style="margin-bottom:8px">KATA SANDI</p>
+              <p class="meta-line" style="margin-bottom:14px">Metode masuk saat ini: <strong id="set-auth-method">Email / Lokal</strong>. Untuk mengubah kata sandi produksi, gunakan backend autentikasi.</p>
+              <button class="btn-outline" data-nav="login">Buka halaman Masuk</button>
+            </div>
+            <div class="dash-card" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+              <div>
+                <p class="eyebrow" style="margin-bottom:4px">TAMPILAN</p>
+                <strong id="set-theme-label">Mode terang</strong>
+              </div>
+              <button class="btn-outline" id="set-theme-btn">Ganti mode</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 11. UNDUH APLIKASI -->
+        <section id="dash-install" class="dash-view">
+          <p class="eyebrow">UNDUH &amp; PASANG</p>
+          <h1 class="dash-title">Pasang ISNAD di perangkat Anda</h1>
+          <p class="dash-sub">ISNAD berjalan sebagai aplikasi web progresif (PWA) langsung dari browser tanpa perlu toko aplikasi.</p>
+          <div class="dash-card" style="margin-bottom:16px">
+            <strong id="detected-device">Perangkat terdeteksi: Desktop / Browser</strong>
+            <p class="meta-line" style="margin-top:6px">Ikuti panduan manual sesuai perangkat Anda di bawah ini untuk menambahkan ISNAD ke layar utama atau Dock.</p>
+          </div>
+          <div class="install-grid">
+            <div class="dash-card"><h3>Mac</h3><ol class="install-steps"><li>Chrome/Edge: klik ikon pasang di bilah alamat.</li><li>Safari (macOS Sonoma+): menu File → <em>Tambahkan ke Dock</em>.</li><li>ISNAD terbuka di jendelanya sendiri.</li></ol></div>
+            <div class="dash-card"><h3>Android</h3><ol class="install-steps"><li>Buka tautan publik ISNAD di Chrome/Edge.</li><li>Ketuk menu ⋮ → <em>Tambahkan ke layar utama</em>.</li><li>Ikon ISNAD langsung muncul di layar beranda.</li></ol></div>
+            <div class="dash-card"><h3>iPhone &amp; iPad</h3><ol class="install-steps"><li>Buka halaman ini di Safari.</li><li>Ketuk tombol Bagikan (kotak dengan panah ke atas).</li><li>Pilih <em>Tambahkan ke Layar Utama</em> lalu ketuk Tambah.</li></ol></div>
+            <div class="dash-card"><h3>Windows</h3><ol class="install-steps"><li>Buka halaman ini di Edge atau Chrome.</li><li>Klik menu … → Aplikasi → <em>Pasang situs ini sebagai aplikasi</em>.</li><li>ISNAD muncul di menu Start / taskbar.</li></ol></div>
+            <div class="dash-card"><h3>Linux &amp; ChromeOS</h3><ol class="install-steps"><li>Buka halaman ini di Chrome/Chromium/Edge.</li><li>Klik ikon pasang di bilah alamat.</li><li>ISNAD muncul di peluncur aplikasi.</li></ol></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= PUBLIC FOOTER ================= -->
+  <footer class="footer" id="site-footer">
+    <div class="page-wrap footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <circle cx="6" cy="6" r="2.2" fill="currentColor" /><circle cx="18" cy="7" r="2" fill="currentColor" opacity="0.85" /><circle cx="12" cy="13" r="2.2" fill="#C2A370" /><circle cx="7" cy="19" r="1.8" fill="currentColor" opacity="0.75" /><circle cx="18" cy="18" r="2" fill="currentColor" opacity="0.85" />
+              <path d="M7.6 7.5L10.4 11.4M16.4 8.3L13.6 11.4M10.7 14.8L8.1 17.6M13.5 14.4L16.3 16.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0.8" />
+            </svg>
+          </span>
+          <span class="brand-text"><span class="brand-name">ISNAD</span><span class="brand-sub">Telusuri Riwayat</span></span>
         </div>
         <p class="footer-tagline">Telusuri Riwayat. Pahami Keilmuan. — Trace the Narration. Understand the Tradition.</p>
       </div>
-
       <div class="footer-col">
         <h4>PRODUK</h4>
         <a href="#fitur" data-scroll="fitur">Fitur</a>
         <a href="#cara-kerja" data-nav="how">Cara Kerja</a>
         <a href="#harga" data-nav="pricing">Harga</a>
         <a href="#tentang" data-nav="about">Tentang</a>
-        <a href="#korpus" data-nav="browse">Korpus Lokal</a>
+        <a href="#dasbor" data-dash="dashboard">Dasbor Riset</a>
       </div>
-
       <div class="footer-col">
         <h4>LEGAL</h4>
         <a href="#tentang" data-nav="about">Kebijakan Privasi</a>
@@ -595,36 +727,12 @@
         <a href="#tentang" data-nav="about">Hak Cipta &amp; Sumber</a>
       </div>
     </div>
-
     <div class="footer-bottom">
-      <div class="page-wrap">
-        © 2026 Muhammad Naufal Whisnu &amp; PT. Partha Digital Solutions. All rights reserved. Hak cipta berlaku untuk perangkat lunak dan desain ISNAD, bukan untuk teks hadis klasik.
-      </div>
+      <div class="page-wrap">© 2026 Muhammad Naufal Whisnu &amp; PT. Partha Digital Solutions. All rights reserved. Hak cipta berlaku untuk perangkat lunak dan desain ISNAD, bukan untuk teks hadis klasik.</div>
     </div>
   </footer>
 
-  <!-- Modal info jalankan lokal -->
-  <div id="local-modal" class="modal-backdrop" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="local-modal-title">
-      <div class="modal-head">
-        <h3 id="local-modal-title">Jalankan ISNAD secara Lokal</h3>
-        <button class="icon-btn" id="close-local-modal" aria-label="Tutup">✕</button>
-      </div>
-      <p style="margin-top:0;color:var(--muted);font-size:0.92rem">
-        Workspace ini berjalan murni menggunakan Python standard library (tanpa instalasi tambahan):
-      </p>
-      <pre class="raw-json">python3 run.py status
-python3 run.py test
-python3 run.py serve</pre>
-      <p style="margin-bottom:0;color:var(--muted);font-size:0.86rem">
-        Untuk OCR penuh dan PostgreSQL, lihat panduan lengkap di <code>README.md</code>.
-      </p>
-    </div>
-  </div>
-
-  <!-- Toast pemberitahuan -->
   <div id="toast" class="toast" hidden></div>
-
-  <script src="./app.js"></script>
+  <script src="./app.js?v=13"></script>
 </body>
 </html>
