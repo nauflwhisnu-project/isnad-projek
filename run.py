@@ -21,7 +21,9 @@ import socketserver
 import sqlite3
 import subprocess
 import sys
+import urllib.error
 import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -54,6 +56,120 @@ CREDIT_COSTS: Dict[str, int] = {
 }
 
 
+ID_TO_AR_KEYWORDS: Dict[str, str] = {
+    "niat": "إنما الأعمال بالنيات",
+    "ikhlas": "الإخلاص والنية",
+    "hijrah": "الهجرة إلى الله ورسوله",
+    "wahyu": "بدء الوحي",
+    "iman": "أركان الإيمان",
+    "islam": "بني الإسلام على خمس",
+    "ihsan": "أن تعبد الله كأنك تراه",
+    "sholat": "أقيموا الصلاة",
+    "shalat": "أقيموا الصلاة",
+    "salat": "أقيموا الصلاة",
+    "puasa": "صوم رمضان",
+    "zakat": "إيتاء الزكاة",
+    "haji": "حج البيت",
+    "sedekah": "الصدقة",
+    "ilmu": "طلب العلم فريضة",
+    "akhlak": "مكارم الأخلاق",
+    "sabar": "الصبر عند الصدمة",
+    "syukur": "الشكر",
+    "jujur": "الصدق يهدي إلى البر",
+    "bohong": "إياكم والكذب",
+    "dusta": "من كذب علي متعمدا",
+    "amanah": "أداء الأمانة",
+    "marah": "لا تغضب",
+    "senyum": "تبسمك في وجه أخيك",
+    "kebersihan": "الطهور شطر الإيمان",
+    "bersih": "الطهور شطر الإيمان",
+    "tetangga": "الإحسان إلى الجار",
+    "ibu": "أمك ثم أمك",
+    "ayah": "بر الوالدين",
+    "orang tua": "بر الوالدين",
+    "silaturahmi": "صلة الرحم",
+    "saudara": "لا يؤمن أحدكم حتى يحب لأخيه",
+    "rezeki": "طلب الرزق",
+    "doa": "الدعاء هو العبادة",
+    "taubat": "التوبة",
+    "tawakal": "لو أنكم توكلتم على الله",
+    "riba": "الذهب بالذهب مثلا بمثل",
+    "bidah": "من أحدث في أمرنا هذا",
+    "bid'ah": "من أحدث في أمرنا هذا",
+    "sunnah": "عليكم بسنتي",
+    "hadis": "مصطلح الحديث",
+    "sanad": "الإسناد",
+    "rawi": "الجرح والتعديل",
+    "perawi": "الجرح والتعديل",
+    "maudhu": "الحديث الموضوع",
+    "palsu": "الحديث الموضوع",
+    "dhaif": "الحديث الضعيف",
+    "lemah": "الحديث الضعيف",
+    "sahih": "الحديث الصحيح",
+    "hasan": "الحديث الحسن",
+    "syarah": "شرح الحديث",
+    "takhrij": "تخريج الحديث",
+    "taqrib": "تقريب التهذيب",
+    "bukhari": "صحيح البخاري",
+    "muslim": "صحيح مسلم",
+    "ibn majah": "سنن ابن ماجه",
+    "ibnu majah": "سنن ابن ماجه",
+    "malu": "الحياء شعبة من الإيمان",
+    "lisan": "المسلم من سلم المسلمون من لسانه",
+    "makan": "إطعام الطعام",
+    "salam": "إفشاء السلام",
+    "cinta": "حب الرسول",
+    "fitnah": "الفرار من الفتن",
+    "masjid": "لا تمنعوا إماء الله مساجد الله",
+    "wanita": "لا تمنعوا إماء الله مساجد الله",
+    "perempuan": "لا تمنعوا إماء الله مساجد الله",
+    "hutang": "الدين",
+    "kematian": "ذكر الموت",
+    "mati": "ذكر الموت",
+    "surga": "الجنة",
+    "neraka": "النار",
+}
+
+SHAMELA_MODE_CONFIG: Dict[str, Dict[str, Any]] = {
+    "all": {"label": "Semua", "tool": "shamela_find", "book_names": [], "suffix": ""},
+    "takhrij": {
+        "label": "Takhrij & Hadis",
+        "tool": "shamela_find_scoped",
+        "book_names": ["مسند الشهاب"],
+        "suffix": "",
+    },
+    "syarah": {
+        "label": "Syarah",
+        "tool": "shamela_find_scoped",
+        "book_names": ["فتح الباري"],
+        "suffix": "",
+    },
+    "rijal": {
+        "label": "Sanad & Rijal",
+        "tool": "shamela_find_scoped",
+        "book_names": ["تهذيب الكمال", "تقريب التهذيب", "سير أعلام النبلاء"],
+        "suffix": "",
+    },
+    "fiqh": {
+        "label": "Fiqh & Hukum",
+        "tool": "shamela_find_scoped",
+        "book_names": ["المغني"],
+        "suffix": "",
+    },
+}
+
+
+def resolve_arabic_query(raw_q: str) -> Tuple[str, Optional[str]]:
+    q = raw_q.strip()
+    if re.search(r"[\u0600-\u06FF]", q):
+        return q, None
+    ql = q.lower()
+    if ql in ID_TO_AR_KEYWORDS:
+        return ID_TO_AR_KEYWORDS[ql], q
+    for key, ar in sorted(ID_TO_AR_KEYWORDS.items(), key=lambda x: -len(x[0])):
+        if key in ql:
+            return ar, q
+    return q, None
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
 
@@ -523,6 +639,153 @@ class IsnadHandler(http.server.SimpleHTTPRequestHandler):
             return self._send_json(400, {"error": "Payload JSON tidak valid."})
 
         with db_connect() as conn:
+            if path == "/api/shamela/search":
+                raw_q = str(body.get("query", "")).strip()
+                mode = str(body.get("mode", "all")).strip().lower()
+                if mode not in SHAMELA_MODE_CONFIG:
+                    mode = "all"
+                if not raw_q:
+                    return self._send_json(400, {"error": "Kata kunci wajib diisi."})
+                cfg = SHAMELA_MODE_CONFIG[mode]
+                ar_q, mapped_from = resolve_arabic_query(raw_q)
+                def call_shamela(tool_name: str, tool_args: Dict[str, Any]) -> Dict[str, Any]:
+                    payload = json.dumps({
+                        "jsonrpc": "2.0",
+                        "id": 1,
+                        "method": "tools/call",
+                        "params": {"name": tool_name, "arguments": tool_args},
+                    }).encode("utf-8")
+                    req = urllib.request.Request(
+                        "https://mcp.shamela.ws",
+                        data=payload,
+                        method="POST",
+                        headers={
+                            "Content-Type": "application/json",
+                            "Accept": "application/json, text/event-stream",
+                            "User-Agent": "ISNAD-Research/1.0",
+                        },
+                    )
+                    with urllib.request.urlopen(req, timeout=20) as resp:
+                        rpc = json.loads(resp.read().decode("utf-8"))
+                    text_blob = (rpc.get("result", {}).get("content") or [{}])[0].get("text", "{}")
+                    return json.loads(text_blob)
+
+                def parse_shamela_sources(parsed: Dict[str, Any]) -> List[Dict[str, Any]]:
+                    meta_by_key: Dict[Tuple[Any, Any], Dict[str, Any]] = {}
+                    for layer in parsed.get("layers", []) or []:
+                        for r in layer.get("results", []) or []:
+                            meta_by_key[(r.get("book_id"), r.get("page_id"))] = {
+                                "title": r.get("title"),
+                                "author": r.get("author"),
+                                "layer": layer.get("key"),
+                            }
+                    out_rows: List[Dict[str, Any]] = []
+                    for src in (parsed.get("evidence", {}) or {}).get("sources", []) or []:
+                        bid = src.get("book_id")
+                        pid = src.get("page_id")
+                        meta = meta_by_key.get((bid, pid), {})
+                        md = (src.get("citation") or {}).get("markdown", "")
+                        url_match = re.search(r"\((https://shamela\.ws/[^)]+)\)", md)
+                        label_match = re.search(r"\[([^\]]+)\]", md)
+                        url = url_match.group(1) if url_match else f"https://shamela.ws/book/{bid}/{pid}"
+                        citation_label = label_match.group(1) if label_match else (meta.get("title") or f"Kitab #{bid}")
+                        out_rows.append({
+                            "book_id": bid,
+                            "page_id": pid,
+                            "title": meta.get("title") or citation_label,
+                            "author": meta.get("author") or "",
+                            "citation": citation_label,
+                            "url": url,
+                            "text": src.get("text") or "",
+                        })
+                    return out_rows
+
+                try:
+                    tool_used = cfg["tool"]
+                    if tool_used == "shamela_find_scoped":
+                        parsed = call_shamela("shamela_find_scoped", {
+                            "query": ar_q,
+                            "book_names": cfg["book_names"],
+                            "difficulty": "medium",
+                            "limit": 12,
+                        })
+                        results = parse_shamela_sources(parsed)
+                        # Coba kata kunci lebih pendek (2 kata pertama) bila frasa penuh terlalu sempit di kitab scoped
+                        short_q = " ".join(ar_q.split()[:2])
+                        if not results and short_q and short_q != ar_q:
+                            parsed = call_shamela("shamela_find_scoped", {
+                                "query": short_q,
+                                "book_names": cfg["book_names"],
+                                "difficulty": "medium",
+                                "limit": 12,
+                            })
+                            results = parse_shamela_sources(parsed)
+                    else:
+                        parsed = call_shamela("shamela_find", {
+                            "keywords": [ar_q],
+                            "difficulty": "medium",
+                        })
+                        results = parse_shamela_sources(parsed)
+
+                    return self._send_json(200, {
+                        "query": raw_q,
+                        "arabic_query": ar_q,
+                        "mapped_from_id": bool(mapped_from),
+                        "mode": mode,
+                        "mode_label": cfg["label"],
+                        "tool_used": tool_used,
+                        "source": "mcp.shamela.ws",
+                        "results": results,
+                    })
+                except Exception as exc:
+                    return self._send_json(502, {"error": f"Gagal menghubungi MCP Syamilah: {exc}"})
+
+            if path == "/api/shamela/open":
+                try:
+                    book_id = int(body.get("book_id"))
+                    page_id = int(body.get("page_id"))
+                except (TypeError, ValueError):
+                    return self._send_json(400, {"error": "book_id dan page_id wajib berupa angka."})
+                try:
+                    payload = json.dumps({
+                        "jsonrpc": "2.0",
+                        "id": 1,
+                        "method": "tools/call",
+                        "params": {
+                            "name": "shamela_open",
+                            "arguments": {"book_id": book_id, "page_id": page_id, "max_chars": 4000},
+                        },
+                    }).encode("utf-8")
+                    req = urllib.request.Request(
+                        "https://mcp.shamela.ws",
+                        data=payload,
+                        method="POST",
+                        headers={
+                            "Content-Type": "application/json",
+                            "Accept": "application/json, text/event-stream",
+                            "User-Agent": "ISNAD-Research/1.0",
+                        },
+                    )
+                    with urllib.request.urlopen(req, timeout=20) as resp:
+                        rpc = json.loads(resp.read().decode("utf-8"))
+                    text_blob = (rpc.get("result", {}).get("content") or [{}])[0].get("text", "{}")
+                    parsed = json.loads(text_blob)
+                    md = (parsed.get("citation") or {}).get("markdown", "")
+                    url_match = re.search(r"\((https://shamela\.ws/[^)]+)\)", md)
+                    label_match = re.search(r"\[([^\]]+)\]", md)
+                    nav = parsed.get("navigation") or {}
+                    return self._send_json(200, {
+                        "book_id": parsed.get("book_id", book_id),
+                        "page_id": parsed.get("page_id", page_id),
+                        "citation": label_match.group(1) if label_match else f"Kitab #{book_id}",
+                        "url": url_match.group(1) if url_match else f"https://shamela.ws/book/{book_id}/{page_id}",
+                        "text": parsed.get("text") or "",
+                        "previous_page_id": nav.get("previous_page_id"),
+                        "next_page_id": nav.get("next_page_id"),
+                    })
+                except Exception as exc:
+                    return self._send_json(502, {"error": f"Gagal membuka halaman Syamilah: {exc}"})
+
             if path == "/api/auth/register":
                 name = str(body.get("name", "")).strip()
                 email = str(body.get("email", "")).strip().lower()

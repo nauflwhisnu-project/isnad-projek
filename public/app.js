@@ -610,18 +610,30 @@ function getFilteredRecords() {
   return items;
 }
 
+function highlightText(raw, query) {
+  const safe = esc(raw);
+  const q = String(query || '').trim();
+  if (!q || q.length < 2) return safe;
+  try {
+    const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return safe.replace(new RegExp(`(${escapedQ})`, 'gi'), '<mark style="background:#fef08a;color:#111827;padding:0 2px;border-radius:3px">$1</mark>');
+  } catch {
+    return safe;
+  }
+}
+
 function renderSearchResults(saveHistory = false) {
   const items = getFilteredRecords();
+  const q = $('search-input').value.trim();
   if (saveHistory) {
-    const q = $('search-input').value.trim();
     const meta = readMeta();
     meta.searchHistory.unshift({ q, count: items.length, at: new Date().toISOString() });
     meta.searchHistory = meta.searchHistory.slice(0, 12);
     writeMeta(meta);
   }
-  $('result-meta').textContent = `Menampilkan ${items.length} dari ${(state.data?.records || []).length} rekaman.`;
+  $('result-meta').textContent = `Menampilkan ${items.length} dari ${(state.data?.records || []).length} rekaman lokal.`;
   if (!items.length) {
-    $('records-list').innerHTML = '<div class="empty-state"><strong>Tidak ditemukan</strong><p>Coba kata kunci atau ubah filter.</p></div>';
+    $('records-list').innerHTML = '<div class="empty-state"><strong>Tidak ditemukan di korpus lokal</strong><p>Lihat hasil <strong>Syamilah Live</strong> di atas untuk pencarian seluruh kitab di Maktabah Syamilah.</p></div>';
     return;
   }
   $('records-list').innerHTML = items.map((r) => `
@@ -632,14 +644,152 @@ function renderSearchResults(saveHistory = false) {
         ${state.bookmarks.has(r.id) ? '<span class="badge badge-accent">★ Tersimpan</span>' : ''}
         ${r.volume_warning ? `<span class="badge badge-warn">${esc(r.volume_warning)}</span>` : ''}
       </div>
-      <strong>${esc(r.book_title_latin)}</strong>
+      <strong>${highlightText(r.book_title_latin, q)}</strong>
       <div class="meta-line">${esc(r.locator)}</div>
-      <div class="arabic-preview">${esc(r.text_ar)}</div>
+      <div class="arabic-preview">${highlightText(r.text_ar, q)}</div>
+      ${r.text_id ? `<p class="meta-line" style="margin-top:8px;color:var(--ink-secondary);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${highlightText(r.text_id, q)}</p>` : ''}
     </div>
   `).join('');
   $('records-list').querySelectorAll('.record-card').forEach((card) => {
     card.addEventListener('click', () => openDetail(card.dataset.id));
   });
+}
+
+let currentShamelaMode = 'all';
+let lastShamelaQuery = '';
+
+async function searchShamelaLive(query, targetEl, mode = currentShamelaMode) {
+  const q = String(query || '').trim();
+  if (!q) {
+    showToast('Ketik kata kunci (Indonesia atau Arab) untuk mencari di Maktabah Syamilah.');
+    return;
+  }
+  currentShamelaMode = mode;
+  lastShamelaQuery = q;
+  const webUrl = `https://shamela.ws/search?q=${encodeURIComponent(q)}`;
+  const modes = [
+    ['all', 'Semua'],
+    ['takhrij', 'Takhrij & Hadis'],
+    ['syarah', 'Syarah'],
+    ['rijal', 'Sanad & Rijal'],
+    ['fiqh', 'Fiqh & Hukum'],
+  ];
+  const tabsHtml = `
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">
+      ${modes.map(([k, label]) => `
+        <button type="button" class="badge ${mode === k ? 'badge-verified' : 'badge-neutral'}" style="cursor:pointer;padding:5px 11px;font-size:0.75rem" data-shamela-mode="${k}">${label}</button>
+      `).join('')}
+    </div>
+  `;
+
+  targetEl.hidden = false;
+  targetEl.innerHTML = `${tabsHtml}<p class="meta-line" style="margin:0">⏳ Menghubungi <strong>mcp.shamela.ws</strong> untuk <code>${esc(q)}</code>...</p>`;
+
+  if (state.backendMode !== 'local_api') {
+    targetEl.innerHTML = `
+      ${tabsHtml}
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <div>
+          <p class="eyebrow" style="margin-bottom:4px">MAKTABAH SYAMILAH</p>
+          <p class="meta-line" style="margin:0">Mode statis (GitHub Pages) tidak bisa memanggil proxy MCP langsung. Buka pencarian di situs resmi:</p>
+        </div>
+        <a class="btn-primary" href="${esc(webUrl)}" target="_blank" rel="noopener">Cari di shamela.ws ↗</a>
+      </div>`;
+    return;
+  }
+
+  try {
+    const res = await api('/api/shamela/search', {
+      method: 'POST',
+      body: JSON.stringify({ query: q, mode }),
+    });
+    const rows = res.results || [];
+    const mappingBadge = res.mapped_from_id
+      ? `<span class="badge badge-accent" style="margin-left:6px">ID → AR: ${esc(res.arabic_query)}</span>`
+      : '';
+
+    const headerHtml = `
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px">
+          <span class="badge badge-verified">● Live · mcp.shamela.ws</span>
+          ${mappingBadge}
+          <strong style="font-size:0.88rem">${rows.length} sumber · ${esc(res.mode_label || mode)}</strong>
+        </div>
+        <button type="button" class="text-link" id="close-shamela-panel">Tutup ✕</button>
+      </div>
+      ${tabsHtml}
+    `;
+
+    if (!rows.length) {
+      targetEl.innerHTML = `
+        ${headerHtml}
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <p class="meta-line" style="margin:0">Tidak ada hasil untuk kategori ini dengan kata kunci <strong>${esc(res.arabic_query || q)}</strong>. Coba tab lain atau kata kunci Arab.</p>
+          <a class="btn-outline" href="${esc(webUrl)}" target="_blank" rel="noopener">Coba di shamela.ws ↗</a>
+        </div>`;
+    } else {
+      targetEl.innerHTML = `
+        ${headerHtml}
+        <div class="dash-list">
+          ${rows.slice(0, 10).map((item) => `
+            <div class="dash-card" style="padding:14px">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">
+                <div>
+                  <strong>${esc(item.citation || item.title)}</strong>
+                  ${item.author ? `<div class="meta-line">${esc(item.author)}</div>` : ''}
+                </div>
+                <button type="button" class="btn-primary" style="padding:6px 12px;font-size:0.76rem" data-open-shamela-book="${esc(item.book_id)}" data-open-shamela-page="${esc(item.page_id)}">Baca di ISNAD</button>
+              </div>
+              ${item.text ? `<div class="arabic-preview" style="margin-top:8px;max-height:4.6em">${esc(item.text)}</div>` : ''}
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    targetEl.querySelector('#close-shamela-panel')?.addEventListener('click', () => { targetEl.hidden = true; });
+    targetEl.querySelectorAll('[data-shamela-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => searchShamelaLive(lastShamelaQuery, targetEl, btn.dataset.shamelaMode));
+    });
+    targetEl.querySelectorAll('[data-open-shamela-book]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openShamelaReader(Number(btn.dataset.openShamelaBook), Number(btn.dataset.openShamelaPage));
+      });
+    });
+  } catch (err) {
+    targetEl.innerHTML = `
+      ${tabsHtml}
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <p class="callout" style="margin:0;flex:1">${esc(err.message)}</p>
+        <a class="btn-outline" href="${esc(webUrl)}" target="_blank" rel="noopener">Buka shamela.ws ↗</a>
+      </div>`;
+  }
+}
+
+let currentShamelaPage = null;
+
+async function openShamelaReader(bookId, pageId) {
+  const modal = $('shamela-reader-modal');
+  modal.hidden = false;
+  $('sr-title').textContent = 'Memuat halaman dari Maktabah Syamilah...';
+  $('sr-body').textContent = '⏳ Mengambil teks lengkap...';
+  $('sr-prev').disabled = true;
+  $('sr-next').disabled = true;
+  try {
+    const res = await api('/api/shamela/open', {
+      method: 'POST',
+      body: JSON.stringify({ book_id: bookId, page_id: pageId }),
+    });
+    currentShamelaPage = res;
+    $('sr-title').textContent = res.citation || `Kitab #${bookId}`;
+    $('sr-body').textContent = res.text || '(Halaman kosong)';
+    $('sr-source-link').href = res.url || `https://shamela.ws/book/${bookId}/${pageId}`;
+    $('sr-prev').disabled = !res.previous_page_id;
+    $('sr-next').disabled = !res.next_page_id;
+  } catch (err) {
+    $('sr-title').textContent = 'Gagal memuat halaman';
+    $('sr-body').textContent = err.message;
+  }
 }
 
 function openDetail(id) {
@@ -659,8 +809,10 @@ function openDetail(id) {
     <div class="detail-actions">
       <button class="btn-outline" id="detail-bookmark-btn">${saved ? '★ Hapus Simpanan' : '☆ Simpan Hadis'}</button>
       <button class="btn-primary" id="detail-note-btn">Catat di Workspace</button>
+      <button class="btn-outline" id="detail-shamela-btn">Cek di Maktabah Syamilah ↗</button>
       ${String(r.id).startsWith('manual:') ? `<button class="btn-outline" id="detail-del-manual-btn">Hapus Hadis Manual</button>` : ''}
     </div>
+    <div id="detail-shamela-panel" class="dash-card" hidden style="margin-bottom:14px"></div>
     <p class="callout">${esc(r.notes)}</p>
     <div class="arabic-full">${esc(r.text_ar)}</div>
     ${r.text_id ? `<div style="background:var(--surface-soft);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:0 0 16px"><div class="eyebrow" style="margin-bottom:6px">TERJEMAHAN INDONESIA</div><p style="margin:0;color:var(--ink-secondary);line-height:1.7">${esc(r.text_id)}</p></div>` : ''}
@@ -675,6 +827,11 @@ function openDetail(id) {
     <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600;font-size:0.88rem">Lihat Payload JSON Asli</summary><pre class="raw-json">${esc(JSON.stringify(r.raw_record, null, 2))}</pre></details>
   `;
   $('detail-bookmark-btn').addEventListener('click', () => toggleBookmark(id));
+  $('detail-shamela-btn').addEventListener('click', () => {
+    const cleanWords = normalizeArabic(r.text_ar || '').split(/\s+/).slice(-10).join(' ');
+    const snippet = cleanWords || r.book_title_ar || '';
+    searchShamelaLive(snippet, $('detail-shamela-panel'));
+  });
   const delManualBtn = $('detail-del-manual-btn');
   if (delManualBtn) {
     delManualBtn.addEventListener('click', () => {
@@ -1234,9 +1391,13 @@ function wireEvents() {
 
   $('dash-quick-search-form').addEventListener('submit', (e) => {
     e.preventDefault();
-    $('search-input').value = $('dash-top-search').value.trim();
+    const q = $('dash-top-search').value.trim();
+    $('search-input').value = q;
     showDashView('search');
     renderSearchResults(true);
+    if (q && state.backendMode === 'local_api') {
+      searchShamelaLive(q, $('shamela-live-panel'));
+    }
   });
 
   $('toggle-manual-hadith').addEventListener('click', () => {
@@ -1290,7 +1451,47 @@ function wireEvents() {
     showToast(`Hadis ${rec.book_title_latin} berhasil ditambahkan!`);
   });
 
-  $('search-form').addEventListener('submit', (e) => { e.preventDefault(); renderSearchResults(true); });
+  $('search-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    renderSearchResults(true);
+    const q = $('search-input').value.trim();
+    if (q && state.backendMode === 'local_api') {
+      searchShamelaLive(q, $('shamela-live-panel'));
+    }
+  });
+  $('search-shamela-btn').addEventListener('click', () => {
+    const q = $('search-input').value.trim() || 'إنما الأعمال بالنيات';
+    searchShamelaLive(q, $('shamela-live-panel'));
+  });
+
+  // Shamela In-App Reader Modal controls
+  $('sr-close').addEventListener('click', () => { $('shamela-reader-modal').hidden = true; });
+  $('shamela-reader-modal').addEventListener('click', (e) => {
+    if (e.target === $('shamela-reader-modal')) $('shamela-reader-modal').hidden = true;
+  });
+  $('sr-prev').addEventListener('click', () => {
+    if (currentShamelaPage?.previous_page_id) {
+      openShamelaReader(currentShamelaPage.book_id, currentShamelaPage.previous_page_id);
+    }
+  });
+  $('sr-next').addEventListener('click', () => {
+    if (currentShamelaPage?.next_page_id) {
+      openShamelaReader(currentShamelaPage.book_id, currentShamelaPage.next_page_id);
+    }
+  });
+  $('sr-save-note').addEventListener('click', () => {
+    if (!currentShamelaPage) return;
+    $('shamela-reader-modal').hidden = true;
+    if (!state.user) {
+      showToast('Silakan masuk untuk menyimpan catatan ke Workspace.');
+      return showPublicView('login');
+    }
+    resetProjectForm();
+    $('project-title').value = `Takhrij: ${currentShamelaPage.citation}`;
+    $('project-topic').value = 'Rujukan Maktabah Syamilah';
+    $('project-content').value = `Sumber: ${currentShamelaPage.citation}\nTautan: ${currentShamelaPage.url}\n\nTeks Arab:\n${currentShamelaPage.text}\n\nCatatan:\n- `;
+    showDashView('workspace');
+  });
   ['search-input', 'filter-book', 'filter-source', 'filter-sort', 'filter-narrator', 'filter-number'].forEach((id) => {
     $(id).addEventListener('input', () => renderSearchResults(false));
     $(id).addEventListener('change', () => renderSearchResults(false));

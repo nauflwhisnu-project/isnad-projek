@@ -29,7 +29,7 @@
       },
     };
   </script>
-  <link rel="stylesheet" href="./styles.css?v=12" />
+  <link rel="stylesheet" href="./styles.css?v=14" />
 </head>
 <body>
   <!-- ================= PUBLIC HEADER (Landing / Auth) ================= -->
@@ -467,7 +467,10 @@
               <input type="search" id="search-input" placeholder="إنما الأعمال · niat · 1 · nama perawi..." />
             </div>
             <button type="submit" class="btn-primary btn-lg">Cari</button>
+            <button type="button" class="btn-outline btn-lg" id="search-shamela-btn" title="Cari langsung ke server MCP Maktabah Syamilah">Syamilah Live</button>
           </form>
+
+          <div id="shamela-live-panel" class="dash-card" hidden style="margin-bottom:16px"></div>
 
           <div class="filter-bar">
             <select id="filter-book" aria-label="Koleksi">
@@ -732,7 +735,31 @@
     </div>
   </footer>
 
+  <!-- Modal Pembaca Halaman Maktabah Syamilah di Dalam ISNAD -->
+  <div id="shamela-reader-modal" class="modal-backdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" style="width:min(760px,100%);max-height:88vh;display:flex;flex-direction:column;gap:12px">
+      <div class="modal-head" style="margin:0">
+        <div>
+          <span class="badge badge-verified">● Live · Maktabah Syamilah</span>
+          <h3 id="sr-title" style="margin:6px 0 0">Memuat halaman...</h3>
+        </div>
+        <button class="icon-btn" id="sr-close" aria-label="Tutup">✕</button>
+      </div>
+      <div id="sr-body" class="arabic-full" style="margin:0;overflow-y:auto;flex:1;min-height:180px;max-height:58vh"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:6px;border-top:1px solid var(--border-subtle)">
+        <div style="display:flex;gap:8px">
+          <button type="button" class="btn-outline" id="sr-prev" disabled>← Sebelumnya</button>
+          <button type="button" class="btn-outline" id="sr-next" disabled>Berikutnya →</button>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button type="button" class="btn-primary" id="sr-save-note">Catat ke Workspace</button>
+          <a id="sr-source-link" class="text-link" href="#" target="_blank" rel="noopener">Sumber ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" hidden></div>
-  <script src="./app.js?v=13"></script>
+  <script src="./app.js?v=17"></script>
 </body>
 </html>
