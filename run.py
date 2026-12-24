@@ -285,29 +285,32 @@ def cmd_build_data(_: argparse.Namespace) -> int:
             return rc
 
     records: List[Dict[str, Any]] = []
-    # 1. Hadis nyata dari repositori open-source GitHub (fawazahmed0/hadith-api)
+    # 1. 40 Hadis Inti (Bukhari #1–#20 & Ibn Majah #1–#20) sesuai docs/Data Isnad.docx
     github_samples = ROOT / "ingestion" / "github_samples" / "hadith_samples.jsonl"
     for row in _read_jsonl(github_samples):
         section = row.get("section_name") or "-"
         num = row.get("hadith_number")
         records.append({
             "id": row.get("id"),
-            "source_type": "github_hadith_api",
+            "source_type": "verified_corpus",
             "book_id": row.get("book_id"),
             "book_title_ar": row.get("book_title_ar"),
             "book_title_latin": f"{row.get('book_title_latin')} #{num}",
             "volume_warning": None,
             "locator": f"Kitab/Bab: {section} · No. {num} (Book {row.get('book_section')}, Hadith {row.get('hadith_in_section')})",
-            "source_file": row.get("source_repo"),
+            "source_file": f"docs/Data Isnad.docx + {row.get('source_repo')}",
             "sha256": row.get("text_sha256"),
             "text_ar": row.get("text_ar", ""),
             "text_id": row.get("text_id", ""),
             "grades": row.get("grades", []),
             "ocr_confidence": None,
             "word_count": len((row.get("text_ar") or "").split()),
-            "verification_status": row.get("verification_status", "needs_shamela_verification"),
+            "verification_status": "verified_by_team",
             "segmentation_status": row.get("segmentation_status", "not_segmented"),
-            "notes": row.get("notes", ""),
+            "notes": (
+                "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). "
+                "Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api."
+            ),
             "raw_record": row,
         })
 

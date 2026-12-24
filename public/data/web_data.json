@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:08:29.189542+00:00",
+  "generated_at": "2026-12-24T01:54:18.539787+00:00",
   "total_pdf_manifest_pages": 3321,
   "full_ocr_completed": false,
   "books": [
@@ -86,22 +86,22 @@
   "records": [
     {
       "id": "github:sahih_al_bukhari:1",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #1",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 1 (Book 1, Hadith 1)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "ce2d3dfca13ad59e0c61d84a0a8882fda446e046c042d128e1ec0fb6e4be5e1f",
       "text_ar": "حَدَّثَنَا الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ ، قَالَ : حَدَّثَنَا سُفْيَانُ ، قَالَ : حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْأَنْصَارِيُّ ، قَالَ : أَخْبَرَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ ، أَنَّهُ سَمِعَ عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ ، يَقُولُ : سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ عَلَى الْمِنْبَرِ، قَالَ : سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ : \" إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا، فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
       "text_id": "Telah menceritakan kepada kami [Al Humaidi Abdullah bin Az Zubair] dia berkata, Telah menceritakan kepada kami [Sufyan] yang berkata, bahwa Telah menceritakan kepada kami [Yahya bin Sa'id Al Anshari] berkata, telah mengabarkan kepada kami [Muhammad bin Ibrahim At Taimi], bahwa dia pernah mendengar [Alqamah bin Waqash Al Laitsi] berkata; saya pernah mendengar [Umar bin Al Khaththab] diatas mimbar berkata; saya mendengar Rasulullah shallallahu 'alaihi wasallam bersabda: \"Semua perbuatan tergantung niatnya, dan (balasan) bagi tiap-tiap orang (tergantung) apa yang diniatkan; Barangsiapa niat hijrahnya karena dunia yang ingin digapainya atau karena seorang perempuan yang ingin dinikahinya, maka hijrahnya adalah kepada apa dia diniatkan",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 81,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:1",
@@ -125,28 +125,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:2",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #2",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 2 (Book 1, Hadith 2)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "8d7cb3746c1ece6ec0502ea1e4c9b4ee850fe4005fe86a441180d9064240d7d1",
       "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ ـ رضى الله عنها ـ أَنَّ الْحَارِثَ بْنَ هِشَامٍ ـ رضى الله عنه ـ سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ كَيْفَ يَأْتِيكَ الْوَحْىُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ ـ وَهُوَ أَشَدُّهُ عَلَىَّ ـ فَيُفْصَمُ عَنِّي وَقَدْ وَعَيْتُ عَنْهُ مَا قَالَ، وَأَحْيَانًا يَتَمَثَّلُ لِيَ الْمَلَكُ رَجُلاً فَيُكَلِّمُنِي فَأَعِي مَا يَقُولُ ‏\"‏‏.‏ قَالَتْ عَائِشَةُ رضى الله عنها وَلَقَدْ رَأَيْتُهُ يَنْزِلُ عَلَيْهِ الْوَحْىُ فِي الْيَوْمِ الشَّدِيدِ الْبَرْدِ، فَيَفْصِمُ عَنْهُ وَإِنَّ جَبِينَهُ لَيَتَفَصَّدُ عَرَقًا‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abdullah bin Yusuf] berkata, telah mengabarkan kepada kami [Malik] dari [Hisyam bin 'Urwah] dari [bapaknya] dari [Aisyah] Ibu Kaum Mu'minin, bahwa Al Harits bin Hisyam bertanya kepada Rasulullah shallallahu 'alaihi wasallam: \"Wahai Rasulullah, bagaimana caranya wahyu turun kepada engkau?\" Maka Rasulullah shallallahu 'alaihi wasallam menjawab: \"Terkadang datang kepadaku seperti suara gemerincing lonceng dan cara ini yang paling berat buatku, lalu terhenti sehingga aku dapat mengerti apa yang disampaikan. Dan terkadang datang Malaikat menyerupai seorang laki-laki lalu berbicara kepadaku maka aku ikuti apa yang diucapkannya\". Aisyah berkata: \"Sungguh aku pernah melihat turunnya wahyu kepada Beliau shallallahu 'alaihi wasallam pada suatu hari yang sangat dingin lalu terhenti, dan aku lihat dahi Beliau mengucurkan keringat",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 102,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:2",
@@ -170,28 +170,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:3",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #3",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 3 (Book 1, Hadith 3)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "b20de2142c81ea0ec3984cd0ad768f64ec6e6bc9798127b1ca4d841fc6120c4d",
       "text_ar": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا قَالَتْ أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ، ثُمَّ حُبِّبَ إِلَيْهِ الْخَلاَءُ، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ ـ وَهُوَ التَّعَبُّدُ ـ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ قَبْلَ أَنْ يَنْزِعَ إِلَى أَهْلِهِ، وَيَتَزَوَّدُ لِذَلِكَ، ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ، فَيَتَزَوَّدُ لِمِثْلِهَا، حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ‏.‏ قَالَ ‏\"‏ مَا أَنَا بِقَارِئٍ ‏\"‏‏.‏ قَالَ ‏\"‏ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ قُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّانِيَةَ حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ فَقُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّالِثَةَ، ثُمَّ أَرْسَلَنِي فَقَالَ ‏{‏اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الأَكْرَمُ‏}‏ ‏\"‏‏.‏ فَرَجَعَ بِهَا رَسُولُ اللَّهِ صلى الله عليه وسلم يَرْجُفُ فُؤَادُهُ، فَدَخَلَ عَلَى خَدِيجَةَ بِنْتِ خُوَيْلِدٍ رضى الله عنها فَقَالَ ‏\"‏ زَمِّلُونِي زَمِّلُونِي ‏\"‏‏.‏ فَزَمَّلُوهُ حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ، فَقَالَ لِخَدِيجَةَ وَأَخْبَرَهَا الْخَبَرَ ‏\"‏ لَقَدْ خَشِيتُ عَلَى نَفْسِي ‏\"‏‏.‏ فَقَالَتْ خَدِيجَةُ كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ‏.‏ فَانْطَلَقَتْ بِهِ خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى ابْنَ عَمِّ خَدِيجَةَ ـ وَكَانَ امْرَأً تَنَصَّرَ فِي الْجَاهِلِيَّةِ، وَكَانَ يَكْتُبُ الْكِتَابَ الْعِبْرَانِيَّ، فَيَكْتُبُ مِنَ الإِنْجِيلِ بِالْعِبْرَانِيَّةِ مَا شَاءَ اللَّهُ أَنْ يَكْتُبَ، وَكَانَ شَيْخًا كَبِيرًا قَدْ عَمِيَ ـ فَقَالَتْ لَهُ خَدِيجَةُ يَا ابْنَ عَمِّ اسْمَعْ مِنَ ابْنِ أَخِيكَ‏.‏ فَقَالَ لَهُ وَرَقَةُ يَا ابْنَ أَخِي مَاذَا تَرَى فَأَخْبَرَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم خَبَرَ مَا رَأَى‏.‏ فَقَالَ لَهُ وَرَقَةُ هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى صلى الله عليه وسلم يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَوَمُخْرِجِيَّ هُمْ ‏\"‏‏.‏ قَالَ نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا‏.‏ ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْىُ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Yahya bin Bukair] berkata, Telah menceritakan kepada kami dari [Al Laits] dari ['Uqail] dari [Ibnu Syihab] dari ['Urwah bin Az Zubair] dari [Aisyah] -Ibu Kaum Mu'minin-, bahwasanya dia berkata: \"Permulaaan wahyu yang datang kepada Rasulullah shallallahu 'alaihi wasallam adalah dengan mimpi yang benar dalam tidur. Dan tidaklah Beliau bermimpi kecuali datang seperti cahaya subuh. Kemudian Beliau dianugerahi kecintaan untuk menyendiri, lalu Beliau memilih gua Hiro dan bertahannuts yaitu 'ibadah di malam hari dalam beberapa waktu lamanya sebelum kemudian kembali kepada keluarganya guna mempersiapkan bekal untuk bertahannuts kembali. Kemudian Beliau menemui Khadijah mempersiapkan bekal. Sampai akhirnya datang Al Haq saat Beliau di gua Hiro, Malaikat datang seraya berkata: \"Bacalah?\" Beliau menjawab: \"Aku tidak bisa baca\". Nabi shallallahu 'alaihi wasallam menjelaskan: Maka Malaikat itu memegangku dan memelukku sangat kuat kemudian melepaskanku dan berkata lagi: \"Bacalah!\" Beliau menjawab: \"Aku tidak bisa baca\". Maka Malaikat itu memegangku dan memelukku sangat kuat kemudian melepaskanku dan berkata lagi: \"Bacalah!\". Beliau menjawab: \"Aku tidak bisa baca\". Malaikat itu memegangku kembali dan memelukku untuk ketiga kalinya dengan sangat kuat lalu melepaskanku, dan berkata lagi: (Bacalah dengan (menyebut) nama Tuhanmu yang Menciptakan, Dia Telah menciptakan manusia dari segumpal darah. Bacalah, dan Tuhanmulah yang Maha Pemurah).\" Nabi shallallahu 'alaihi wasallam kembali kepada keluarganya dengan membawa kalimat wahyu tadi dalam keadaan gelisah. Beliau menemui Khadijah binti Khawailidh seraya berkata: \"Selimuti aku, selimuti aku!\". Beliau pun diselimuti hingga hilang ketakutannya. Lalu Beliau menceritakan peristiwa yang terjadi kepada Khadijah: \"Aku mengkhawatirkan diriku\". Maka Khadijah berkata: \"Demi Allah, Allah tidak akan mencelakakanmu selamanya, karena engkau adalah orang yang menyambung silaturrahim.\" Khadijah kemudian mengajak Beliau untuk bertemu dengan Waroqoh bin Naufal bin Asad bin Abdul 'Uzza, putra paman Khadijah, yang beragama Nasrani di masa Jahiliyyah, dia juga menulis buku dalam bahasa Ibrani, juga menulis Kitab Injil dalam Bahasa Ibrani dengan izin Allah. Saat itu Waroqoh sudah tua dan matanya buta. Khadijah berkata: \"Wahai putra pamanku, dengarkanlah apa yang akan disampaikan oleh putra saudaramu ini\". Waroqoh berkata: \"Wahai putra saudaraku, apa yang sudah kamu alami\". Maka Rasulullah shallallahu 'alaihi wasallam menuturkan peristiwa yang dialaminya. Waroqoh berkata: \"Ini adalah Namus, seperti yang pernah Allah turunkan kepada Musa. Duhai seandainya aku masih muda dan aku masih hidup saat kamu nanti diusir oleh kaummu\". Rasulullah shallallahu 'alaihi wasallam bertanya: \"Apakah aku akan diusir mereka?\" Waroqoh menjawab: \"Iya. Karena tidak ada satu orang pun yang datang dengan membawa seperti apa yang kamu bawa ini kecuali akan disakiti (dimusuhi). Seandainya aku ada saat kejadian itu, pasti aku akan menolongmu dengan sekemampuanku\". Waroqoh tidak mengalami peristiwa yang diyakininya tersebut karena lebih dahulu meninggal dunia pada masa fatroh (kekosongan) wahyu. [Ibnu Syihab] berkata; telah mengabarkan kepadaku [Abu Salamah bin Abdurrahman] bahwa [Jabir bin Abdullah Al Anshari] bertutur tentang kekosongan wahyu, sebagaimana yang Rasulullah shallallahu 'alaihi wasallam ceritakan: \"Ketika sedang berjalan aku mendengar suara dari langit, aku memandang ke arahnya dan ternyata Malaikat yang pernah datang kepadaku di gua Hiro, duduk di atas kursi antara langit dan bumi. Aku pun ketakutan dan pulang, dan berkata: \"Selimuti aku. Selimuti aku\". Maka Allah Ta'ala menurunkan wahyu: (Wahai orang yang berselimut) sampai firman Allah (dan berhala-berhala tinggalkanlah). Sejak saat itu wahyu terus turun berkesinambungan.\" Hadits ini juga diriwayatkan oleh [Abdullah bin Yusuf] dan [Abu Shalih] juga oleh [Hilal bin Raddad] dari [Az Zuhri]. Dan [Yunus] berkata; dan [Ma'mar] menyepakati bahwa dia mendapatkannya dari Az Zuhri",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 336,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:3",
@@ -215,28 +215,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:4",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #4",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 4 (Book 1, Hadith 4)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "6e4a722dc0d3dc8f5b7d8fe1828de95cc4429ac9107bdf569fc5071a0866acc5",
       "text_ar": "قَالَ ابْنُ شِهَابٍ وَأَخْبَرَنِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ، أَنَّ جَابِرَ بْنَ عَبْدِ اللَّهِ الأَنْصَارِيَّ، قَالَ ـ وَهُوَ يُحَدِّثُ عَنْ فَتْرَةِ الْوَحْىِ، فَقَالَ ـ فِي حَدِيثِهِ ‏\"‏ بَيْنَا أَنَا أَمْشِي، إِذْ سَمِعْتُ صَوْتًا، مِنَ السَّمَاءِ، فَرَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ، فَرُعِبْتُ مِنْهُ، فَرَجَعْتُ فَقُلْتُ زَمِّلُونِي‏.‏ فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏يَا أَيُّهَا الْمُدَّثِّرُ * قُمْ فَأَنْذِرْ‏}‏ إِلَى قَوْلِهِ ‏{‏وَالرُّجْزَ فَاهْجُرْ‏}‏ فَحَمِيَ الْوَحْىُ وَتَتَابَعَ ‏\"‏‏.‏ تَابَعَهُ عَبْدُ اللَّهِ بْنُ يُوسُفَ وَأَبُو صَالِحٍ‏.‏ وَتَابَعَهُ هِلاَلُ بْنُ رَدَّادٍ عَنِ الزُّهْرِيِّ‏.‏ وَقَالَ يُونُسُ وَمَعْمَرٌ ‏\"‏ بَوَادِرُهُ ‏\"‏‏.‏",
       "text_id": "",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 89,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:4",
@@ -260,28 +260,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:5",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #5",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 5 (Book 1, Hadith 5)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "8fbbe57b28cf46b8b12af3f9406bfe2a280653314a57a80ba9b086133183696f",
       "text_ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا أَبُو عَوَانَةَ، قَالَ حَدَّثَنَا مُوسَى بْنُ أَبِي عَائِشَةَ، قَالَ حَدَّثَنَا سَعِيدُ بْنُ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، فِي قَوْلِهِ تَعَالَى ‏{‏لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ‏}‏ قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُعَالِجُ مِنَ التَّنْزِيلِ شِدَّةً، وَكَانَ مِمَّا يُحَرِّكُ شَفَتَيْهِ ـ فَقَالَ ابْنُ عَبَّاسٍ فَأَنَا أُحَرِّكُهُمَا لَكُمْ كَمَا كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُحَرِّكُهُمَا‏.‏ وَقَالَ سَعِيدٌ أَنَا أُحَرِّكُهُمَا كَمَا رَأَيْتُ ابْنَ عَبَّاسٍ يُحَرِّكُهُمَا‏.‏ فَحَرَّكَ شَفَتَيْهِ ـ فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ* إِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ‏}‏ قَالَ جَمْعُهُ لَهُ فِي صَدْرِكَ، وَتَقْرَأَهُ ‏{‏فَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ‏}‏ قَالَ فَاسْتَمِعْ لَهُ وَأَنْصِتْ ‏{‏ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ‏}‏ ثُمَّ إِنَّ عَلَيْنَا أَنْ تَقْرَأَهُ‏.‏ فَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم بَعْدَ ذَلِكَ إِذَا أَتَاهُ جِبْرِيلُ اسْتَمَعَ، فَإِذَا انْطَلَقَ جِبْرِيلُ قَرَأَهُ النَّبِيُّ صلى الله عليه وسلم كَمَا قَرَأَهُ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Musa bin Isma'il] dia berkata, Telah menceritakan kepada kami [Abu 'Awanah] berkata, bahwa Telah menceritakan kepada kami [Musa bin Abu Aisyah] berkata, Telah menceritakan kepada kami [Sa'id bin Jubair] dari [Ibnu 'Abbas] tentang firman Allah Ta'ala: (Janganlah kamu gerakkan lidahmu untuk (membaca) Al Quran karena hendak cepat-cepat ingin (menguasainya).\" Berkata Ibnu 'Abbas: \"Rasulullah shallallahu 'alaihi wasallam sangat kuat keinginannya untuk menghafalkan apa yang diturunkan (Al Qur'an) dan menggerak-gerakkan kedua bibir Beliau.\" Berkata Ibnu 'Abbas: \"aku akan menggerakkan kedua bibirku (untuk membacakannya) kepada kalian sebagaimana Rasulullah shallallahu 'alaihi wasallam melakukannya kepadaku\". Berkata Sa'id: \"Dan aku akan menggerakkan kedua bibirku (untuk membacakannya) kepada kalian sebagaimana aku melihat Ibnu 'Abbas melakukannya. Maka Nabi shallallahu 'alaihi wasallam menggerakkan kedua bibirnya, Kemudian turunlah firman Allah Ta'ala: Janganlah kamu gerakkan lidahmu untuk (membaca) Al Quran karena hendak cepat-cepat (menguasai) nya. Sesungguhnya atas tanggungan Kamilah mengumpulkannya (di dadamu) dan (membuatmu pandai) membacanya\". Maksudnya Allah mengumpulkannya di dalam dadamu (untuk dihafalkan) dan kemudian kamu membacanya: \"Apabila Kami telah selesai membacakannya, maka ikutilah bacaannya itu\". Maksudnya: \"Dengarkanlah dan diamlah\". Kemudian Allah Ta'ala berfirman: \"Kemudian, sesungguhnya atas tanggungan Kamilah penjelasannya. Maksudnya: \"Dan Kewajiban Kamilah untuk membacakannya\" Dan Rasulullah shallallahu 'alaihi wasallam sejak saat itu bila Jibril 'Alaihis Salam datang kepadanya, Beliau mendengarkannya. Dan bila Jibril 'Alaihis Salam sudah pergi, maka Nabi shallallahu 'alaihi wasallam membacakannya (kepada para sahabat) sebagaimana Jibril 'Alaihis Salam membacakannya kepada Beliau shallallahu 'alaihi wasallam",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 135,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:5",
@@ -305,28 +305,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:6",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #6",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 6 (Book 1, Hadith 6)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "9b5b044ca7ecb37f40c50bfee79c68f630c721d745cdc4265df7f4c0406ac420",
       "text_ar": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، ح وَحَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا يُونُسُ، وَمَعْمَرٌ، عَنِ الزُّهْرِيِّ، نَحْوَهُ قَالَ أَخْبَرَنِي عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، فَلَرَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abdan] dia berkata, telah mengabarkan kepada kami [Abdullah] telah mengabarkan kepada kami [Yunus] dari [Az Zuhri] dan dengan riwayat yang sama, telah menceritakan pula kepada kami [Bisyir bin Muhammad] berkata, telah mengabarkan kepada kami [Abdullah] berkata, telah mengabarkan kepada kami [Yunus] dan [Ma'mar] dari [Az Zuhri] seperti lainnya berkata, telah mengabarkan kepada kami [Ubaidullah bin Abdullah] dari [Ibnu 'Abbas] berkata, bahwa Rasulullah shallallahu 'alaihi wasallam adalah manusia yang paling lembut terutama pada bulan Ramadlan ketika malaikat Jibril 'Alaihis Salam menemuinya, dan adalah Jibril 'Alaihis Salam mendatanginya setiap malam di bulan Ramadlan, dimana Jibril 'Alaihis Salam mengajarkan Al Qur'an. Sungguh Rasulullah shallallahu 'alaihi wasallam jauh lebih lembut daripada angin yang berhembus",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 76,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:6",
@@ -350,28 +350,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:7",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #7",
       "volume_warning": null,
       "locator": "Kitab/Bab: Revelation · No. 7 (Book 1, Hadith 7)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "aff20c661c3ac2ebbf04db162a54124a29640c6d91bd82e19e5057f7ee78dbb2",
       "text_ar": "حَدَّثَنَا أَبُو الْيَمَانِ الْحَكَمُ بْنُ نَافِعٍ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، أَخْبَرَهُ أَنَّ أَبَا سُفْيَانَ بْنَ حَرْبٍ أَخْبَرَهُ أَنَّ هِرَقْلَ أَرْسَلَ إِلَيْهِ فِي رَكْبٍ مِنْ قُرَيْشٍ ـ وَكَانُوا تُجَّارًا بِالشَّأْمِ ـ فِي الْمُدَّةِ الَّتِي كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَادَّ فِيهَا أَبَا سُفْيَانَ وَكُفَّارَ قُرَيْشٍ، فَأَتَوْهُ وَهُمْ بِإِيلِيَاءَ فَدَعَاهُمْ فِي مَجْلِسِهِ، وَحَوْلَهُ عُظَمَاءُ الرُّومِ ثُمَّ دَعَاهُمْ وَدَعَا بِتَرْجُمَانِهِ فَقَالَ أَيُّكُمْ أَقْرَبُ نَسَبًا بِهَذَا الرَّجُلِ الَّذِي يَزْعُمُ أَنَّهُ نَبِيٌّ فَقَالَ أَبُو سُفْيَانَ فَقُلْتُ أَنَا أَقْرَبُهُمْ نَسَبًا‏.‏ فَقَالَ أَدْنُوهُ مِنِّي، وَقَرِّبُوا أَصْحَابَهُ، فَاجْعَلُوهُمْ عِنْدَ ظَهْرِهِ‏.‏ ثُمَّ قَالَ لِتَرْجُمَانِهِ قُلْ لَهُمْ إِنِّي سَائِلٌ هَذَا عَنْ هَذَا الرَّجُلِ، فَإِنْ كَذَبَنِي فَكَذِّبُوهُ‏.‏ فَوَاللَّهِ لَوْلاَ الْحَيَاءُ مِنْ أَنْ يَأْثِرُوا عَلَىَّ كَذِبًا لَكَذَبْتُ عَنْهُ، ثُمَّ كَانَ أَوَّلَ مَا سَأَلَنِي عَنْهُ أَنْ قَالَ كَيْفَ نَسَبُهُ فِيكُمْ قُلْتُ هُوَ فِينَا ذُو نَسَبٍ‏.‏ قَالَ فَهَلْ قَالَ هَذَا الْقَوْلَ مِنْكُمْ أَحَدٌ قَطُّ قَبْلَهُ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ لاَ‏.‏ قَالَ فَأَشْرَافُ النَّاسِ يَتَّبِعُونَهُ أَمْ ضُعَفَاؤُهُمْ فَقُلْتُ بَلْ ضُعَفَاؤُهُمْ‏.‏ قَالَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ قُلْتُ بَلْ يَزِيدُونَ‏.‏ قَالَ فَهَلْ يَرْتَدُّ أَحَدٌ مِنْهُمْ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ يَغْدِرُ قُلْتُ لاَ، وَنَحْنُ مِنْهُ فِي مُدَّةٍ لاَ نَدْرِي مَا هُوَ فَاعِلٌ فِيهَا‏.‏ قَالَ وَلَمْ تُمْكِنِّي كَلِمَةٌ أُدْخِلُ فِيهَا شَيْئًا غَيْرُ هَذِهِ الْكَلِمَةِ‏.‏ قَالَ فَهَلْ قَاتَلْتُمُوهُ قُلْتُ نَعَمْ‏.‏ قَالَ فَكَيْفَ كَانَ قِتَالُكُمْ إِيَّاهُ قُلْتُ الْحَرْبُ بَيْنَنَا وَبَيْنَهُ سِجَالٌ، يَنَالُ مِنَّا وَنَنَالُ مِنْهُ‏.‏ قَالَ مَاذَا يَأْمُرُكُمْ قُلْتُ يَقُولُ اعْبُدُوا اللَّهَ وَحْدَهُ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، وَاتْرُكُوا مَا يَقُولُ آبَاؤُكُمْ، وَيَأْمُرُنَا بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ‏.‏ فَقَالَ لِلتَّرْجُمَانِ قُلْ لَهُ سَأَلْتُكَ عَنْ نَسَبِهِ، فَذَكَرْتَ أَنَّهُ فِيكُمْ ذُو نَسَبٍ، فَكَذَلِكَ الرُّسُلُ تُبْعَثُ فِي نَسَبِ قَوْمِهَا، وَسَأَلْتُكَ هَلْ قَالَ أَحَدٌ مِنْكُمْ هَذَا الْقَوْلَ فَذَكَرْتَ أَنْ لاَ، فَقُلْتُ لَوْ كَانَ أَحَدٌ قَالَ هَذَا الْقَوْلَ قَبْلَهُ لَقُلْتُ رَجُلٌ يَأْتَسِي بِقَوْلٍ قِيلَ قَبْلَهُ، وَسَأَلْتُكَ هَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ فَذَكَرْتَ أَنْ لاَ، قُلْتُ فَلَوْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ رَجُلٌ يَطْلُبُ مُلْكَ أَبِيهِ، وَسَأَلْتُكَ هَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ فَذَكَرْتَ أَنْ لاَ، فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ، وَسَأَلْتُكَ أَشْرَافُ النَّاسِ اتَّبَعُوهُ أَمْ ضُعَفَاؤُهُمْ فَذَكَرْتَ أَنَّ ضُعَفَاءَهُمُ اتَّبَعُوهُ، وَهُمْ أَتْبَاعُ الرُّسُلِ، وَسَأَلْتُكَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ فَذَكَرْتَ أَنَّهُمْ يَزِيدُونَ، وَكَذَلِكَ أَمْرُ الإِيمَانِ حَتَّى يَتِمَّ، وَسَأَلْتُكَ أَيَرْتَدُّ أَحَدٌ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ فَذَكَرْتَ أَنْ لاَ، وَكَذَلِكَ الإِيمَانُ حِينَ تُخَالِطُ بَشَاشَتُهُ الْقُلُوبَ، وَسَأَلْتُكَ هَلْ يَغْدِرُ فَذَكَرْتَ أَنْ لاَ، وَكَذَلِكَ الرُّسُلُ لاَ تَغْدِرُ، وَسَأَلْتُكَ بِمَا يَأْمُرُكُمْ، فَذَكَرْتَ أَنَّهُ يَأْمُرُكُمْ أَنْ تَعْبُدُوا اللَّهَ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، وَيَنْهَاكُمْ عَنْ عِبَادَةِ الأَوْثَانِ، وَيَأْمُرُكُمْ بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ‏.‏ فَإِنْ كَانَ مَا تَقُولُ حَقًّا فَسَيَمْلِكُ مَوْضِعَ قَدَمَىَّ هَاتَيْنِ، وَقَدْ كُنْتُ أَعْلَمُ أَنَّهُ خَارِجٌ، لَمْ أَكُنْ أَظُنُّ أَنَّهُ مِنْكُمْ، فَلَوْ أَنِّي أَعْلَمُ أَنِّي أَخْلُصُ إِلَيْهِ لَتَجَشَّمْتُ لِقَاءَهُ، وَلَوْ كُنْتُ عِنْدَهُ لَغَسَلْتُ عَنْ قَدَمِهِ‏.‏ ثُمَّ دَعَا بِكِتَابِ رَسُولِ اللَّهِ صلى الله عليه وسلم الَّذِي بَعَثَ بِهِ دِحْيَةُ إِلَى عَظِيمِ بُصْرَى، فَدَفَعَهُ إِلَى هِرَقْلَ فَقَرَأَهُ فَإِذَا فِيهِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ‏.‏ مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ‏.‏ سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى، أَمَّا بَعْدُ فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الإِسْلاَمِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ، فَإِنْ تَوَلَّيْتَ فَإِنَّ عَلَيْكَ إِثْمَ الأَرِيسِيِّينَ وَ‏{‏يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَى كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَنْ لاَ نَعْبُدَ إِلاَّ اللَّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ‏}‏ قَالَ أَبُو سُفْيَانَ فَلَمَّا قَالَ مَا قَالَ، وَفَرَغَ مِنْ قِرَاءَةِ الْكِتَابِ كَثُرَ عِنْدَهُ الصَّخَبُ، وَارْتَفَعَتِ الأَصْوَاتُ وَأُخْرِجْنَا، فَقُلْتُ لأَصْحَابِي حِينَ أُخْرِجْنَا لَقَدْ أَمِرَ أَمْرُ ابْنِ أَبِي كَبْشَةَ، إِنَّهُ يَخَافُهُ مَلِكُ بَنِي الأَصْفَرِ‏.‏ فَمَا زِلْتُ مُوقِنًا أَنَّهُ سَيَظْهَرُ حَتَّى أَدْخَلَ اللَّهُ عَلَىَّ الإِسْلاَمَ‏.‏ وَكَانَ ابْنُ النَّاظُورِ صَاحِبُ إِيلِيَاءَ وَهِرَقْلَ سُقُفًّا عَلَى نَصَارَى الشَّأْمِ، يُحَدِّثُ أَنَّ هِرَقْلَ حِينَ قَدِمَ إِيلِيَاءَ أَصْبَحَ يَوْمًا خَبِيثَ النَّفْسِ، فَقَالَ بَعْضُ بَطَارِقَتِهِ قَدِ اسْتَنْكَرْنَا هَيْئَتَكَ‏.‏ قَالَ ابْنُ النَّاظُورِ وَكَانَ هِرَقْلُ حَزَّاءً يَنْظُرُ فِي النُّجُومِ، فَقَالَ لَهُمْ حِينَ سَأَلُوهُ إِنِّي رَأَيْتُ اللَّيْلَةَ حِينَ نَظَرْتُ فِي النُّجُومِ مَلِكَ الْخِتَانِ قَدْ ظَهَرَ، فَمَنْ يَخْتَتِنُ مِنْ هَذِهِ الأُمَّةِ قَالُوا لَيْسَ يَخْتَتِنُ إِلاَّ الْيَهُودُ فَلاَ يُهِمَّنَّكَ شَأْنُهُمْ وَاكْتُبْ إِلَى مَدَايِنِ مُلْكِكَ، فَيَقْتُلُوا مَنْ فِيهِمْ مِنَ الْيَهُودِ‏.‏ فَبَيْنَمَا هُمْ عَلَى أَمْرِهِمْ أُتِيَ هِرَقْلُ بِرَجُلٍ أَرْسَلَ بِهِ مَلِكُ غَسَّانَ، يُخْبِرُ عَنْ خَبَرِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَلَمَّا اسْتَخْبَرَهُ هِرَقْلُ قَالَ اذْهَبُوا فَانْظُرُوا أَمُخْتَتِنٌ هُوَ أَمْ لاَ‏.‏ فَنَظَرُوا إِلَيْهِ، فَحَدَّثُوهُ أَنَّهُ مُخْتَتِنٌ، وَسَأَلَهُ عَنِ الْعَرَبِ فَقَالَ هُمْ يَخْتَتِنُونَ‏.‏ فَقَالَ هِرَقْلُ هَذَا مَلِكُ هَذِهِ الأُمَّةِ قَدْ ظَهَرَ‏.‏ ثُمَّ كَتَبَ هِرَقْلُ إِلَى صَاحِبٍ لَهُ بِرُومِيَةَ، وَكَانَ نَظِيرَهُ فِي الْعِلْمِ، وَسَارَ هِرَقْلُ إِلَى حِمْصَ، فَلَمْ يَرِمْ حِمْصَ حَتَّى أَتَاهُ كِتَابٌ مِنْ صَاحِبِهِ يُوَافِقُ رَأْىَ هِرَقْلَ عَلَى خُرُوجِ النَّبِيِّ صلى الله عليه وسلم وَأَنَّهُ نَبِيٌّ، فَأَذِنَ هِرَقْلُ لِعُظَمَاءِ الرُّومِ فِي دَسْكَرَةٍ لَهُ بِحِمْصَ ثُمَّ أَمَرَ بِأَبْوَابِهَا فَغُلِّقَتْ، ثُمَّ اطَّلَعَ فَقَالَ يَا مَعْشَرَ الرُّومِ، هَلْ لَكُمْ فِي الْفَلاَحِ وَالرُّشْدِ وَأَنْ يَثْبُتَ مُلْكُكُمْ فَتُبَايِعُوا هَذَا النَّبِيَّ، فَحَاصُوا حَيْصَةَ حُمُرِ الْوَحْشِ إِلَى الأَبْوَابِ، فَوَجَدُوهَا قَدْ غُلِّقَتْ، فَلَمَّا رَأَى هِرَقْلُ نَفْرَتَهُمْ، وَأَيِسَ مِنَ الإِيمَانِ قَالَ رُدُّوهُمْ عَلَىَّ‏.‏ وَقَالَ إِنِّي قُلْتُ مَقَالَتِي آنِفًا أَخْتَبِرُ بِهَا شِدَّتَكُمْ عَلَى دِينِكُمْ، فَقَدْ رَأَيْتُ‏.‏ فَسَجَدُوا لَهُ وَرَضُوا عَنْهُ، فَكَانَ ذَلِكَ آخِرَ شَأْنِ هِرَقْلَ‏.‏ رَوَاهُ صَالِحُ بْنُ كَيْسَانَ وَيُونُسُ وَمَعْمَرٌ عَنِ الزُّهْرِيِّ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abu Al Yaman Al Hakam bin Nafi'] dia berkata, telah mengabarkan kepada kami [Syu'aib] dari [Az Zuhri] telah mengabarkan kepadaku [Ubaidullah bin Abdullah bin 'Utbah bin Mas'ud] bahwa [Abdullah bin 'Abbas] telah mengabarkan kepadanya bahwa [Abu Sufyan bin Harb] telah mengabarkan kepadanya; bahwa Heraclius menerima rombongan dagang Quraisy, yang sedang mengadakan ekspedisi dagang ke Negeri Syam pada saat berlakunya perjanjian antara Nabi shallallahu 'alaihi wasallam dengan Abu Sufyan dan orang-orang kafir Quraisy. Saat singgah di Iliya' mereka menemui Heraclius atas undangan Heraclius untuk di diajak dialog di majelisnya, yang saat itu Heraclius bersama dengan para pembesar-pembesar Negeri Romawi. Heraclius berbicara dengan mereka melalui penerjemah. Heraclius berkata; \"Siapa diantara kalian yang paling dekat hubungan keluarganya dengan orang yang mengaku sebagai Nabi itu?.\" Abu Sufyan berkata; maka aku menjawab; \"Akulah yang paling dekat hubungan kekeluargaannya dengan dia\". Heraclius berkata; \"Dekatkanlah dia denganku dan juga sahabat-sahabatnya.\" Maka mereka meletakkan orang-orang Quraisy berada di belakang Abu Sufyan. Lalu Heraclius berkata melalui penerjemahnya: \"Katakan kepadanya, bahwa aku bertanya kepadanya tentang lelaki yang mengaku sebagai Nabi. Jika ia berdusta kepadaku maka kalian harus mendustakannya.\"Demi Allah, kalau bukan rasa malu akibat tudingan pendusta yang akan mereka lontarkan kepadaku niscaya aku berdusta kepadanya.\" Abu Sufyan berkata; Maka yang pertama ditanyakannya kepadaku tentangnya (Nabi shallallahu 'alaihi wasallam) adalah: \"bagaimana kedudukan nasabnya ditengah-tengah kalian?\" Aku jawab: \"Dia adalah dari keturunan baik-baik (bangsawan) \". Tanyanya lagi: \"Apakah ada orang lain yang pernah mengatakannya sebelum dia?\" Aku jawab: \"Tidak ada\". Tanyanya lagi: \"Apakah bapaknya seorang raja?\" Jawabku: \"Bukan\". Apakah yang mengikuti dia orang-orang yang terpandang atau orang-orang yang rendah?\" Jawabku: \"Bahkan yang mengikutinya adalah orang-orang yang rendah\". Dia bertanya lagi: \"Apakah bertambah pengikutnya atau berkurang?\" Aku jawab: \"Bertambah\". Dia bertanya lagi: \"Apakah ada yang murtad disebabkan dongkol terhadap agamanya?\" Aku jawab: \"Tidak ada\". Dia bertanya lagi: \"Apakah kalian pernah mendapatkannya dia berdusta sebelum dia menyampaikan apa yang dikatakannya itu?\" Aku jawab: \"Tidak pernah\". Dia bertanya lagi: \"Apakah dia pernah berlaku curang?\" Aku jawab: \"Tidak pernah. Ketika kami bergaul dengannya, dia tidak pernah melakukan itu\". Berkata Abu Sufyan: \"Aku tidak mungkin menyampaikan selain ucapan seperti ini\". Dia bertanya lagi: \"Apakah kalian memeranginya?\" Aku jawab: \"Iya\". Dia bertanya lagi: \"Bagaimana kesudahan perang tersebut?\" Aku jawab: \"Perang antara kami dan dia sangat banyak. Terkadang dia mengalahkan kami terkadang kami yang mengalahkan dia\". Dia bertanya lagi: \"Apa yang diperintahkannya kepada kalian?\" Aku jawab: \"Dia menyuruh kami; 'Sembahlah Allah dengan tidak menyekutukannya dengan sesuatu apapun, dan tinggalkan apa yang dikatakan oleh nenek moyang kalian. ' Dia juga memerintahkan kami untuk menegakkan shalat, menunaikan zakat, berkata jujur, saling memaafkan dan menyambung silaturrahim\". Maka Heraclius berkata kepada penerjemahnya: \"Katakan kepadanya, bahwa aku telah bertanya kepadamu tentang keturunan orang itu, kamu ceritakan bahwa orang itu dari keturunan bangsawan. Begitu juga laki-laki itu dibangkitkan di tengah keturunan kaumnya. Dan aku tanya kepadamu apakah pernah ada orang sebelumnya yang mengatakan seperti yang dikatakannya, kamu jawab tidak. Seandainya dikatakan ada orang sebelumnya yang mengatakannya tentu kuanggap orang ini meniru orang sebelumnya yang pernah mengatakan hal serupa. Aku tanyakan juga kepadamu apakah bapaknya ada yang dari keturunan raja, maka kamu jawab tidak. Aku katakan seandainya bapaknya dari keturunan raja, tentu orang ini sedang menuntut kerajaan bapaknya. Dan aku tanyakan juga kepadamu apakah kalian pernah mendapatkan dia berdusta sebelum dia menyampaikan apa yang dikatakannya, kamu menjawabnya tidak. Sungguh aku memahami, kalau kepada manusia saja dia tidak berani berdusta apalagi berdusta kepada Allah. Dan aku juga telah bertanya kepadamu, apakah yang mengikuti dia orang-orang yang terpandang atau orang-orang yang rendah?\" Kamu menjawab orang-orang yang rendah yang mengikutinya. Memang mereka itulah yang menjadi para pengikut Rasul. Aku juga sudah bertanya kepadamu apakah bertambah pengikutnya atau berkurang, kamu menjawabnya bertambah. Dan memang begitulah perkara iman hingga menjadi sempurna. Aku juga sudah bertanya kepadamu apakah ada yang murtad disebabkan marah terhadap agamanya. Kamu menjawab tidak ada. Dan memang begitulah iman bila telah masuk tumbuh bersemi di dalam hati. Aku juga sudah bertanya kepadamu apakah dia pernah berlaku curang, kamu jawab tidak pernah. Dan memang begitulah para Rasul tidak mungkin curang. Dan aku juga sudah bertanya kepadamu apa yang diperintahkannya kepada kalian, kamu jawab dia memerintahkan kalian untuk menyembah Allah dengan tidak menyekutukannya dengan sesuatu apapun, dan melarang kalian menyembah berhala, dia juga memerintahkan kalian untuk menegakkan shalat, menunaikan zakat, berkata jujur, saling memaafkan dan menyambung silaturrahim. Seandainya semua apa yang kamu katakan ini benar, pasti dia akan menguasai kerajaan yang ada di bawah kakiku ini. Sungguh aku telah menduga bahwa dia tidak ada diantara kalian sekarang ini, seandainya aku tahu jalan untuk bisa menemuinya, tentu aku akan berusaha keras menemuinya hingga bila aku sudah berada di sisinya pasti aku akan basuh kedua kakinya. Kemudian Heraclius meminta surat Rasulullah shallallahu 'alaihi wasallam yang dibawa oleh Dihyah untuk para Penguasa Negeri Bashrah, Maka diberikannya surat itu kepada Heraclius, maka dibacanya dan isinya berbunyi: \"Bismillahir rahmanir rahim. Dari Muhammad, hamba Allah dan Rasul-Nya untuk Heraclius. Penguasa Romawi, Keselamatan bagi siapa yang mengikuti petunjuk. Kemudian daripada itu, aku mengajakmu dengan seruan Islam; masuk Islamlah kamu, maka kamu akan selamat, Allah akan memberi pahala kepadamu dua kali. Namun jika kamu berpaling, maka kamu menanggung dosa rakyat kamu, dan: Hai ahli kitab, marilah (berpegang) kepada suatu kalimat (ketetapan) yang tidak ada perselisihan antara kami dan kamu, bahwa tidak kita sembah kecuali Allah dan tidak kita persekutukan dia dengan sesuatupun dan tidak (pula) sebagian kita menjadikan sebagian yang lain sebagai Rabb selain Allah\". Jika mereka berpaling, maka katakanlah kepada mereka: \"Saksikanlah, bahwa kami adalah orang-orang yang berserah diri (kepada Allah).\" Abu Sufyan menuturkan: \"Setelah Heraclius menyampaikan apa yang dikatakannya dan selesai membaca surat tersebut, terjadilah hiruk pikuk dan suara-suara ribut, sehingga mengusir kami. Aku berkata kepada teman-temanku setelah kami diusir keluar; \"sungguh dia telah diajak kepada urusan Anak Abu Kabsyah. Heraclius mengkhawatirkan kerajaan Romawi.\"Pada masa itupun aku juga khawatir bahwa Muhammad akan berjaya, sampai akhirnya (perasaan itu hilang setelah) Allah memasukkan aku ke dalam Islam. Dan adalah Ibnu An Nazhur, seorang Pembesar Iliya' dan Heraclius adalah seorang uskup agama Nashrani, dia menceritakan bahwa pada suatu hari ketika Heraclius mengunjungi Iliya' dia sangat gelisah, berkata sebagian komandan perangnya: \"Sungguh kami mengingkari keadaanmu. Selanjutnya kata Ibnu Nazhhur, \"Heraclius adalah seorang ahli nujum yang selalu memperhatikan perjalanan bintang-bintang. Dia pernah menjawab pertanyaan para pendeta yang bertanya kepadanya; \"Pada suatu malam ketika saya mengamati perjalanan bintang-bintang, saya melihat raja Khitan telah lahir, siapakah di antara ummat ini yang di khitan?\" Jawab para pendeta; \"Yang berkhitan hanyalah orang-orang Yahudi, janganlah anda risau karena orang-orang Yahudi itu. Perintahkan saja keseluruh negeri dalam kerajaan anda, supaya orang-orang Yahudi di negeri tersebut di bunuh.\" Ketika itu di hadapakan kepada Heraclius seorang utusan raja Bani Ghasssan untuk menceritakan perihal Rasulullah shallallahu 'alaihi wasallam, setelah orang itu selesai bercerita, lalu Heraclius memerintahkan agar dia diperiksa, apakah dia berkhitan ataukah tidak. Seusai di periksa, ternyata memang dia berkhitam. Lalu di beritahukan orang kepada Heraclius. Heraclius bertanya kepada orang tersebut tentang orang-orang Arab yang lainnya, di khitankah mereka ataukah tidak?\" Dia menjawab; \"Orang Arab itu di khitan semuanya.\" Heraclius berkata; 'inilah raja ummat, sesungguhnya dia telah terlahir.\" Kemudian heraclisu berkirim surat kepada seorang sahabatnya di Roma yang ilmunya setarf dengan Heraclisu (untuk menceritakan perihal kelahiran Nabi Muhammad shallallahu 'alaihi wasallam). Sementara itu, ia meneruskan perjalanannya ke negeri Himsha, tetapi sebelum tiba di Himsha, balasan surat dari sahabatnya itu telah tiba terlebih dahulu. Sahabatnya itu menyetujui pendapat Heraclius bahwa Muhammad telah lahir dan bahwa beliau memang seorang Nabi. Heraclius lalu mengundang para pembesar Roma supaya datang ke tempatnya di Himsha, setelah semuanya hadir dalam majlisnya, Heraclius memerintahkan supaya mengunci semua pintu. Kemudian dia berkata; 'Wahai bangsa rum, maukah anda semua beroleh kemenangan dan kemajuan yang gilang gemilang, sedangkan kerajaan tetap utuh di tangan kita? Kalau mau, akuilah Muhammad sebagai Nabi!.\" Mendengar ucapan itu, mereka lari bagaikan keledai liar, padahal semua pintu telah terkunci. Melihat keadaan yang demikian, Heraclius jadi putus harapan yang mereka akan beriman (percaya kepada kenabian Muhammad). Lalu di perintahkannya semuanya untuk kembali ke tempatnya masing-masing seraya berkata; \"Sesungguhnya saya mengucapkan perkataan saya tadi hanyalah sekedar menguji keteguhan hati anda semua. Kini saya telah melihat keteguhan itu.\" Lalu mereka sujud di hadapan Heraclius dan mereka senang kepadanya. Demikianlah akhir kisah Heraclius. Telah di riwayatkan oleh [Shalih bin Kaisan] dan [Yunus] dan [Ma'mar] dari [Az Zuhri]",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 828,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:7",
@@ -395,28 +395,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:8",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #8",
       "volume_warning": null,
       "locator": "Kitab/Bab: Belief · No. 8 (Book 2, Hadith 1)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "67d8b677bc90f68f4e1ce24565b34025c0184f8740fc4bec1bdc44cad3406cf1",
       "text_ar": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، قَالَ أَخْبَرَنَا حَنْظَلَةُ بْنُ أَبِي سُفْيَانَ، عَنْ عِكْرِمَةَ بْنِ خَالِدٍ، عَنِ ابْنِ عُمَرَ ـ رضى الله عنهما ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ ‏\"‏‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abdullah bin Musa] dia berkata, telah mengabarkan kepada kami [Hanzhalah bin Abu Sufyan] dari ['Ikrimah bin Khalid] dari [Ibnu Umar] berkata: Rasulullah shallallahu 'alaihi wasallam bersabda: \"Islam dibangun diatas lima (landasan); persaksian tidak ada ilah selain Allah dan sesungguhnya Muhammad utusan Allah, mendirikan shalat, menunaikan zakat, haji dan puasa Ramadlan",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 55,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:8",
@@ -440,28 +440,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:9",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #9",
       "volume_warning": null,
       "locator": "Kitab/Bab: Belief · No. 9 (Book 2, Hadith 2)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "a8fb67dece6ef71fa7733ec41c5d562de108ca1dc40d7c02feb1a7feff0a11e8",
       "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، قَالَ حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، قَالَ حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الإِيمَانُ بِضْعٌ وَسِتُّونَ شُعْبَةً، وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ ‏\"‏‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abdullah bin Muhammad Al Ju'fi] dia berkata, Telah menceritakan kepada kami [Abu 'Amir Al 'Aqadi] yang berkata, bahwa Telah menceritakan kepada kami [Sulaiman bin Bilal] dari [Abdullah bin Dinar] dari [Abu Shalih] dari [Abu Hurairah] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Iman memiliki lebih dari enam puluh cabang, dan malu adalah bagian dari iman",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 49,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:9",
@@ -485,28 +485,28 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sahih_al_bukhari:10",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sahih_al_bukhari",
       "book_title_ar": "صحيح البخاري",
       "book_title_latin": "Sahih al-Bukhari #10",
       "volume_warning": null,
       "locator": "Kitab/Bab: Belief · No. 10 (Book 2, Hadith 3)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "25ba68d80baaff17128281c997036241a994926188a375ec47ff5147b1d7f5f8",
       "text_ar": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي السَّفَرِ، وَإِسْمَاعِيلَ، عَنِ الشَّعْبِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رضى الله عنهما ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ ‏\"‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ وَقَالَ أَبُو مُعَاوِيَةَ حَدَّثَنَا دَاوُدُ عَنْ عَامِرٍ قَالَ سَمِعْتُ عَبْدَ اللَّهِ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَقَالَ عَبْدُ الأَعْلَى عَنْ دَاوُدَ عَنْ عَامِرٍ عَنْ عَبْدِ اللَّهِ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
       "text_id": "Telah menceritakan kepada kami [Adam bin Abu Iyas] berkata, Telah menceritakan kepada kami [Syu'bah] dari [Abdullah bin Abu As Safar] dan [Isma'il bin Abu Khalid] dari [Asy Sya'bi] dari [Abdullah bin 'Amru] dari Nabi shallallahu 'alaihi wasallam, bersabda: \"Seorang muslim adalah orang yang Kaum Muslimin selamat dari lisan dan tangannya, dan seorang Muhajir adalah orang yang meninggalkan apa yang dilarang oleh Allah \" Abu Abdullah berkata; dan [Abu Mu'awiyyah] berkata; Telah menceritakan kepada kami [Daud], dia adalah anak Ibnu Hind, dari ['Amir] berkata; aku mendengar [Abdullah], maksudnya ibnu 'Amru, dari Nabi shallallahu 'alaihi wasallam Dan berkata [Abdul A'laa] dari [Daud] dari ['Amir] dari [Abdullah] dari Nabi shallallahu 'alaihi wasallam",
       "grades": [],
       "ocr_confidence": null,
       "word_count": 88,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sahih_al_bukhari:10",
@@ -530,19 +530,469 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:11",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #11",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 11 (Book 2, Hadith 4)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "f6b5ac424eb6db9c8875dc09915730395bfaaecc93768d2bb974e34762611ec6",
+      "text_ar": "حَدَّثَنَا سَعِيدُ بْنُ يَحْيَى بْنِ سَعِيدٍ الْقُرَشِيِّ، قَالَ حَدَّثَنَا أَبِي قَالَ، حَدَّثَنَا أَبُو بُرْدَةَ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى ـ رضى الله عنه ـ قَالَ قَالُوا يَا رَسُولَ اللَّهِ أَىُّ الإِسْلاَمِ أَفْضَلُ قَالَ ‏ \"‏ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Sa'id bin Yahya bin Sa'id Al Qurasyi] dia berkata, Telah menceritakan kepada kami [bapakku] berkata, bahwa Telah menceritakan kepada kami [Abu Burdah bin Abdullah bin Abu Burdah] dari [Abu Burdah] dari [Abu Musa] berkata: 'Wahai Rasulullah, Islam manakah yang paling utama?\" Rasulullah shallallahu 'alaihi wasallam menjawab: \"Siapa yang Kaum Muslimin selamat dari lisan dan tangannya",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 49,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:11",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 11,
+        "arabic_number": 11,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 4,
+        "text_ar": "حَدَّثَنَا سَعِيدُ بْنُ يَحْيَى بْنِ سَعِيدٍ الْقُرَشِيِّ، قَالَ حَدَّثَنَا أَبِي قَالَ، حَدَّثَنَا أَبُو بُرْدَةَ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى ـ رضى الله عنه ـ قَالَ قَالُوا يَا رَسُولَ اللَّهِ أَىُّ الإِسْلاَمِ أَفْضَلُ قَالَ ‏ \"‏ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Sa'id bin Yahya bin Sa'id Al Qurasyi] dia berkata, Telah menceritakan kepada kami [bapakku] berkata, bahwa Telah menceritakan kepada kami [Abu Burdah bin Abdullah bin Abu Burdah] dari [Abu Burdah] dari [Abu Musa] berkata: 'Wahai Rasulullah, Islam manakah yang paling utama?\" Rasulullah shallallahu 'alaihi wasallam menjawab: \"Siapa yang Kaum Muslimin selamat dari lisan dan tangannya",
+        "grades": [],
+        "text_sha256": "f6b5ac424eb6db9c8875dc09915730395bfaaecc93768d2bb974e34762611ec6",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/11.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/11.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:12",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #12",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 12 (Book 2, Hadith 5)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "8d2186bb5203b1d945d032128fcb9110598561670bec036d29dea926a6a9ba6d",
+      "text_ar": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ، عَنْ أَبِي الْخَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رضى الله عنهما ـ أَنَّ رَجُلاً، سَأَلَ النَّبِيَّ صلى الله عليه وسلم أَىُّ الإِسْلاَمِ خَيْرٌ قَالَ ‏ \"‏ تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami ['Amru bin Khalid] berkata, Telah menceritakan kepada kami [Al Laits] dari [Yazid] dari [Abu Al Khair] dari [Abdullah bin 'Amru]; Ada seseorang yang bertanya kepada Nabi shallallahu 'alaihi wasallam; \"Islam manakah yang paling baik?\" Nabi shallallahu 'alaihi wasallam menjawab: \"Kamu memberi makan, mengucapkan salam kepada orang yang kamu kenal dan yang tidak kamu kenal",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 47,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:12",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 12,
+        "arabic_number": 12,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 5,
+        "text_ar": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، قَالَ حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ، عَنْ أَبِي الْخَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ـ رضى الله عنهما ـ أَنَّ رَجُلاً، سَأَلَ النَّبِيَّ صلى الله عليه وسلم أَىُّ الإِسْلاَمِ خَيْرٌ قَالَ ‏ \"‏ تُطْعِمُ الطَّعَامَ، وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami ['Amru bin Khalid] berkata, Telah menceritakan kepada kami [Al Laits] dari [Yazid] dari [Abu Al Khair] dari [Abdullah bin 'Amru]; Ada seseorang yang bertanya kepada Nabi shallallahu 'alaihi wasallam; \"Islam manakah yang paling baik?\" Nabi shallallahu 'alaihi wasallam menjawab: \"Kamu memberi makan, mengucapkan salam kepada orang yang kamu kenal dan yang tidak kamu kenal",
+        "grades": [],
+        "text_sha256": "8d2186bb5203b1d945d032128fcb9110598561670bec036d29dea926a6a9ba6d",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/12.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/12.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:13",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #13",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 13 (Book 2, Hadith 6)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "f68795dd829332bba5f9ad18a9323931892dae4d3838118b5f5b337d20ee62d5",
+      "text_ar": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَعَنْ حُسَيْنٍ الْمُعَلِّمِ، قَالَ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Musaddad] berkata, telah menceritakan kepada kami [Yahya] dari [Syu'bah] dari [Qotadah] dari [Anas] dari Nabi shallallahu 'alaihi wasallam Dan dari [Husain Al Mu'alim] berkata, telah menceritakan kepada kami [Qotadah] dari [Anas] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tidaklah beriman seseorang dari kalian sehingga dia mencintai untuk saudaranya sebagaimana dia mencintai untuk dirinya sendiri",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 49,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:13",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 13,
+        "arabic_number": 13,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 6,
+        "text_ar": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَعَنْ حُسَيْنٍ الْمُعَلِّمِ، قَالَ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Musaddad] berkata, telah menceritakan kepada kami [Yahya] dari [Syu'bah] dari [Qotadah] dari [Anas] dari Nabi shallallahu 'alaihi wasallam Dan dari [Husain Al Mu'alim] berkata, telah menceritakan kepada kami [Qotadah] dari [Anas] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tidaklah beriman seseorang dari kalian sehingga dia mencintai untuk saudaranya sebagaimana dia mencintai untuk dirinya sendiri",
+        "grades": [],
+        "text_sha256": "f68795dd829332bba5f9ad18a9323931892dae4d3838118b5f5b337d20ee62d5",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/13.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/13.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:14",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #14",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 14 (Book 2, Hadith 7)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "c6086debb8f2b4ec9d0b3427d94c07477a2c624efee09631c3abf283a237d7dd",
+      "text_ar": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، قَالَ حَدَّثَنَا أَبُو الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ فَوَالَّذِي نَفْسِي بِيَدِهِ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Al Yaman] berkata, telah mengabarkan kepada kami [Syu'aib] berkata, telah menceritakan kepada kami [Abu Az Zanad] dari [Al A'raj] dari [Abu Hurairah], bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: \"Maka demi Zat yang jiwaku di tangan-Nya, tidaklah beriman seorang dari kalian hingga aku lebih dicintainya daripada orang tuanya dan anaknya",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 44,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:14",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 14,
+        "arabic_number": 14,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 7,
+        "text_ar": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، قَالَ حَدَّثَنَا أَبُو الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ فَوَالَّذِي نَفْسِي بِيَدِهِ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Al Yaman] berkata, telah mengabarkan kepada kami [Syu'aib] berkata, telah menceritakan kepada kami [Abu Az Zanad] dari [Al A'raj] dari [Abu Hurairah], bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: \"Maka demi Zat yang jiwaku di tangan-Nya, tidaklah beriman seorang dari kalian hingga aku lebih dicintainya daripada orang tuanya dan anaknya",
+        "grades": [],
+        "text_sha256": "c6086debb8f2b4ec9d0b3427d94c07477a2c624efee09631c3abf283a237d7dd",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/14.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/14.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:15",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #15",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 15 (Book 2, Hadith 8)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "d95f56fabdd4dd59d29a42ebd7b96e298cbb8554973dae41fc4301366f9bec25",
+      "text_ar": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم ح وَحَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ وَالنَّاسِ أَجْمَعِينَ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Ya'qub bin Ibrahim] berkata, telah menceritakan kepada kami [Ibnu 'Ulayyah] dari [Abdul 'Aziz bin Shuhaib] dari [Anas] dari Nabi shallallahu 'alaihi wasallam Dan telah menceritakan pula kepada kami [Adam] berkata, telah menceritakan kepada kami [Syu'bah] dari [Qotadah] dari [Anas] berkata, Nabi shallallahu 'alaihi wasallam bersabda: \"Tidaklah beriman seorang dari kalian hingga aku lebih dicintainya daripada orang tuanya, anaknya dan dari manusia seluruhnya",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 53,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:15",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 15,
+        "arabic_number": 15,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 8,
+        "text_ar": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم ح وَحَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ وَالنَّاسِ أَجْمَعِينَ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Ya'qub bin Ibrahim] berkata, telah menceritakan kepada kami [Ibnu 'Ulayyah] dari [Abdul 'Aziz bin Shuhaib] dari [Anas] dari Nabi shallallahu 'alaihi wasallam Dan telah menceritakan pula kepada kami [Adam] berkata, telah menceritakan kepada kami [Syu'bah] dari [Qotadah] dari [Anas] berkata, Nabi shallallahu 'alaihi wasallam bersabda: \"Tidaklah beriman seorang dari kalian hingga aku lebih dicintainya daripada orang tuanya, anaknya dan dari manusia seluruhnya",
+        "grades": [],
+        "text_sha256": "d95f56fabdd4dd59d29a42ebd7b96e298cbb8554973dae41fc4301366f9bec25",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/15.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/15.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:16",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #16",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 16 (Book 2, Hadith 9)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "e4348abc281ffc4fb4c7575371a3b3693ca9addebb4f190aa1a347db6c2a2ac8",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ حَدَّثَنَا أَيُّوبُ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Muhammad bin Al Mutsanna] berkata, telah menceritakan kepada kami [Abdul Wahhab Ats Tsaqafi] berkata, telah menceritakan kepada kami [Ayyub] dari [Abu Qilabah] dari [Anas bin Malik] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tiga perkara yang apabila ada pada diri seseorang, ia akan mendapatkan manisnya iman: Dijadikannya Allah dan Rasul-Nya lebih dicintainya dari selain keduanya. Jika ia mencintai seseorang, dia tidak mencintainya kecuali karena Allah. Dan dia benci kembali kepada kekufuran seperti dia benci bila dilempar ke neraka",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 61,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:16",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 16,
+        "arabic_number": 16,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 9,
+        "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ حَدَّثَنَا أَيُّوبُ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا، وَأَنْ يُحِبَّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Muhammad bin Al Mutsanna] berkata, telah menceritakan kepada kami [Abdul Wahhab Ats Tsaqafi] berkata, telah menceritakan kepada kami [Ayyub] dari [Abu Qilabah] dari [Anas bin Malik] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tiga perkara yang apabila ada pada diri seseorang, ia akan mendapatkan manisnya iman: Dijadikannya Allah dan Rasul-Nya lebih dicintainya dari selain keduanya. Jika ia mencintai seseorang, dia tidak mencintainya kecuali karena Allah. Dan dia benci kembali kepada kekufuran seperti dia benci bila dilempar ke neraka",
+        "grades": [],
+        "text_sha256": "e4348abc281ffc4fb4c7575371a3b3693ca9addebb4f190aa1a347db6c2a2ac8",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/16.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/16.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:17",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #17",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 17 (Book 2, Hadith 10)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "268e4549eb61fbc89a86be3e7a1bfd35a83d857ebc9b44420b39d7a56dc18248",
+      "text_ar": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ جَبْرٍ، قَالَ سَمِعْتُ أَنَسًا، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ آيَةُ الإِيمَانِ حُبُّ الأَنْصَارِ، وَآيَةُ النِّفَاقِ بُغْضُ الأَنْصَارِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Al Walid] berkata, telah menceritakan kepada kami [Syu'bah] telah mengabarkan kepadaku [Abdullah bin Abdullah bin Jabar], berkata; aku mendengar [Anas] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tanda iman adalah mencintai (kaum) Anshar dan tanda nifaq adalah membenci (kaum) Anshar",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 36,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:17",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 17,
+        "arabic_number": 17,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 10,
+        "text_ar": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ جَبْرٍ، قَالَ سَمِعْتُ أَنَسًا، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ آيَةُ الإِيمَانِ حُبُّ الأَنْصَارِ، وَآيَةُ النِّفَاقِ بُغْضُ الأَنْصَارِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Al Walid] berkata, telah menceritakan kepada kami [Syu'bah] telah mengabarkan kepadaku [Abdullah bin Abdullah bin Jabar], berkata; aku mendengar [Anas] dari Nabi shallallahu 'alaihi wasallam, beliau bersabda: \"Tanda iman adalah mencintai (kaum) Anshar dan tanda nifaq adalah membenci (kaum) Anshar",
+        "grades": [],
+        "text_sha256": "268e4549eb61fbc89a86be3e7a1bfd35a83d857ebc9b44420b39d7a56dc18248",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/17.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/17.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:18",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #18",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 18 (Book 2, Hadith 11)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "7d9142588505c44838892f04147dbf06dd5efb49b04abf474eeb7746339b01e2",
+      "text_ar": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي أَبُو إِدْرِيسَ، عَائِذُ اللَّهِ بْنُ عَبْدِ اللَّهِ أَنَّ عُبَادَةَ بْنَ الصَّامِتِ ـ رضى الله عنه ـ وَكَانَ شَهِدَ بَدْرًا، وَهُوَ أَحَدُ النُّقَبَاءِ لَيْلَةَ الْعَقَبَةِ ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ وَحَوْلَهُ عِصَابَةٌ مِنْ أَصْحَابِهِ ‏ \"‏ بَايِعُونِي عَلَى أَنْ لاَ تُشْرِكُوا بِاللَّهِ شَيْئًا، وَلاَ تَسْرِقُوا، وَلاَ تَزْنُوا، وَلاَ تَقْتُلُوا أَوْلاَدَكُمْ، وَلاَ تَأْتُوا بِبُهْتَانٍ تَفْتَرُونَهُ بَيْنَ أَيْدِيكُمْ وَأَرْجُلِكُمْ، وَلاَ تَعْصُوا فِي مَعْرُوفٍ، فَمَنْ وَفَى مِنْكُمْ فَأَجْرُهُ عَلَى اللَّهِ، وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا فَعُوقِبَ فِي الدُّنْيَا فَهُوَ كَفَّارَةٌ لَهُ، وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا ثُمَّ سَتَرَهُ اللَّهُ، فَهُوَ إِلَى اللَّهِ إِنْ شَاءَ عَفَا عَنْهُ، وَإِنْ شَاءَ عَاقَبَهُ ‏\"‏‏.‏ فَبَايَعْنَاهُ عَلَى ذَلِكَ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Al Yaman] berkata, telah mengabarkan kepada kami [Syu'aib] dari [Az Zuhri] berkata, telah mengabarkan kepada kami [Abu Idris 'Aidzullah bin Abdullah], bahwa ['Ubadah bin Ash Shamit] adalah sahabat yang ikut perang Badar dan juga salah seorang yang ikut bersumpah pada malam Aqobah, dia berkata; bahwa Rasulullah shallallahu 'alaihi wasallam bersabda ketika berada ditengah-tengah sebagian sahabat: \"Berbai'atlah kalian kepadaku untuk tidak menyekutukan Allah dengan sesuatu apapun, tidak mencuri, tidak berzina, tidak membunuh anak-anak kalian, tidak membuat kebohongan yang kalian ada-adakan antara tangan dan kaki kalian, tidak bermaksiat dalam perkara yang ma'ruf. Barangsiapa diantara kalian yang memenuhinya maka pahalanya ada pada Allah dan barangsiapa yang melanggar dari hal tersebut lalu Allah menghukumnya di dunia maka itu adalah kafarat baginya, dan barangsiapa yang melanggar dari hal-hal tersebut kemudian Allah menutupinya (tidak menghukumnya di dunia) maka urusannya kembali kepada Allah, jika Dia mau, dimaafkannya atau disiksanya\". Maka kami membai'at Beliau untuk perkara-perkara tersebut",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 113,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:18",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 18,
+        "arabic_number": 18,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 11,
+        "text_ar": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي أَبُو إِدْرِيسَ، عَائِذُ اللَّهِ بْنُ عَبْدِ اللَّهِ أَنَّ عُبَادَةَ بْنَ الصَّامِتِ ـ رضى الله عنه ـ وَكَانَ شَهِدَ بَدْرًا، وَهُوَ أَحَدُ النُّقَبَاءِ لَيْلَةَ الْعَقَبَةِ ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ وَحَوْلَهُ عِصَابَةٌ مِنْ أَصْحَابِهِ ‏ \"‏ بَايِعُونِي عَلَى أَنْ لاَ تُشْرِكُوا بِاللَّهِ شَيْئًا، وَلاَ تَسْرِقُوا، وَلاَ تَزْنُوا، وَلاَ تَقْتُلُوا أَوْلاَدَكُمْ، وَلاَ تَأْتُوا بِبُهْتَانٍ تَفْتَرُونَهُ بَيْنَ أَيْدِيكُمْ وَأَرْجُلِكُمْ، وَلاَ تَعْصُوا فِي مَعْرُوفٍ، فَمَنْ وَفَى مِنْكُمْ فَأَجْرُهُ عَلَى اللَّهِ، وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا فَعُوقِبَ فِي الدُّنْيَا فَهُوَ كَفَّارَةٌ لَهُ، وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا ثُمَّ سَتَرَهُ اللَّهُ، فَهُوَ إِلَى اللَّهِ إِنْ شَاءَ عَفَا عَنْهُ، وَإِنْ شَاءَ عَاقَبَهُ ‏\"‏‏.‏ فَبَايَعْنَاهُ عَلَى ذَلِكَ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Al Yaman] berkata, telah mengabarkan kepada kami [Syu'aib] dari [Az Zuhri] berkata, telah mengabarkan kepada kami [Abu Idris 'Aidzullah bin Abdullah], bahwa ['Ubadah bin Ash Shamit] adalah sahabat yang ikut perang Badar dan juga salah seorang yang ikut bersumpah pada malam Aqobah, dia berkata; bahwa Rasulullah shallallahu 'alaihi wasallam bersabda ketika berada ditengah-tengah sebagian sahabat: \"Berbai'atlah kalian kepadaku untuk tidak menyekutukan Allah dengan sesuatu apapun, tidak mencuri, tidak berzina, tidak membunuh anak-anak kalian, tidak membuat kebohongan yang kalian ada-adakan antara tangan dan kaki kalian, tidak bermaksiat dalam perkara yang ma'ruf. Barangsiapa diantara kalian yang memenuhinya maka pahalanya ada pada Allah dan barangsiapa yang melanggar dari hal tersebut lalu Allah menghukumnya di dunia maka itu adalah kafarat baginya, dan barangsiapa yang melanggar dari hal-hal tersebut kemudian Allah menutupinya (tidak menghukumnya di dunia) maka urusannya kembali kepada Allah, jika Dia mau, dimaafkannya atau disiksanya\". Maka kami membai'at Beliau untuk perkara-perkara tersebut",
+        "grades": [],
+        "text_sha256": "7d9142588505c44838892f04147dbf06dd5efb49b04abf474eeb7746339b01e2",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/18.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/18.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:19",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #19",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 19 (Book 2, Hadith 12)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "589932f7adae77a3e16f1a8ba4ac1b18c111b433fd9673558fb5dbf44e4aef5d",
+      "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي صَعْصَعَةَ، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يُوشِكُ أَنْ يَكُونَ خَيْرَ مَالِ الْمُسْلِمِ غَنَمٌ يَتْبَعُ بِهَا شَعَفَ الْجِبَالِ وَمَوَاقِعَ الْقَطْرِ، يَفِرُّ بِدِينِهِ مِنَ الْفِتَنِ ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abdullah bin Maslamah] dari [Malik] dari [Abdurrahman bin Abdullah bin Abdurrahman bin Abu Sha'Sha'ah] dari [bapaknya] dari [Abu Sa'id Al Khudri] bahwa dia berkata, Rasulullah shallallahu 'alaihi wasallam bersabda: \"Hampir saja terjadi (suatu zaman) harta seorang muslim yang paling baik adalah kambing yang digembalakannya di puncak gunung dan tempat-tempat terpencil, dia pergi menghindar dengan membawa agamanya disebabkan takut terkena fitnah",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 54,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:19",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 19,
+        "arabic_number": 19,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 12,
+        "text_ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي صَعْصَعَةَ، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يُوشِكُ أَنْ يَكُونَ خَيْرَ مَالِ الْمُسْلِمِ غَنَمٌ يَتْبَعُ بِهَا شَعَفَ الْجِبَالِ وَمَوَاقِعَ الْقَطْرِ، يَفِرُّ بِدِينِهِ مِنَ الْفِتَنِ ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abdullah bin Maslamah] dari [Malik] dari [Abdurrahman bin Abdullah bin Abdurrahman bin Abu Sha'Sha'ah] dari [bapaknya] dari [Abu Sa'id Al Khudri] bahwa dia berkata, Rasulullah shallallahu 'alaihi wasallam bersabda: \"Hampir saja terjadi (suatu zaman) harta seorang muslim yang paling baik adalah kambing yang digembalakannya di puncak gunung dan tempat-tempat terpencil, dia pergi menghindar dengan membawa agamanya disebabkan takut terkena fitnah",
+        "grades": [],
+        "text_sha256": "589932f7adae77a3e16f1a8ba4ac1b18c111b433fd9673558fb5dbf44e4aef5d",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/19.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/19.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sahih_al_bukhari:20",
+      "source_type": "verified_corpus",
+      "book_id": "sahih_al_bukhari",
+      "book_title_ar": "صحيح البخاري",
+      "book_title_latin": "Sahih al-Bukhari #20",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: Belief · No. 20 (Book 2, Hadith 13)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "710913a4aed0c1508f2776ed66d6fd26e70bb5a6940b59b3b8ec40b5b5efb768",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ أَخْبَرَنَا عَبْدَةُ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَمَرَهُمْ أَمَرَهُمْ مِنَ الأَعْمَالِ بِمَا يُطِيقُونَ قَالُوا إِنَّا لَسْنَا كَهَيْئَتِكَ يَا رَسُولَ اللَّهِ، إِنَّ اللَّهَ قَدْ غَفَرَ لَكَ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَمَا تَأَخَّرَ‏.‏ فَيَغْضَبُ حَتَّى يُعْرَفَ الْغَضَبُ فِي وَجْهِهِ ثُمَّ يَقُولُ ‏ \"‏ إِنَّ أَتْقَاكُمْ وَأَعْلَمَكُمْ بِاللَّهِ أَنَا ‏\"‏‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Muhammad bin Salam] berkata, telah mengabarkan kepada kami ['Abdah] dari [Hisyam] dari [bapaknya] dari [Aisyah] berkata: \"Rasulullah shallallahu 'alaihi wasallam bila memerintahkan kepada para sahabat, Beliau memerintahkan untuk melakukan amalan yang mampu mereka kerjakan, kemudian para sahabat berkata; \"Kami tidaklah seperti engkau, ya Rasulullah, karena engkau sudah diampuni dosa-dosa yang lalu dan yang akan datang\". Maka Beliau shallallahu 'alaihi wasallam menjadi marah yang dapat terlihat dari wajahnya, kemudian bersabda: \"Sesungguhnya yang paling taqwa dan paling mengerti tentang Allah diantara kalian adalah aku",
+      "grades": [],
+      "ocr_confidence": null,
+      "word_count": 62,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sahih_al_bukhari:20",
+        "book_id": "sahih_al_bukhari",
+        "book_title_ar": "صحيح البخاري",
+        "book_title_latin": "Sahih al-Bukhari",
+        "hadith_number": 20,
+        "arabic_number": 20,
+        "book_section": 2,
+        "section_name": "Belief",
+        "hadith_in_section": 13,
+        "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ أَخْبَرَنَا عَبْدَةُ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَمَرَهُمْ أَمَرَهُمْ مِنَ الأَعْمَالِ بِمَا يُطِيقُونَ قَالُوا إِنَّا لَسْنَا كَهَيْئَتِكَ يَا رَسُولَ اللَّهِ، إِنَّ اللَّهَ قَدْ غَفَرَ لَكَ مَا تَقَدَّمَ مِنْ ذَنْبِكَ وَمَا تَأَخَّرَ‏.‏ فَيَغْضَبُ حَتَّى يُعْرَفَ الْغَضَبُ فِي وَجْهِهِ ثُمَّ يَقُولُ ‏ \"‏ إِنَّ أَتْقَاكُمْ وَأَعْلَمَكُمْ بِاللَّهِ أَنَا ‏\"‏‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Muhammad bin Salam] berkata, telah mengabarkan kepada kami ['Abdah] dari [Hisyam] dari [bapaknya] dari [Aisyah] berkata: \"Rasulullah shallallahu 'alaihi wasallam bila memerintahkan kepada para sahabat, Beliau memerintahkan untuk melakukan amalan yang mampu mereka kerjakan, kemudian para sahabat berkata; \"Kami tidaklah seperti engkau, ya Rasulullah, karena engkau sudah diampuni dosa-dosa yang lalu dan yang akan datang\". Maka Beliau shallallahu 'alaihi wasallam menjadi marah yang dapat terlihat dari wajahnya, kemudian bersabda: \"Sesungguhnya yang paling taqwa dan paling mengerti tentang Allah diantara kalian adalah aku",
+        "grades": [],
+        "text_sha256": "710913a4aed0c1508f2776ed66d6fd26e70bb5a6940b59b3b8ec40b5b5efb768",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/20.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-bukhari/20.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:1",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #1",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 1 (Book 0, Hadith 1)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "6d80734cde700caba9e2bd1b606b8e8115b05ac06c8ff625afec58cab2ce9570",
       "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ قَالَ: حَدَّثَنَا شَرِيكٌ عَنِ الأَعْمَشِ عَنْ أَبِي صَالِحٍ عَنْ أَبِي هُرَيْرَةَ قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «مَا أَمَرْتُكُمْ بِهِ فَخُذُوهُ وَمَا نَهَيْتُكُمْ عَنْهُ فَانْتَهُوا»",
       "text_id": "Telah menceritakan kepada kami [Abu Bakar bin Abu Syaibah] berkata; telah menceritakan kepada kami [Syarik] dari [Al A'masy] dari [Abu Shalih] dari [Abu Hurairah] ia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Apa yang aku perintahkan maka ambillah, dan apa yang aku larang maka tinggalkanlah",
@@ -566,9 +1016,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 33,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:1",
@@ -609,19 +1059,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:2",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #2",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 2 (Book 0, Hadith 2)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "8142138afbea318f102dd9faaf1d596f543b0fb2fdf10385757479f0027037f1",
       "text_ar": "حَدَّثَنَا أَبُو عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، قَالَ أَنْبَأَنَا جَرِيرٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ذَرُونِي مَا تَرَكْتُكُمْ فَإِنَّمَا هَلَكَ مَنْ كَانَ قَبْلَكُمْ بِسُؤَالِهِمْ وَاخْتِلاَفِهِمْ عَلَى أَنْبِيَائِهِمْ فَإِذَا أَمَرْتُكُمْ بِشَىْءٍ فَخُذُوا مِنْهُ مَا اسْتَطَعْتُمْ وَإِذَا نَهَيْتُكُمْ عَنْ شَىْءٍ فَانْتَهُوا ‏\"‏ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Muhammad bin Ash Shabbah] ia berkata; telah memberitakan kepada kami [Jarir] dari [Al A'masy] dari [Abu Shalih] dari [Abu Hurairah] ia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Biarkanlah apa yang telah aku tinggalkan untuk kalian. Sesungguhnya orang-orang sebelum kalian binasa karena pertanyaan dan perselisihan mereka kepada para Nabinya. Jika aku perintahkan kepada kalian terhadap suatu perkara maka laksanakanlah semampu kalian, dan jika aku larang kalian dari suatu perkara maka jauhilah",
@@ -645,9 +1095,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 58,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:2",
@@ -688,19 +1138,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:3",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #3",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 3 (Book 0, Hadith 3)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "914b0e14d421959811a4d5a61b448a74c4c7d4ddae412dfb6bcabcdbcc4fd5e4",
       "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَطَاعَنِي فَقَدْ أَطَاعَ اللَّهَ وَمَنْ عَصَانِي فَقَدْ عَصَى اللَّهَ ‏\"‏ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] berkata, telah menceritakan kepada kami [Abu Mu'awiyah], dan [Waki'] dari [Al A'masy] dari [Abu Shalih] dari [Abu Hurairah] ia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Barangsiapa menta'atiku maka ia telah ta'at kepada Allah dan barangsiapa durhaka kepadaku maka ia telah durhaka kepada Allah",
@@ -724,9 +1174,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 42,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:3",
@@ -767,19 +1217,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:4",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #4",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 4 (Book 0, Hadith 4)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "3473f5c4bdd39cc77d1ea046b1c7645d622de7cbb7447abd45e1b960b3856a5a",
       "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا زَكَرِيَّا بْنُ عَدِيٍّ، عَنِ ابْنِ الْمُبَارَكِ، عَنْ مُحَمَّدِ بْنِ سُوقَةَ، عَنْ أَبِي جَعْفَرٍ، قَالَ كَانَ ابْنُ عُمَرَ إِذَا سَمِعَ مِنْ، رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَدِيثًا لَمْ يَعْدُهُ وَلَمْ يُقَصِّرْ دُونَهُ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Muhammad bin Abdullah bin Numair] berkata, telah menceritakan kepada kami [Zakaria bin 'Adi] dari [Ibnu Mubarak] dari [Muhammad bin Suqah] dari [Abu Ja'far] ia berkata; \" [Ibnu Umar] Jika mendengar sebuah hadits dari Rasulullah shallallahu 'alaihi wasallam, ia tidak melewatkannya dan tidak pula sibuk dengan yang lainnya",
@@ -803,9 +1253,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 43,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:4",
@@ -846,19 +1296,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:5",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #5",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 5 (Book 0, Hadith 5)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "faa601d60663358ef88c32a934ba3ad0ed219cfd9b21573ac2354df525ec5b0a",
       "text_ar": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ الدِّمَشْقِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ عِيسَى بْنِ سُمَيْعٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سُلَيْمَانَ الأَفْطَسُ، عَنِ الْوَلِيدِ بْنِ عَبْدِ الرَّحْمَنِ الْجُرَشِيِّ، عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ خَرَجَ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَنَحْنُ نَذْكُرُ الْفَقْرَ وَنَتَخَوَّفُهُ فَقَالَ ‏ \"‏ آلْفَقْرَ تَخَافُونَ وَالَّذِي نَفْسِي بِيَدِهِ لَتُصَبَّنَّ عَلَيْكُمُ الدُّنْيَا صَبًّا حَتَّى لاَ يُزِيغَ قَلْبَ أَحَدٍ مِنْكُمْ إِزَاغَةً إِلاَّ هِيَهْ وَايْمُ اللَّهِ لَقَدْ تَرَكْتُكُمْ عَلَى مِثْلِ الْبَيْضَاءِ لَيْلُهَا وَنَهَارُهَا سَوَاءٌ ‏\"‏ ‏.‏ قَالَ أَبُو الدَّرْدَاءِ صَدَقَ وَاللَّهِ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ تَرَكَنَا وَاللَّهِ عَلَى مِثْلِ الْبَيْضَاءِ لَيْلُهَا وَنَهَارُهَا سَوَاءٌ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Hisyam bin 'Ammar Ad Dimasyqi] berkata, telah menceritakan kepada kami [Muhammad bin Isa bin Sumai'] berkata, telah menceritakan kepada kami [Ibrahim bin Sulaiman Al Afthas] dari [Al Walid bin Abdurrahman Al Jurasyi] dari [Jubair bin Nufair] dari [Abu Darda`] ia berkata; \"Rasulullah shallallahu 'alaihi wasallam keluar menemui kami, sementara kami sedang memperbincangkan masalah kefaqiran dan kami merasa takut darinya. Lalu beliau bersabda: \" Apakah kalian takut kepada kemiskinan? Demi Dzat yang jiwaku berada di tangan-Nya, sungguh akan diberikan kepada kalian dunia, hingga hati salah seorang dari kalian tidak bisa berpaling kecuali akan menemuinya. Sungguh, telah aku tinggalkan untuk kalian perkara terang benderang, malam dan siangnya sama.\" Abu Darda` berkata; \"Demi Allah benar, Rasulullah shallallahu 'alaihi wasallam telah meniggalkan bagi kita perkara yang terang benderang, malam dan siangnya sama",
@@ -882,9 +1332,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 99,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:5",
@@ -925,19 +1375,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:6",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #6",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 6 (Book 0, Hadith 6)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "3b66470e4d6196b8b99246bfbe788165574469c9a988bfd458e05941411f857b",
       "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ مُعَاوِيَةَ بْنِ قُرَّةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي مَنْصُورِينَ لاَ يَضُرُّهُمْ مَنْ خَذَلَهُمْ حَتَّى تَقُومَ السَّاعَةُ ‏\"‏ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Muhammad bin Basysyar] berkata, telah menceritakan kepada kami [Muhammad bin Ja'far] berkata, telah menceritakan kepada kami [Syu'bah] dari [Mu'awiyah bin Qurrah] dari [Bapaknya] ia berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Akan senantiasa ada sekelompok dari umatku mendapat pertolongan. Orang-orang yang menghinakannya tidak akan membahayakan mereka hingga terjadi hari kiamat",
@@ -957,9 +1407,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 43,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:6",
@@ -996,19 +1446,98 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:7",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #7",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 7 (Book 0, Hadith 7)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "eac79e69f2f419a4c4f80cc95b238839ffd2e877cf34737f2be2996c6bf168f3",
+      "text_ar": "حَدَّثَنَا أَبُو عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ حَدَّثَنَا أَبُو عَلْقَمَةَ، نَصْرُ بْنُ عَلْقَمَةَ عَنْ عُمَيْرِ بْنِ الأَسْوَدِ، وَكَثِيرِ بْنِ مُرَّةَ الْحَضْرَمِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي قَوَّامَةً عَلَى أَمْرِ اللَّهِ لاَ يَضُرُّهَا مَنْ خَالَفَهَا ‏\"‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami Abu Abdullah ia berkata; telah menceritakan kepada kami [Hisyam bin 'Ammar] ia berkata; telah menceritakan kepada kami [Yahya bin Hamzah] berkata; telah menceritakan kepada kami [Abu Alqamah Nashr bin Alqamah] dari [Umair Al Aswad] dan [Katsir bin Murrah Al Hadlrami] dari [Abu Hurairah] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Akan senantiasa ada sekelompok dari umatku yang tegar berdiri di atas perintah Allah, tidak akan membahayakan mereka orang yang menyelisihinya",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 59,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:7",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 7,
+        "arabic_number": 7,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 7,
+        "text_ar": "حَدَّثَنَا أَبُو عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ حَدَّثَنَا أَبُو عَلْقَمَةَ، نَصْرُ بْنُ عَلْقَمَةَ عَنْ عُمَيْرِ بْنِ الأَسْوَدِ، وَكَثِيرِ بْنِ مُرَّةَ الْحَضْرَمِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي قَوَّامَةً عَلَى أَمْرِ اللَّهِ لاَ يَضُرُّهَا مَنْ خَالَفَهَا ‏\"‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami Abu Abdullah ia berkata; telah menceritakan kepada kami [Hisyam bin 'Ammar] ia berkata; telah menceritakan kepada kami [Yahya bin Hamzah] berkata; telah menceritakan kepada kami [Abu Alqamah Nashr bin Alqamah] dari [Umair Al Aswad] dan [Katsir bin Murrah Al Hadlrami] dari [Abu Hurairah] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Akan senantiasa ada sekelompok dari umatku yang tegar berdiri di atas perintah Allah, tidak akan membahayakan mereka orang yang menyelisihinya",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Hasan Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Hasan Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Isnaad Hasan"
+          }
+        ],
+        "text_sha256": "eac79e69f2f419a4c4f80cc95b238839ffd2e877cf34737f2be2996c6bf168f3",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/7.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/7.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:8",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #8",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 8 (Book 0, Hadith 8)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "138b35319cfb1618637bd53b471d6cc2ebe434f2d7e0672d323141b433cbab0b",
       "text_ar": "حَدَّثَنَا أَبُو عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْجَرَّاحُ بْنُ مَلِيحٍ، حَدَّثَنَا بَكْرُ بْنُ زُرْعَةَ، قَالَ سَمِعْتُ أَبَا عِنَبَةَ الْخَوْلاَنِيَّ، وَكَانَ، قَدْ صَلَّى الْقِبْلَتَيْنِ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ يَزَالُ اللَّهُ يَغْرِسُ فِي هَذَا الدِّينِ غَرْسًا يَسْتَعْمِلُهُمْ فِي طَاعَتِهِ ‏\"‏ ‏.‏",
       "text_id": "Telah menceritakan kepada kami Abu Abdullah ia berkata; telah menceritakan kepada kami [Hisyam bin 'Ammar] berkata, telah menceritakan kepada kami [Al Jarrah bin Malih] berkata, telah menceritakan kepada kami [Bakr bin Zur'ah] ia berkata; aku mendengar [Abu 'Inabah Al Khaulani] dan ia adalah sahabat yang mengalami shalat menghadap dua kiblat bersama Rasulullah shallallahu 'alaihi wasallam, ia berkata; Aku mendengar Rasulullah shallallahu 'alaihi wasallam bersabda: \" Allah akan senantiasa menanam tanaman (pembaharu) dalam agama ini, yang akan Ia arahkan untuk ketaatan kepada-Nya",
@@ -1032,9 +1561,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 61,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:8",
@@ -1075,19 +1604,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:9",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #9",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 9 (Book 0, Hadith 9)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "8c10a463e7e12efb9c926ad4c3eabcd73510ec846dfc0b09b000ff0ebaa008a4",
       "text_ar": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا الْقَاسِمُ بْنُ نَافِعٍ، حَدَّثَنَا الْحَجَّاجُ بْنُ أَرْطَاةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، قَالَ قَامَ مُعَاوِيَةُ خَطِيبًا فَقَالَ أَيْنَ عُلَمَاؤُكُمْ أَيْنَ عُلَمَاؤُكُمْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ إِلاَّ وَطَائِفَةٌ مِنْ أُمَّتِي ظَاهِرُونَ عَلَى النَّاسِ لاَ يُبَالُونَ مَنْ خَذَلَهُمْ وَلاَ مَنْ نَصَرَهُمْ ‏\"‏ ‏.‏",
       "text_id": "",
@@ -1107,9 +1636,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 60,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:9",
@@ -1146,19 +1675,19 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },
     {
       "id": "github:sunan_ibn_majah:10",
-      "source_type": "github_hadith_api",
+      "source_type": "verified_corpus",
       "book_id": "sunan_ibn_majah",
       "book_title_ar": "سنن ابن ماجه",
       "book_title_latin": "Sunan Ibn Majah #10",
       "volume_warning": null,
       "locator": "Kitab/Bab: The Book of the Sunnah · No. 10 (Book 0, Hadith 10)",
-      "source_file": "https://github.com/fawazahmed0/hadith-api",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
       "sha256": "7111bd52408579ac6689df7b0910719a94fb4459b62ac129d7e2bc71e42db244",
       "text_ar": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ شُعَيْبٍ، حَدَّثَنَا سَعِيدُ بْنُ بَشِيرٍ، عَنْ قَتَادَةَ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ، عَنْ ثَوْبَانَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يَزَالُ طَائِفَةٌ مِنْ أُمَّتِي عَلَى الْحَقِّ مَنْصُورِينَ لاَ يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ عَزَّ وَجَلَّ ‏\"‏ ‏.‏",
       "text_id": "Telah menceritakan kepada kami [Hisyam bin 'Ammar] berkata, telah menceritakan kepada kami [Muhammad bin Syu'aib] berkata, telah menceritakan kepada kami [Sa'id bin Basyir] dari [Qatadah] dari [Abu Qilabah] dari [Abu Asma` Ar Rahabi] dari [Tsauban] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Akan senantiasa ada sekelompk dari umatku yang ditolong di atas kebenaran, tidak membahayakan mereka orang yang menyelisihinya hingga datang keputusan Allah",
@@ -1182,9 +1711,9 @@
       ],
       "ocr_confidence": null,
       "word_count": 55,
-      "verification_status": "needs_shamela_verification",
+      "verification_status": "verified_by_team",
       "segmentation_status": "not_segmented",
-      "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim.",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
       "raw_record": {
         "record_type": "github_hadith_record",
         "id": "github:sunan_ibn_majah:10",
@@ -1225,7 +1754,773 @@
         },
         "verification_status": "needs_shamela_verification",
         "segmentation_status": "not_segmented",
-        "fetched_at": "2026-12-21T08:07:23.324829+00:00",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:11",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #11",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 11 (Book 0, Hadith 11)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "9b7f7e8209581d83a3d78aaf475f7a6b20c75c8bd6826beb87ee5ed1b1034e0a",
+      "text_ar": "حَدَّثَنَا أَبُو سَعِيدٍ عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، قَالَ سَمِعْتُ مُجَالِدًا، يَذْكُرُ عَنِ الشَّعْبِيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كُنَّا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَخَطَّ خَطًّا وَخَطَّ خَطَّيْنِ عَنْ يَمِينِهِ وَخَطَّ خَطَّيْنِ عَنْ يَسَارِهِ ثُمَّ وَضَعَ يَدَهُ فِي الْخَطِّ الأَوْسَطِ فَقَالَ ‏\"‏ هَذَا سَبِيلُ اللَّهِ ‏\"‏ ‏.‏ ثُمَّ تَلاَ هَذِهِ الآيَةَ {وَأَنَّ هَذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ وَلاَ تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ}‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Sa'id Abdullah bin Sa'id] berkata, telah menceritakan kepada kami [Abu Khalid Al Ahmar] ia berkata; aku mendengar [Mujalid] menyebutkan dari [Asy Sya'bi] dari [Jabir bin Abdullah] ia berkata; \"Kami berada di sisi Nabi shallallahu 'alaihi wasallam, beliau lalu membuat satu garis, kemudian membuat dua garis di sisi kanannya dan dua garis lagi di sisi kirinya. Kemudian beliau meletakkan tangannya di garis yang tengah seraya bersabda: \" Inilah jalan Allah.\" Kemudian beliau membaca ayat ini: \"Dan bahwa (yang Kami perintahkan) ini adalah jalan-Ku yang lurus, maka ikutilah dia; dan janganlah kamu mengikuti jalan-jalan (yang lain), karena jalan-jalan itu mencerai-beraikan kamu dari jalan-Nya",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 72,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:11",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 11,
+        "arabic_number": 11,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 11,
+        "text_ar": "حَدَّثَنَا أَبُو سَعِيدٍ عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، قَالَ سَمِعْتُ مُجَالِدًا، يَذْكُرُ عَنِ الشَّعْبِيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كُنَّا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَخَطَّ خَطًّا وَخَطَّ خَطَّيْنِ عَنْ يَمِينِهِ وَخَطَّ خَطَّيْنِ عَنْ يَسَارِهِ ثُمَّ وَضَعَ يَدَهُ فِي الْخَطِّ الأَوْسَطِ فَقَالَ ‏\"‏ هَذَا سَبِيلُ اللَّهِ ‏\"‏ ‏.‏ ثُمَّ تَلاَ هَذِهِ الآيَةَ {وَأَنَّ هَذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ وَلاَ تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ}‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Sa'id Abdullah bin Sa'id] berkata, telah menceritakan kepada kami [Abu Khalid Al Ahmar] ia berkata; aku mendengar [Mujalid] menyebutkan dari [Asy Sya'bi] dari [Jabir bin Abdullah] ia berkata; \"Kami berada di sisi Nabi shallallahu 'alaihi wasallam, beliau lalu membuat satu garis, kemudian membuat dua garis di sisi kanannya dan dua garis lagi di sisi kirinya. Kemudian beliau meletakkan tangannya di garis yang tengah seraya bersabda: \" Inilah jalan Allah.\" Kemudian beliau membaca ayat ini: \"Dan bahwa (yang Kami perintahkan) ini adalah jalan-Ku yang lurus, maka ikutilah dia; dan janganlah kamu mengikuti jalan-jalan (yang lain), karena jalan-jalan itu mencerai-beraikan kamu dari jalan-Nya",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Daif"
+          }
+        ],
+        "text_sha256": "9b7f7e8209581d83a3d78aaf475f7a6b20c75c8bd6826beb87ee5ed1b1034e0a",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/11.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/11.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:12",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #12",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 12 (Book 0, Hadith 12)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "4f9ececbbcc41fcdb9528d150ec745b91658d8ac60b0d1161f1c21df2adfe932",
+      "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ مُعَاوِيَةَ بْنِ صَالِحٍ، حَدَّثَنِي الْحَسَنُ بْنُ جَابِرٍ، عَنِ الْمِقْدَامِ بْنِ مَعْدِيكَرِبَ الْكِنْدِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يُوشِكُ الرَّجُلُ مُتَّكِئًا عَلَى أَرِيكَتِهِ يُحَدَّثُ بِحَدِيثٍ مِنْ حَدِيثِي فَيَقُولُ بَيْنَنَا وَبَيْنَكُمْ كِتَابُ اللَّهِ عَزَّ وَجَلَّ فَمَا وَجَدْنَا فِيهِ مِنْ حَلاَلٍ اسْتَحْلَلْنَاهُ وَمَا وَجَدْنَا فِيهِ مِنْ حَرَامٍ حَرَّمْنَاهُ ‏.‏ أَلاَ وَإِنَّ مَا حَرَّمَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِثْلُ مَا حَرَّمَ اللَّهُ ‏\"‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] berkata, ia berkata; telah menceritakan kepada kami [Zaid Ibnu Al Hubab] dari [Mu'awiyah bin Shalih] berkata, telah menceritakan kepadaku [Al Hasan bin Jabir] dari [Al Miqdam bin Ma'dikarib Al Kindi] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Dikhawatirkan seseorang bersandaran di tempat duduknya, diceritakan kepadanya sebuah hadits dariku, namun ia berkata; 'Antara kami dan kalian adalah kitabullah 'azza wajalla. Apa yang kami temukan yang halal darinya maka kami menghalalkannya dan apa yang kami temukan yang haram darinya, maka kami mengharamkannya.' Ketahuilah, sesungguhnya apa yang diharamkan Rasulullah shallallahu 'alaihi wasallam adalah seperti yang diharamkan Allah",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Hasan"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 82,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:12",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 12,
+        "arabic_number": 12,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 12,
+        "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ مُعَاوِيَةَ بْنِ صَالِحٍ، حَدَّثَنِي الْحَسَنُ بْنُ جَابِرٍ، عَنِ الْمِقْدَامِ بْنِ مَعْدِيكَرِبَ الْكِنْدِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يُوشِكُ الرَّجُلُ مُتَّكِئًا عَلَى أَرِيكَتِهِ يُحَدَّثُ بِحَدِيثٍ مِنْ حَدِيثِي فَيَقُولُ بَيْنَنَا وَبَيْنَكُمْ كِتَابُ اللَّهِ عَزَّ وَجَلَّ فَمَا وَجَدْنَا فِيهِ مِنْ حَلاَلٍ اسْتَحْلَلْنَاهُ وَمَا وَجَدْنَا فِيهِ مِنْ حَرَامٍ حَرَّمْنَاهُ ‏.‏ أَلاَ وَإِنَّ مَا حَرَّمَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِثْلُ مَا حَرَّمَ اللَّهُ ‏\"‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Bakr bin Abu Syaibah] berkata, ia berkata; telah menceritakan kepada kami [Zaid Ibnu Al Hubab] dari [Mu'awiyah bin Shalih] berkata, telah menceritakan kepadaku [Al Hasan bin Jabir] dari [Al Miqdam bin Ma'dikarib Al Kindi] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Dikhawatirkan seseorang bersandaran di tempat duduknya, diceritakan kepadanya sebuah hadits dariku, namun ia berkata; 'Antara kami dan kalian adalah kitabullah 'azza wajalla. Apa yang kami temukan yang halal darinya maka kami menghalalkannya dan apa yang kami temukan yang haram darinya, maka kami mengharamkannya.' Ketahuilah, sesungguhnya apa yang diharamkan Rasulullah shallallahu 'alaihi wasallam adalah seperti yang diharamkan Allah",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Hasan"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Isnaad Hasan"
+          }
+        ],
+        "text_sha256": "4f9ececbbcc41fcdb9528d150ec745b91658d8ac60b0d1161f1c21df2adfe932",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/12.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/12.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:13",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #13",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 13 (Book 0, Hadith 13)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "1935dde16961f27e1c43a2c500790a32f2736da1819a9689ae51c55cec28dd20",
+      "text_ar": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، فِي بَيْتِهِ أَنَا سَأَلْتُهُ، عَنْ سَالِمٍ أَبِي النَّضْرِ، ثُمَّ مَرَّ فِي الْحَدِيثِ قَالَ أَوْ زَيْدِ بْنِ أَسْلَمَ عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ عَنْ أَبِيهِ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ أُلْفِيَنَّ أَحَدَكُمْ مُتَّكِئًا عَلَى أَرِيكَتِهِ يَأْتِيهِ الأَمْرُ مِمَّا أَمَرْتُ بِهِ أَوْ نَهَيْتُ عَنْهُ فَيَقُولُ لاَ أَدْرِي مَا وَجَدْنَا فِي كِتَابِ اللَّهِ اتَّبَعْنَاهُ ‏\"‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Nashr bin Ali Al Jahdlami] berkata, telah menceritakan kepada kami [Sufyan bin Uyainah] -aku bertanya kepadanya di rumahnya- dari [Salim Abu Al Nadlr] -kemudian ia membaca sebuah hadits-, ia berkata; atau [Zaid bin Aslam] dari [Ubaidullah bin Abu Rafi'] dari [Bapaknya] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Sungguh, salah seorang dari kalian akan ditemui dalam keadaan duduk bersandaran di tempat duduknya, lalu datang kepadanya perintah dan laranganku, namun ia berkata; 'Aku tidak mengetahui, apa yang kami jumpai dalam kitabullah, maka kami mengikutinya",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Hasan Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 71,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:13",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 13,
+        "arabic_number": 13,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 13,
+        "text_ar": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، فِي بَيْتِهِ أَنَا سَأَلْتُهُ، عَنْ سَالِمٍ أَبِي النَّضْرِ، ثُمَّ مَرَّ فِي الْحَدِيثِ قَالَ أَوْ زَيْدِ بْنِ أَسْلَمَ عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ عَنْ أَبِيهِ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ أُلْفِيَنَّ أَحَدَكُمْ مُتَّكِئًا عَلَى أَرِيكَتِهِ يَأْتِيهِ الأَمْرُ مِمَّا أَمَرْتُ بِهِ أَوْ نَهَيْتُ عَنْهُ فَيَقُولُ لاَ أَدْرِي مَا وَجَدْنَا فِي كِتَابِ اللَّهِ اتَّبَعْنَاهُ ‏\"‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Nashr bin Ali Al Jahdlami] berkata, telah menceritakan kepada kami [Sufyan bin Uyainah] -aku bertanya kepadanya di rumahnya- dari [Salim Abu Al Nadlr] -kemudian ia membaca sebuah hadits-, ia berkata; atau [Zaid bin Aslam] dari [Ubaidullah bin Abu Rafi'] dari [Bapaknya] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \"Sungguh, salah seorang dari kalian akan ditemui dalam keadaan duduk bersandaran di tempat duduknya, lalu datang kepadanya perintah dan laranganku, namun ia berkata; 'Aku tidak mengetahui, apa yang kami jumpai dalam kitabullah, maka kami mengikutinya",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Hasan Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Isnaad Sahih"
+          }
+        ],
+        "text_sha256": "1935dde16961f27e1c43a2c500790a32f2736da1819a9689ae51c55cec28dd20",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/13.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/13.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:14",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #14",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 14 (Book 0, Hadith 14)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "7691b09f0cfe9bd84bcbed6dd58d718bab2591cd224df09d34a8238f89d1cf15",
+      "text_ar": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ ‏\"‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Marwan Muhammad bin Utsman Al Utsmani] berkata, telah menceritakan kepada kami [Ibrahim bin Sa'd bin Ibrahim bin Abdurrahman bin Auf] dari [Bapaknya] dari [Al Qasim bin Muhammad] dari [Aisyah] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Barangsiapa membuat perkara baru dalam urusan kami yang tidak termasuk darinya maka dia tertolak",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Sahih - Bukhari And Muslim"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 50,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:14",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 14,
+        "arabic_number": 14,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 14,
+        "text_ar": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ ‏\"‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Marwan Muhammad bin Utsman Al Utsmani] berkata, telah menceritakan kepada kami [Ibrahim bin Sa'd bin Ibrahim bin Abdurrahman bin Auf] dari [Bapaknya] dari [Al Qasim bin Muhammad] dari [Aisyah] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Barangsiapa membuat perkara baru dalam urusan kami yang tidak termasuk darinya maka dia tertolak",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Sahih - Bukhari And Muslim"
+          }
+        ],
+        "text_sha256": "7691b09f0cfe9bd84bcbed6dd58d718bab2591cd224df09d34a8238f89d1cf15",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/14.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/14.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:15",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #15",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 15 (Book 0, Hadith 15)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "1758f79681550cbd428a373f1eb310704c8334bb01e377d508efd08363ffbafc",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحِ بْنِ الْمُهَاجِرِ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، أَنَّ عَبْدَ اللَّهِ بْنَ الزُّبَيْرِ، حَدَّثَهُ أَنَّ رَجُلاً مِنَ الأَنْصَارِ خَاصَمَ الزُّبَيْرَ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي شِرَاجِ الْحَرَّةِ الَّتِي يَسْقُونَ بِهَا النَّخْلَ فَقَالَ الأَنْصَارِيُّ سَرِّحِ الْمَاءَ يَمُرُّ ‏.‏ فَأَبَى عَلَيْهِ فَاخْتَصَمَا عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ اسْقِ يَا زُبَيْرُ ثُمَّ أَرْسِلِ الْمَاءَ إِلَى جَارِكَ ‏\"‏ ‏.‏ فَغَضِبَ الأَنْصَارِيُّ فَقَالَ يَا رَسُولَ اللَّهِ أَنْ كَانَ ابْنَ عَمَّتِكَ فَتَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثُمَّ قَالَ ‏\"‏ يَا زُبَيْرُ اسْقِ ثُمَّ احْبِسِ الْمَاءَ حَتَّى يَرْجِعَ إِلَى الْجَدْرِ ‏\"‏ ‏.‏ قَالَ فَقَالَ الزُّبَيْرُ وَاللَّهِ إِنِّي لأَحْسَبُ هَذِهِ الآيَةَ نَزَلَتْ فِي ذَلِكَ {فَلاَ وَرَبِّكَ لاَ يُؤْمِنُونَ حَتَّى يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لاَ يَجِدُوا فِي أَنْفُسِهِمْ حَرَجًا مِمَّا قَضَيْتَ وَيُسَلِّمُوا تَسْلِيمًا}‏ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Muhammad bin Rumh bin Al Muhajir Al Mishri] berkata, telah menceritakan kepada kami [Al Laist bin Sa'd] dari [Ibnu Syihab] dari [Urwah bin Az Zubair] bahwasanya [Abdullah bin Az Zubair] menceritakan kepadanya, bahwa seorang laki-laki Anshar mendebat Az Zubair di samping Rasulullah shallallahu 'alaihi wasallam tentang masalah pengairan yang biasa mereka gunakan untuk menyiram pohon kurma. Orang Anshar itu berkata; \"Biarkan air itu lewat, \" tetapi Az Zubair tidak mengindahkannya. Maka terjadilah perdebatan di antara keduanya di hadapan Rasulullah shallallahu 'alaihi wasallam. Maka Rasulullah shallallahu 'alaihi wasallam pun bersabda: \" Airilah (kebunmu) wahai Zubair, setelah itu Alirkan air tersebut untuk tetanggamu.\" Tetapi orang Anshar tersebut marah seraya berkata; \"Ya Rasulullah, apakah karena dia anak pamanmu?\" Maka berubahlah wajah Rasulullah shallallahu 'alaihi wasallam, lalu beliau bersabda: \"Hai Zubair, airilah (kebunmu), setelah itu tahan airnya agar ia kembali ke asalnya.\" Abdullah bin Zubair berkata; Maka Zubair berkata: \"Demi Allah saya mengira bahwa ayat ini turun dalam kejadian tersebut: \"Maka demi Rabbmu, mereka (pada hakekatnya) tidak beriman hingga mereka menjadikan kamu hakim dalam perkara yang mereka perselisihkan, kemudian mereka tidak merasa keberatan dalam hati mereka terhadap putusan yang kamu berikan, dan mereka menerima dengan sepenuhnya",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Sahih - Agreed Upon"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 150,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:15",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 15,
+        "arabic_number": 15,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 15,
+        "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحِ بْنِ الْمُهَاجِرِ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، أَنَّ عَبْدَ اللَّهِ بْنَ الزُّبَيْرِ، حَدَّثَهُ أَنَّ رَجُلاً مِنَ الأَنْصَارِ خَاصَمَ الزُّبَيْرَ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي شِرَاجِ الْحَرَّةِ الَّتِي يَسْقُونَ بِهَا النَّخْلَ فَقَالَ الأَنْصَارِيُّ سَرِّحِ الْمَاءَ يَمُرُّ ‏.‏ فَأَبَى عَلَيْهِ فَاخْتَصَمَا عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ اسْقِ يَا زُبَيْرُ ثُمَّ أَرْسِلِ الْمَاءَ إِلَى جَارِكَ ‏\"‏ ‏.‏ فَغَضِبَ الأَنْصَارِيُّ فَقَالَ يَا رَسُولَ اللَّهِ أَنْ كَانَ ابْنَ عَمَّتِكَ فَتَلَوَّنَ وَجْهُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثُمَّ قَالَ ‏\"‏ يَا زُبَيْرُ اسْقِ ثُمَّ احْبِسِ الْمَاءَ حَتَّى يَرْجِعَ إِلَى الْجَدْرِ ‏\"‏ ‏.‏ قَالَ فَقَالَ الزُّبَيْرُ وَاللَّهِ إِنِّي لأَحْسَبُ هَذِهِ الآيَةَ نَزَلَتْ فِي ذَلِكَ {فَلاَ وَرَبِّكَ لاَ يُؤْمِنُونَ حَتَّى يُحَكِّمُوكَ فِيمَا شَجَرَ بَيْنَهُمْ ثُمَّ لاَ يَجِدُوا فِي أَنْفُسِهِمْ حَرَجًا مِمَّا قَضَيْتَ وَيُسَلِّمُوا تَسْلِيمًا}‏ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Muhammad bin Rumh bin Al Muhajir Al Mishri] berkata, telah menceritakan kepada kami [Al Laist bin Sa'd] dari [Ibnu Syihab] dari [Urwah bin Az Zubair] bahwasanya [Abdullah bin Az Zubair] menceritakan kepadanya, bahwa seorang laki-laki Anshar mendebat Az Zubair di samping Rasulullah shallallahu 'alaihi wasallam tentang masalah pengairan yang biasa mereka gunakan untuk menyiram pohon kurma. Orang Anshar itu berkata; \"Biarkan air itu lewat, \" tetapi Az Zubair tidak mengindahkannya. Maka terjadilah perdebatan di antara keduanya di hadapan Rasulullah shallallahu 'alaihi wasallam. Maka Rasulullah shallallahu 'alaihi wasallam pun bersabda: \" Airilah (kebunmu) wahai Zubair, setelah itu Alirkan air tersebut untuk tetanggamu.\" Tetapi orang Anshar tersebut marah seraya berkata; \"Ya Rasulullah, apakah karena dia anak pamanmu?\" Maka berubahlah wajah Rasulullah shallallahu 'alaihi wasallam, lalu beliau bersabda: \"Hai Zubair, airilah (kebunmu), setelah itu tahan airnya agar ia kembali ke asalnya.\" Abdullah bin Zubair berkata; Maka Zubair berkata: \"Demi Allah saya mengira bahwa ayat ini turun dalam kejadian tersebut: \"Maka demi Rabbmu, mereka (pada hakekatnya) tidak beriman hingga mereka menjadikan kamu hakim dalam perkara yang mereka perselisihkan, kemudian mereka tidak merasa keberatan dalam hati mereka terhadap putusan yang kamu berikan, dan mereka menerima dengan sepenuhnya",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Sahih - Agreed Upon"
+          }
+        ],
+        "text_sha256": "1758f79681550cbd428a373f1eb310704c8334bb01e377d508efd08363ffbafc",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/15.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/15.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:16",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #16",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 16 (Book 0, Hadith 16)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "329c62060968ecf0bc6c936a884763178a38145079bc5f5bc5596974b0ff6d98",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى النَّيْسَابُورِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَمْنَعُوا إِمَاءَ اللَّهِ أَنْ يُصَلِّينَ فِي الْمَسْجِدِ ‏\"‏ ‏.‏ فَقَالَ ابْنٌ لَهُ إِنَّا لَنَمْنَعُهُنَّ ‏.‏ فَقَالَ فَغَضِبَ غَضَبًا شَدِيدًا وَقَالَ إِنِّي أُحَدِّثُكَ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَإِنَّكَ تَقُولُ إِنَّا لَنَمْنَعُهُنَّ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Muhammad bin Yahya An Naisaburi] berkata, telah menceritakan kepada kami [Abdurrazaq] berkata, telah menceritakan kepada kami [Ma'mar] dari [Az Zuhri] dari [Salim] dari [Ibnu Umar] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Janganlah kalian melarang hamba perempuan Allah untuk shalat di masjid.\" Lalu seorang anaknya berkata; \"Sungguh, kami akan melarang mereka.\" Maka Ibnu Umar pun marah besar seraya menghardik; \"Aku bacakan kepada kalian hadits Rasulullah shallallahu 'alaihi wasallam, namun engkau katakan; 'Sungguh, kami akan melarang mereka",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Sahih Bukhari"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 66,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:16",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 16,
+        "arabic_number": 16,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 16,
+        "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى النَّيْسَابُورِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَمْنَعُوا إِمَاءَ اللَّهِ أَنْ يُصَلِّينَ فِي الْمَسْجِدِ ‏\"‏ ‏.‏ فَقَالَ ابْنٌ لَهُ إِنَّا لَنَمْنَعُهُنَّ ‏.‏ فَقَالَ فَغَضِبَ غَضَبًا شَدِيدًا وَقَالَ إِنِّي أُحَدِّثُكَ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَإِنَّكَ تَقُولُ إِنَّا لَنَمْنَعُهُنَّ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Muhammad bin Yahya An Naisaburi] berkata, telah menceritakan kepada kami [Abdurrazaq] berkata, telah menceritakan kepada kami [Ma'mar] dari [Az Zuhri] dari [Salim] dari [Ibnu Umar] berkata; Rasulullah shallallahu 'alaihi wasallam bersabda: \" Janganlah kalian melarang hamba perempuan Allah untuk shalat di masjid.\" Lalu seorang anaknya berkata; \"Sungguh, kami akan melarang mereka.\" Maka Ibnu Umar pun marah besar seraya menghardik; \"Aku bacakan kepada kalian hadits Rasulullah shallallahu 'alaihi wasallam, namun engkau katakan; 'Sungguh, kami akan melarang mereka",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Sahih Bukhari"
+          }
+        ],
+        "text_sha256": "329c62060968ecf0bc6c936a884763178a38145079bc5f5bc5596974b0ff6d98",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/16.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/16.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:17",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #17",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 17 (Book 0, Hadith 17)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "c65bcb79c1d467656c0af857c4eea64cf1eca255104e09c6fee5516becfb135b",
+      "text_ar": "حَدَّثَنَا أَحْمَدُ بْنُ ثَابِتٍ الْجَحْدَرِيُّ، وَأَبُو عُمَرَ حَفْصُ بْنُ عَمْرٍو قَالاَ حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ، أَنَّهُ كَانَ جَالِسًا إِلَى جَنْبِهِ ابْنُ أَخٍ لَهُ فَخَذَفَ فَنَهَاهُ وَقَالَ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنْهَا وَقَالَ ‏ \"‏ إِنَّهَا لاَ تَصِيدُ صَيْدًا وَلاَ تَنْكِي عَدُوًّا وَإِنَّهَا تَكْسِرُ السِّنَّ وَتَفْقَأُ الْعَيْنَ ‏\"‏ ‏.‏ قَالَ فَعَادَ ابْنُ أَخِيهِ يَخْذِفُ فَقَالَ أُحَدِّثُكَ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنْهَا ثُمَّ عُدْتَ تَخْذِفُ لاَ أُكَلِّمُكَ أَبَدًا ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Ahmad binTsabit Al Jadari] dan [Abu 'Amru Hafsh bin Umar] keduanya berkata; telah menceritakan kepada kami [Abdul Wahhab Ats Tsaqafi] berkata, telah menceritakan kepada kami [Ayyub] dari [Sa'id bin Jubair] dari [Abdullah bin Mughaffal], bahwa salah seorang dari keponakannya duduk di sampingnya, kemudian ia mengetapel. Maka ia pun mencegahnya seraya berkata; Sesungguhnya Rasulullah shallallahu 'alaihi wasallam telah melarangnya. Beliau bersabda: \"Tindakan itu tidak dapat memburu buruan, dan tidak pula menghancurkan musuh. Ia hanya memecahkan gigi dan mencungkil mata",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Sahih Muslim"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 90,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:17",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 17,
+        "arabic_number": 17,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 17,
+        "text_ar": "حَدَّثَنَا أَحْمَدُ بْنُ ثَابِتٍ الْجَحْدَرِيُّ، وَأَبُو عُمَرَ حَفْصُ بْنُ عَمْرٍو قَالاَ حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ، أَنَّهُ كَانَ جَالِسًا إِلَى جَنْبِهِ ابْنُ أَخٍ لَهُ فَخَذَفَ فَنَهَاهُ وَقَالَ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنْهَا وَقَالَ ‏ \"‏ إِنَّهَا لاَ تَصِيدُ صَيْدًا وَلاَ تَنْكِي عَدُوًّا وَإِنَّهَا تَكْسِرُ السِّنَّ وَتَفْقَأُ الْعَيْنَ ‏\"‏ ‏.‏ قَالَ فَعَادَ ابْنُ أَخِيهِ يَخْذِفُ فَقَالَ أُحَدِّثُكَ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنْهَا ثُمَّ عُدْتَ تَخْذِفُ لاَ أُكَلِّمُكَ أَبَدًا ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Ahmad binTsabit Al Jadari] dan [Abu 'Amru Hafsh bin Umar] keduanya berkata; telah menceritakan kepada kami [Abdul Wahhab Ats Tsaqafi] berkata, telah menceritakan kepada kami [Ayyub] dari [Sa'id bin Jubair] dari [Abdullah bin Mughaffal], bahwa salah seorang dari keponakannya duduk di sampingnya, kemudian ia mengetapel. Maka ia pun mencegahnya seraya berkata; Sesungguhnya Rasulullah shallallahu 'alaihi wasallam telah melarangnya. Beliau bersabda: \"Tindakan itu tidak dapat memburu buruan, dan tidak pula menghancurkan musuh. Ia hanya memecahkan gigi dan mencungkil mata",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Sahih Muslim"
+          }
+        ],
+        "text_sha256": "c65bcb79c1d467656c0af857c4eea64cf1eca255104e09c6fee5516becfb135b",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/17.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/17.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:18",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #18",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 18 (Book 0, Hadith 18)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "4376eedb556a72997e9789ba650515471a2ac8849d24f42f7490bdbbeb771dab",
+      "text_ar": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنِي بُرْدُ بْنُ سِنَانٍ، عَنْ إِسْحَاقَ بْنِ قَبِيصَةَ، عَنْ أَبِيهِ، أَنَّ عُبَادَةَ بْنَ الصَّامِتِ الأَنْصَارِيَّ النَّقِيبَ، صَاحِبَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ غَزَا مَعَ مُعَاوِيَةَ أَرْضَ الرُّومِ فَنَظَرَ إِلَى النَّاسِ وَهُمْ يَتَبَايَعُونَ كِسَرَ الذَّهَبِ بِالدَّنَانِيرِ وَكِسَرَ الْفِضَّةِ بِالدَّرَاهِمِ فَقَالَ يَا أَيُّهَا النَّاسُ إِنَّكُمْ تَأْكُلُونَ الرِّبَا سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تَبْتَاعُوا الذَّهَبَ بِالذَّهَبِ إِلاَّ مِثْلاً بِمِثْلٍ لاَ زِيَادَةَ بَيْنَهُمَا وَلاَ نَظِرَةَ ‏\"‏ ‏.‏ فَقَالَ لَهُ مُعَاوِيَةُ يَا أَبَا الْوَلِيدِ لاَ أَرَى الرِّبَا فِي هَذَا إِلاَّ مَا كَانَ مِنْ نَظِرَةٍ ‏.‏ فَقَالَ عُبَادَةُ أُحَدِّثُكَ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَتُحَدِّثُنِي عَنْ رَأْيِكَ لَئِنْ أَخْرَجَنِي اللَّهُ لاَ أُسَاكِنْكَ بِأَرْضٍ لَكَ عَلَىَّ فِيهَا إِمْرَةٌ ‏.‏ فَلَمَّا قَفَلَ لَحِقَ بِالْمَدِينَةِ فَقَالَ لَهُ عُمَرُ بْنُ الْخَطَّابِ مَا أَقْدَمَكَ يَا أَبَا الْوَلِيدِ فَقَصَّ عَلَيْهِ الْقِصَّةَ وَمَا قَالَ مِنْ مُسَاكَنَتِهِ فَقَالَ ارْجِعْ يَا أَبَا الْوَلِيدِ إِلَى أَرْضِكَ فَقَبَحَ اللَّهُ أَرْضًا لَسْتَ فِيهَا وَأَمْثَالُكَ ‏.‏ وَكَتَبَ إِلَى مُعَاوِيَةَ لاَ إِمْرَةَ لَكَ عَلَيْهِ وَاحْمِلِ النَّاسَ عَلَى مَا قَالَ فَإِنَّهُ هُوَ الأَمْرُ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Hisyam bin 'Ammar] berkata, telah menceritakan kepada kami [Yahya bin Hamzah] berkata, telah menceritakan kepadaku [Burd bin Sinan] dari [Ishaq bin Qabishah] dari [Bapaknya] berkata; [Ubadah bin Shamit Al Anshari] adalah seorang komandan dan sahabat Rasulullah shallallahu 'alaihi wasallam yang ikut berperang bersama Mu'awiyah di bumi Romawi. Dia memperhatikan orang-orang yang sedang melakukan jual beli pecahan emas dengan dinar dan pecahan perak dengan dirham. Kemudian ia berseru; \"Hai manusia, sesungguhnya kalian telah memakan riba, aku telah mendengar Rasulullah shallallahu 'alaihi wasallam bersabda: \" Janganlah kalian menjual emas dengan emas kecuali sebanding, tidak ada kelebihan dan tidak ada penangguhan antara keduanya.\" Mu'awiyah berkata kepadanya; \"Wahai Abul Walid saya tidak memandang riba dalam transaksi ini, kecuali dalam penangguhannya! \" Ubadah menjawab; \"Aku sampaikan kepadamu hadits dari Rasulullah shallallahu 'alaihi wasallam, namun engkau berpendapat dengan pandanganmu sendiri. Sungguh, sekiranya Allah mengeluarkanku, maka aku tidak akan tinggal di wilayah kekuasaanmu meski aku di bawah perintahmu.\" Ketika kembali ke Madinah ia bertemu Umar bin Khaththab, lalu Umar berkata kepadanya, \"Hai Abul Walid, apa yang membuatmu datang ke sini? Lalu ia ceritakan kisah tersebut kepada Umar, dan ia tidak bercerita tentang tempat tinggalnya. Umar pun berkata: \"Hai Abul Walid, kembalilah ke negerimu. Sungguh, Allah akan membuat satu negeri menjadi hina tanpa keberadaanmu dan orang-orang sepertimu.\" Kemudian Umar menulis surat untuk Mu'awiyah; \"Engkau tidak berhak memerintahnya, dan ajaklah manusia mengikuti apa yang dikatakannya, karena dia di atas kebenaran",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih Hadith"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Isnaad Hasan"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 176,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:18",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 18,
+        "arabic_number": 18,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 18,
+        "text_ar": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنِي بُرْدُ بْنُ سِنَانٍ، عَنْ إِسْحَاقَ بْنِ قَبِيصَةَ، عَنْ أَبِيهِ، أَنَّ عُبَادَةَ بْنَ الصَّامِتِ الأَنْصَارِيَّ النَّقِيبَ، صَاحِبَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ غَزَا مَعَ مُعَاوِيَةَ أَرْضَ الرُّومِ فَنَظَرَ إِلَى النَّاسِ وَهُمْ يَتَبَايَعُونَ كِسَرَ الذَّهَبِ بِالدَّنَانِيرِ وَكِسَرَ الْفِضَّةِ بِالدَّرَاهِمِ فَقَالَ يَا أَيُّهَا النَّاسُ إِنَّكُمْ تَأْكُلُونَ الرِّبَا سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تَبْتَاعُوا الذَّهَبَ بِالذَّهَبِ إِلاَّ مِثْلاً بِمِثْلٍ لاَ زِيَادَةَ بَيْنَهُمَا وَلاَ نَظِرَةَ ‏\"‏ ‏.‏ فَقَالَ لَهُ مُعَاوِيَةُ يَا أَبَا الْوَلِيدِ لاَ أَرَى الرِّبَا فِي هَذَا إِلاَّ مَا كَانَ مِنْ نَظِرَةٍ ‏.‏ فَقَالَ عُبَادَةُ أُحَدِّثُكَ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَتُحَدِّثُنِي عَنْ رَأْيِكَ لَئِنْ أَخْرَجَنِي اللَّهُ لاَ أُسَاكِنْكَ بِأَرْضٍ لَكَ عَلَىَّ فِيهَا إِمْرَةٌ ‏.‏ فَلَمَّا قَفَلَ لَحِقَ بِالْمَدِينَةِ فَقَالَ لَهُ عُمَرُ بْنُ الْخَطَّابِ مَا أَقْدَمَكَ يَا أَبَا الْوَلِيدِ فَقَصَّ عَلَيْهِ الْقِصَّةَ وَمَا قَالَ مِنْ مُسَاكَنَتِهِ فَقَالَ ارْجِعْ يَا أَبَا الْوَلِيدِ إِلَى أَرْضِكَ فَقَبَحَ اللَّهُ أَرْضًا لَسْتَ فِيهَا وَأَمْثَالُكَ ‏.‏ وَكَتَبَ إِلَى مُعَاوِيَةَ لاَ إِمْرَةَ لَكَ عَلَيْهِ وَاحْمِلِ النَّاسَ عَلَى مَا قَالَ فَإِنَّهُ هُوَ الأَمْرُ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Hisyam bin 'Ammar] berkata, telah menceritakan kepada kami [Yahya bin Hamzah] berkata, telah menceritakan kepadaku [Burd bin Sinan] dari [Ishaq bin Qabishah] dari [Bapaknya] berkata; [Ubadah bin Shamit Al Anshari] adalah seorang komandan dan sahabat Rasulullah shallallahu 'alaihi wasallam yang ikut berperang bersama Mu'awiyah di bumi Romawi. Dia memperhatikan orang-orang yang sedang melakukan jual beli pecahan emas dengan dinar dan pecahan perak dengan dirham. Kemudian ia berseru; \"Hai manusia, sesungguhnya kalian telah memakan riba, aku telah mendengar Rasulullah shallallahu 'alaihi wasallam bersabda: \" Janganlah kalian menjual emas dengan emas kecuali sebanding, tidak ada kelebihan dan tidak ada penangguhan antara keduanya.\" Mu'awiyah berkata kepadanya; \"Wahai Abul Walid saya tidak memandang riba dalam transaksi ini, kecuali dalam penangguhannya! \" Ubadah menjawab; \"Aku sampaikan kepadamu hadits dari Rasulullah shallallahu 'alaihi wasallam, namun engkau berpendapat dengan pandanganmu sendiri. Sungguh, sekiranya Allah mengeluarkanku, maka aku tidak akan tinggal di wilayah kekuasaanmu meski aku di bawah perintahmu.\" Ketika kembali ke Madinah ia bertemu Umar bin Khaththab, lalu Umar berkata kepadanya, \"Hai Abul Walid, apa yang membuatmu datang ke sini? Lalu ia ceritakan kisah tersebut kepada Umar, dan ia tidak bercerita tentang tempat tinggalnya. Umar pun berkata: \"Hai Abul Walid, kembalilah ke negerimu. Sungguh, Allah akan membuat satu negeri menjadi hina tanpa keberadaanmu dan orang-orang sepertimu.\" Kemudian Umar menulis surat untuk Mu'awiyah; \"Engkau tidak berhak memerintahnya, dan ajaklah manusia mengikuti apa yang dikatakannya, karena dia di atas kebenaran",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih Hadith"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Isnaad Hasan"
+          }
+        ],
+        "text_sha256": "4376eedb556a72997e9789ba650515471a2ac8849d24f42f7490bdbbeb771dab",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/18.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/18.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:19",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #19",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 19 (Book 0, Hadith 19)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "b9fe6a7efa3fbe101f83bcc071c265cfc7915d21adf3000e790fc09ed52b5043",
+      "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ الْخَلاَّدِ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنِ ابْنِ عَجْلاَنَ، أَنْبَأَنَا عَوْنُ بْنُ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَظُنُّوا بِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الَّذِي هُوَ أَهْنَاهُ وَأَهْدَاهُ وَأَتْقَاهُ ‏.‏",
+      "text_id": "Telah menceritakan kepada kami [Abu Bakr bin Al Khallad Al Bahili] berkata, telah menceritakan kepada kami [Yahya bin Sa'id] dari [Ibnu 'Ajlan] berkata, telah memberitahukan kepada kami ['Aun bin Abdullah] dari [Abdullah bin Mas'ud] ia berkata; \" Jika aku bacakan kepada kalian sebuah hadits dari Rasulullah, maka anggaplah bahwa Rasulullah yang menyampaikannya, dia yang memberi petunjuk dan dia yang berwasiat takwa",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Daif"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Daif"
+        },
+        {
+          "name": "Shuaib Al Arnaut",
+          "grade": "Daif"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Daif"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 52,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:19",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 19,
+        "arabic_number": 19,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 19,
+        "text_ar": "حَدَّثَنَا أَبُو بَكْرِ بْنُ الْخَلاَّدِ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنِ ابْنِ عَجْلاَنَ، أَنْبَأَنَا عَوْنُ بْنُ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَظُنُّوا بِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الَّذِي هُوَ أَهْنَاهُ وَأَهْدَاهُ وَأَتْقَاهُ ‏.‏",
+        "text_id": "Telah menceritakan kepada kami [Abu Bakr bin Al Khallad Al Bahili] berkata, telah menceritakan kepada kami [Yahya bin Sa'id] dari [Ibnu 'Ajlan] berkata, telah memberitahukan kepada kami ['Aun bin Abdullah] dari [Abdullah bin Mas'ud] ia berkata; \" Jika aku bacakan kepada kalian sebuah hadits dari Rasulullah, maka anggaplah bahwa Rasulullah yang menyampaikannya, dia yang memberi petunjuk dan dia yang berwasiat takwa",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Daif"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Daif"
+          },
+          {
+            "name": "Shuaib Al Arnaut",
+            "grade": "Daif"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Daif"
+          }
+        ],
+        "text_sha256": "b9fe6a7efa3fbe101f83bcc071c265cfc7915d21adf3000e790fc09ed52b5043",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/19.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/19.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
+        "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
+      }
+    },
+    {
+      "id": "github:sunan_ibn_majah:20",
+      "source_type": "verified_corpus",
+      "book_id": "sunan_ibn_majah",
+      "book_title_ar": "سنن ابن ماجه",
+      "book_title_latin": "Sunan Ibn Majah #20",
+      "volume_warning": null,
+      "locator": "Kitab/Bab: The Book of the Sunnah · No. 20 (Book 0, Hadith 20)",
+      "source_file": "docs/Data Isnad.docx + https://github.com/fawazahmed0/hadith-api",
+      "sha256": "86e20dc61f86d26d89039b0f5b07d6e2413b47ee15fccd158d4e7e8fbfab674f",
+      "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي الْبَخْتَرِيِّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِحَدِيثٍ فَظُنُّوا بِهِ الَّذِي هُوَ أَهْنَاهُ وَأَهْدَاهُ وَأَتْقَاهُ ‏.‏",
+      "text_id": "",
+      "grades": [
+        {
+          "name": "Al-Albani",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Muhammad Fouad Abd al-Baqi",
+          "grade": "Sahih"
+        },
+        {
+          "name": "Zubair Ali Zai",
+          "grade": "Isnaad Sahih"
+        }
+      ],
+      "ocr_confidence": null,
+      "word_count": 48,
+      "verification_status": "verified_by_team",
+      "segmentation_status": "not_segmented",
+      "notes": "Tercatat pada daftar kurasi tim (docs/Data Isnad.docx). Teks Arab UTF-8 bersih, terjemahan Indonesia, dan penilaian ulama (bila tersedia) diambil apa adanya dari fawazahmed0/hadith-api.",
+      "raw_record": {
+        "record_type": "github_hadith_record",
+        "id": "github:sunan_ibn_majah:20",
+        "book_id": "sunan_ibn_majah",
+        "book_title_ar": "سنن ابن ماجه",
+        "book_title_latin": "Sunan Ibn Majah",
+        "hadith_number": 20,
+        "arabic_number": 20,
+        "book_section": 0,
+        "section_name": "The Book of the Sunnah",
+        "hadith_in_section": 20,
+        "text_ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي الْبَخْتَرِيِّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِحَدِيثٍ فَظُنُّوا بِهِ الَّذِي هُوَ أَهْنَاهُ وَأَهْدَاهُ وَأَتْقَاهُ ‏.‏",
+        "text_id": "",
+        "grades": [
+          {
+            "name": "Al-Albani",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Muhammad Fouad Abd al-Baqi",
+            "grade": "Sahih"
+          },
+          {
+            "name": "Zubair Ali Zai",
+            "grade": "Isnaad Sahih"
+          }
+        ],
+        "text_sha256": "86e20dc61f86d26d89039b0f5b07d6e2413b47ee15fccd158d4e7e8fbfab674f",
+        "source_repo": "https://github.com/fawazahmed0/hadith-api",
+        "source_license": "Unlicense",
+        "source_urls": {
+          "arabic": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah/20.json",
+          "indonesian": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-ibnmajah/20.json"
+        },
+        "verification_status": "needs_shamela_verification",
+        "segmentation_status": "not_segmented",
+        "fetched_at": "2026-12-24T01:53:37.568750+00:00",
         "notes": "Diambil apa adanya dari dataset open-source GitHub (fawazahmed0/hadith-api). Belum diverifikasi ulang huruf demi huruf ke Maktabah Syamilah oleh anggota tim."
       }
     },

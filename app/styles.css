@@ -933,3 +933,14 @@ pre.raw-json {
 @media (max-width: 900px) {
   .ws-grid { grid-template-columns: 1fr; }
 }
+
+.badge-verified {
+  background: #e8f5ee;
+  color: #14532d;
+  border-color: #bbf7d0;
+}
+[data-theme="dark"] .badge-verified {
+  background: #132a1d;
+  color: #86efac;
+  border-color: #1f5134;
+}

@@ -89,5 +89,5 @@ Beranda (Hero & 2 Koleksi Inti)
 - Menambahkan modul visualisasi graf pohon sanad interaktif dan profil rawi (*rijal*) berbasis data tervalidasi.
 
 ## Tim
-- **Muhammad Naufal Whisnu** — *(lengkapi NIM & peran)*
-- **PT. Partha Digital Solutions / Tim Pengembang** — *(tambahkan daftar lengkap Nama, NIM, dan peran seluruh anggota kelompok sebelum pengumpulan akhir)*
+- **Muhammad Naufal Whisnu** — *12403041050121*
+- **PT. Partha Digital Solutions / Tim Pengembang** — 

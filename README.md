@@ -2,7 +2,7 @@
 
 **Telusuri Riwayat. Pahami Keilmuan.** — *Trace the Narration. Understand the Tradition.*
 
-ISNAD adalah prototipe aplikasi riset hadis berbasis web yang memisahkan secara tegas antara **data sumber asli**, **hasil OCR mentah (`unverified`)**, **catatan peneliti**, dan **simulasi fitur**. Sistem ini dapat dijalankan:
+ISNAD adalah prototipe aplikasi riset hadis berbasis web yang memisahkan secara tegas antara **data sumber asli yang terverifikasi (`verified`)**, **kandidat hasil OCR mentah (`unverified`)**, **catatan peneliti**, dan **simulasi fitur**. Sistem ini dapat dijalankan:
 - **Secara lokal (Mode Full):** memakai `run.py serve` + database **SQLite** (`data/output/isnad_local.db`) tanpa perlu `pip install`.
 - **Secara publik / statis (Mode Vercel / GitHub Pages / Netlify Drop):** memakai folder `public/` dengan *fallback* otomatis ke `localStorage` browser agar tombol Daftar, Masuk, Paket, Kredit, Bookmark, dan Catatan Workspace tetap berfungsi.
 

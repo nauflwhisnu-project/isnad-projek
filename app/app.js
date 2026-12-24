@@ -410,6 +410,9 @@ function renderStats() {
 }
 
 function statusBadge(r) {
+  if (r.verification_status === 'verified_by_team') {
+    return `<span class="badge badge-verified">✓ Verified (Data Isnad)</span>`;
+  }
   if (r.verification_status === 'unverified') {
     const conf = r.ocr_confidence != null ? ` · conf ${r.ocr_confidence}` : '';
     return `<span class="badge badge-warn">UNVERIFIED OCR${esc(conf)}</span>`;
